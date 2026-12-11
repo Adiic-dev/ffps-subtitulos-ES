@@ -53,7 +53,7 @@ No hay que copiar nada dentro de la carpeta del juego. Para desinstalarlo, basta
 ### Comprobar la descarga
 Opcional. Abra PowerShell en la carpeta donde está el `.zip` y ejecute:
 ```
-Get-FileHash .\ffps-subtitulos-es-v1.0.zip
+Get-FileHash .\ffps-subtitulos-es-v1.1.zip
 ```
 El código que aparece en `Hash` debe ser igual al que figura en las notas de esa versión en [Releases](https://github.com/Adiic-dev/ffps-subtitulos-ES/releases). Si es distinto, el archivo no es el original: no lo use.
 
@@ -62,7 +62,7 @@ El código que aparece en `Hash` debe ser igual al que figura en las notas de es
 ## Uso
 
 > [!IMPORTANT]
-> Al abrir el programa aparece una ventana negra. **Déjela abierta mientras juega** (puede minimizarla): si la cierra, los subtítulos dejan de mostrarse.
+> Al abrir el programa aparece unos segundos una ventana de carga y luego una ventana negra. **Deje la ventana negra abierta mientras juega** (puede minimizarla): si la cierra, los subtítulos dejan de mostrarse.
 
 ### Atajos de teclado
 Funcionan aunque el juego esté en primer plano:
@@ -174,7 +174,7 @@ Para quien prefiera no usar el `.exe` o quiera modificar el programa.
 El `.exe` de cada versión se compila automáticamente en GitHub Actions ([`compilar.yml`](.github/workflows/compilar.yml)) a partir del código de este repositorio, con las versiones exactas de `requirements-compilacion.txt`. Para compilarlo en su equipo:
 ```
 .venv\Scripts\python.exe -m pip install -r requirements-compilacion.txt
-powershell -ExecutionPolicy Bypass -File scripts\compilar.ps1 -Version 1.0 -Python .venv\Scripts\python.exe
+powershell -ExecutionPolicy Bypass -File scripts\compilar.ps1 -Version 1.1 -Python .venv\Scripts\python.exe
 ```
 El `.zip` y su huella quedan en la carpeta `dist`.
 
