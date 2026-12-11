@@ -18,6 +18,7 @@ Un programa aparte escucha el audio del juego, reconoce qué línea está sonand
 - [Instalación](#instalación)
 - [Uso](#uso)
 - [Problemas frecuentes](#problemas-frecuentes)
+- [Próximos pasos](#próximos-pasos)
 - [Reportar un error o dar una idea](#reportar-un-error-o-dar-una-idea)
 - [Para desarrolladores](#para-desarrolladores)
 - [Licencia y aviso legal](#licencia-y-aviso-legal)
@@ -74,12 +75,6 @@ Funcionan aunque el juego esté en primer plano:
 > [!NOTE]
 > El programa prefiere no mostrar nada antes que mostrar un subtítulo equivocado.
 
-### Traducción de la interfaz (en evaluación)
-Por ahora el mod traduce **solo las voces**. Los textos del juego (menús, botones, el catálogo, las tareas de la noche) siguen en inglés. Se está evaluando traducirlos también.
-
-> [!TIP]
-> Si le interesa, reaccione o comente en [esta conversación](https://github.com/Adiic-dev/ffps-subtitulos-ES/discussions/1): ayuda a decidir si se hace y por dónde empezar.
-
 ---
 
 ## Problemas frecuentes
@@ -117,6 +112,28 @@ Es un falso positivo habitual en programas hechos con PyInstaller que no están 
 
 Copie `final-es.json` (de la carpeta `transcripcion` de este repositorio) junto a `Subtitulos FFPS.exe` y edítelo con el Bloc de notas: el programa usa ese archivo en vez del incluido. Respete la estructura: cada subtítulo es un `"texto"`.
 </details>
+
+---
+
+## Próximos pasos
+
+> [!NOTE]
+> Esto es lo que se está **evaluando**, no un compromiso con fecha. Lo que se haga depende del interés y de que se pueda lograr sin modificar el juego.
+
+### Traducción de la interfaz
+Hoy el mod traduce **solo las voces**. Los textos que aparecen en pantalla siguen en inglés:
+- los menús y botones;
+- el catálogo de animatrónicos y atracciones (nombres y descripciones);
+- las tareas de la noche y los mensajes del computador;
+- los certificados y las pantallas de los finales.
+
+Se está evaluando traducirlos también.
+
+> [!TIP]
+> Si le interesa, reaccione o comente en [esta conversación](https://github.com/Adiic-dev/ffps-subtitulos-ES/discussions/1): ayuda a decidir si se hace y por dónde empezar.
+
+### Sus ideas
+Si tiene otra propuesta, déjela en [Discussions → Ideas](https://github.com/Adiic-dev/ffps-subtitulos-ES/discussions/categories/ideas).
 
 ---
 
@@ -160,7 +177,7 @@ El índice contiene solo números (huellas), no audio: no se puede reconstruir e
 |---|---|
 | `programa/probar_reconocimiento.py` | Mezcla cada línea con la música y los efectos del juego a distintos volúmenes. Resultado: **0 subtítulos equivocados** y **0 falsos positivos** en 30 minutos de música sola. |
 | `programa/probar_otras_voces.py` | Otras voces diciendo las mismas frases del juego no activan subtítulos. |
-| `programa/probar_todos.py` (`Probar todos los audios.bat`) | Reproduce las 115 líneas por los parlantes y verifica el reconocimiento con el audio real del equipo. |
+| `programa/probar_todos.py` (`Probar todos los audios.bat`) | Reproduce las 115 líneas por los parlantes y verifica el reconocimiento con el audio real del equipo. Resultado: **115 de 115 correctas**, con un retraso mediano de 1 segundo. |
 
 Las pruebas necesitan los audios originales del juego (ver el paso 1 de la sección siguiente).
 
