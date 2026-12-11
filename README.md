@@ -65,7 +65,14 @@ Es un falso positivo habitual en programas hechos con PyInstaller que no están 
 **Quiero cambiar una traducción.**
 Copie `final-es.json` (de la carpeta `transcripcion` de este repositorio) junto a `Subtitulos FFPS.exe` y edítelo con el Bloc de notas: el programa usa ese archivo en vez del incluido. Respete la estructura: cada subtítulo es un `"texto"`.
 
-Si encuentra un error de traducción, abra un *Issue* en este repositorio indicando la frase.
+---
+
+## Reportar un error o dar una idea
+
+- **Error de traducción o del programa:** abra un reporte en **[Issues → New issue](https://github.com/Adiic-dev/ffps-subtitulos-ES/issues/new/choose)** y elija el formulario que corresponda. Pide solo los datos necesarios para encontrar el problema.
+- **Preguntas, sugerencias o conversación:** use **[Discussions](https://github.com/Adiic-dev/ffps-subtitulos-ES/discussions)**.
+
+Antes de reportar, revise si alguien ya informó lo mismo.
 
 ---
 

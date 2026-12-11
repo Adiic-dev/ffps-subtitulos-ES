@@ -1,0 +1,35 @@
+name: Error de traducción
+description: Una frase mal traducida, con faltas o que no se alcanza a leer.
+title: "[Traducción] "
+labels: ["traducción"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por avisar. Con estos datos se puede encontrar y corregir la frase.
+  - type: textarea
+    id: frase
+    attributes:
+      label: Frase que aparece
+      description: Cópiela tal como se ve en el subtítulo.
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: Cómo debería decir
+      description: Su propuesta de traducción, o qué está mal (sentido, ortografía, trato de usted/tú, demasiado larga para leerla...).
+    validations:
+      required: true
+  - type: input
+    id: momento
+    attributes:
+      label: Dónde aparece
+      description: Por ejemplo "comercial del inicio", "tutorial del día 2", "cinta de Henry", "final de la Lista Negra".
+    validations:
+      required: true
+  - type: textarea
+    id: ingles
+    attributes:
+      label: Lo que se dice en inglés (opcional)
+      description: Si lo sabe, ayuda a comparar.

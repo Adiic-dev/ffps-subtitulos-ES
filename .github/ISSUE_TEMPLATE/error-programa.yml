@@ -1,0 +1,52 @@
+name: Error del programa
+description: Los subtítulos no aparecen, aparecen tarde, muestran otra frase o el programa se cierra.
+title: "[Programa] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Antes de reportar, revise la sección **Problemas frecuentes** del README.
+  - type: textarea
+    id: que-paso
+    attributes:
+      label: Qué pasó
+      description: Qué esperaba ver y qué vio en cambio.
+    validations:
+      required: true
+  - type: input
+    id: momento
+    attributes:
+      label: En qué parte del juego
+      description: Por ejemplo "comercial del inicio", "noche 3, cuando habla Scrap Baby".
+    validations:
+      required: true
+  - type: dropdown
+    id: modo
+    attributes:
+      label: Modo del juego
+      options:
+        - Pantalla completa
+        - Ventana
+    validations:
+      required: true
+  - type: input
+    id: sonido
+    attributes:
+      label: Dispositivo de sonido
+      description: Parlantes, audífonos con cable, audífonos Bluetooth, monitor con parlantes...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión del programa y de Windows
+      description: Por ejemplo "v1.0, Windows 10".
+    validations:
+      required: true
+  - type: textarea
+    id: registro
+    attributes:
+      label: Texto de la ventana negra
+      description: Copie las líneas que aparecieron en la ventana del programa cerca del momento del problema.
+      render: text
