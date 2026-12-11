@@ -8,6 +8,7 @@ Un programa aparte escucha el audio del juego, reconoce qué línea está sonand
 
 - 115 líneas de voz traducidas (286 subtítulos).
 - Funciona con la versión de Steam (y debería funcionar con cualquier otra, porque se basa en el sonido).
+- Se ve sobre el juego en pantalla completa, sin cambiar nada de su configuración.
 - No reacciona a la música, a los efectos ni a otras voces (un video, el chat de voz).
 
 ---
@@ -48,7 +49,6 @@ Funcionan aunque el juego esté en primer plano:
 
 **No veo los subtítulos.**
 - Revise que la ventana negra del programa siga abierta y diga *«Subtítulos activos»*.
-- Si el juego está en **pantalla completa**, puede quedar por encima de los subtítulos. Ponga el juego en **modo ventana**.
 - Pruebe con `Ctrl` + `Alt` + `S`: puede que los haya ocultado.
 
 **Se ven los subtítulos, pero no aparecen cuando habla un personaje.**
