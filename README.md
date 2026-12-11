@@ -21,6 +21,7 @@ Un programa aparte escucha el audio del juego, reconoce qué línea está sonand
 - [Próximos pasos](#próximos-pasos)
 - [Reportar un error o dar una idea](#reportar-un-error-o-dar-una-idea)
 - [Para desarrolladores](#para-desarrolladores)
+- [Por qué existe](#por-qué-existe)
 - [Licencia y aviso legal](#licencia-y-aviso-legal)
 
 ---
