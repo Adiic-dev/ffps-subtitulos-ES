@@ -4,6 +4,8 @@ Subtítulos en español para todas las líneas de voz de *Freddy Fazbear's Pizze
 
 Un programa aparte escucha el audio del juego, reconoce qué línea está sonando y muestra el subtítulo en una franja transparente sobre la pantalla. **No modifica el juego ni incluye ninguno de sus archivos.**
 
+![El comercial del inicio del juego con los subtítulos en español](docs/demo.gif)
+
 - 115 líneas de voz traducidas (286 subtítulos).
 - Funciona con la versión de Steam (y debería funcionar con cualquier otra, porque se basa en el sonido).
 - No reacciona a la música, a los efectos ni a otras voces (un video, el chat de voz).
