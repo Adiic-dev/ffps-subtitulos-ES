@@ -16,6 +16,7 @@ Un programa aparte escucha el audio del juego, reconoce qué línea está sonand
 | **Juego** | Versión de Steam (debería funcionar con cualquier otra, porque se basa en el sonido) |
 | **Pantalla** | Se ve sobre el juego en pantalla completa, sin cambiar su configuración |
 | **Fiabilidad** | No reacciona a la música, a los efectos ni a otras voces (un video, el chat de voz) |
+| **Pruebas** | Probado jugando el juego de verdad para comprobar que todo funcionara bien. Mi corazón se llevó la peor parte. ¡Que lo disfruten! |
 
 ## Contenido
 
