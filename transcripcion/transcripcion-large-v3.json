@@ -1,0 +1,2525 @@
+{
+  "01-ItsaNewDay.wav": {
+    "duracion": 2.71,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.44,
+        "texto": "It's a new day. It's your time to shine.",
+        "sin_voz": 0.033,
+        "confianza": -0.076
+      }
+    ]
+  },
+  "02-TimetoTakeCareer.wav": {
+    "duracion": 3.44,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 3.02,
+        "texto": "It's time to take your career into your own hands.",
+        "sin_voz": 0.01,
+        "confianza": -0.127
+      }
+    ]
+  },
+  "03-Youvesaved.wav": {
+    "duracion": 7.98,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 1.76,
+        "texto": "You've saved money your whole life.",
+        "sin_voz": 0.011,
+        "confianza": -0.137
+      },
+      {
+        "inicio": 2.06,
+        "fin": 2.32,
+        "texto": "Great!",
+        "sin_voz": 0.011,
+        "confianza": -0.137
+      },
+      {
+        "inicio": 2.72,
+        "fin": 7.56,
+        "texto": "Now it's time to put all your eggs into one basket and take a huge gamble on your future.",
+        "sin_voz": 0.011,
+        "confianza": -0.137
+      }
+    ]
+  },
+  "04-Gamble.wav": {
+    "duracion": 4.84,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 4.04,
+        "texto": "A gamble that comes with a 100% chance of success in some cases.",
+        "sin_voz": 0.008,
+        "confianza": -0.118
+      }
+    ]
+  },
+  "05-ManagementB.wav": {
+    "duracion": 8.43,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 1.04,
+        "texto": "What are we talking about?",
+        "sin_voz": 0.016,
+        "confianza": -0.146
+      },
+      {
+        "inicio": 1.4,
+        "fin": 5.1,
+        "texto": "We're talking about becoming a Fazbear Entertainment franchisee.",
+        "sin_voz": 0.016,
+        "confianza": -0.146
+      },
+      {
+        "inicio": 5.5,
+        "fin": 8.14,
+        "texto": "That's right, restaurant ownership and management.",
+        "sin_voz": 0.016,
+        "confianza": -0.146
+      }
+    ]
+  },
+  "05b-Anyone.wav": {
+    "duracion": 3.9,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 3.36,
+        "texto": "something almost anyone can do with a limited degree of success.",
+        "sin_voz": 0.007,
+        "confianza": -0.074
+      }
+    ]
+  },
+  "06-Everyone.wav": {
+    "duracion": 3.69,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 3.52,
+        "texto": "Sure, it's a lot of money to invest, but everyone's doing it.",
+        "sin_voz": 0.011,
+        "confianza": -0.09
+      }
+    ]
+  },
+  "07-Safe.wav": {
+    "duracion": 2.93,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.16,
+        "texto": "And that means it's safe and lucrative.",
+        "sin_voz": 0.003,
+        "confianza": -0.085
+      }
+    ]
+  },
+  "08-Investment.wav": {
+    "duracion": 8.05,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 3.58,
+        "texto": "With your initial investment, you'll receive everything you need to get started,",
+        "sin_voz": 0.013,
+        "confianza": -0.069
+      },
+      {
+        "inicio": 3.94,
+        "fin": 7.2,
+        "texto": "including a small room, some tables, and electricity.",
+        "sin_voz": 0.013,
+        "confianza": -0.069
+      }
+    ]
+  },
+  "09-Moneyleft.wav": {
+    "duracion": 4.66,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 4.12,
+        "texto": "But don't forget about the money you had left over after buying your franchise package.",
+        "sin_voz": 0.018,
+        "confianza": -0.122
+      }
+    ]
+  },
+  "10-Buy.wav": {
+    "duracion": 5.98,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 5.34,
+        "texto": "Use it to decorate, buy a stage, buy attractions and animatronics, and much, much more.",
+        "sin_voz": 0.023,
+        "confianza": -0.136
+      }
+    ]
+  },
+  "11-TakeaLook.wav": {
+    "duracion": 7.26,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 7.0,
+        "texto": "Now, let's take a look at a few things that will help you get started as a Fazbear Entertainment franchisee, such as...",
+        "sin_voz": 0.016,
+        "confianza": -0.178
+      }
+    ]
+  },
+  "12-Atmosphere.wav": {
+    "duracion": 1.2,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 1.2,
+        "texto": "Atmosphere",
+        "sin_voz": 0.075,
+        "confianza": -0.606
+      }
+    ]
+  },
+  "13-Atmosphere2.wav": {
+    "duracion": 5.76,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 5.04,
+        "texto": "Making sure your establishment has an inviting atmosphere is essential to bringing in new customers.",
+        "sin_voz": 0.006,
+        "confianza": -0.087
+      }
+    ]
+  },
+  "14-Entertainment.wav": {
+    "duracion": 1.12,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.0,
+        "texto": "Entertainment",
+        "sin_voz": 0.054,
+        "confianza": -0.568
+      }
+    ]
+  },
+  "15-Entertainment2.wav": {
+    "duracion": 5.17,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 4.4,
+        "texto": "Having a lot of entertainment value in your restaurant will ensure that customers come back.",
+        "sin_voz": 0.011,
+        "confianza": -0.055
+      }
+    ]
+  },
+  "16-Bonus.wav": {
+    "duracion": 1.38,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 0.8,
+        "texto": "Bonus Revenue",
+        "sin_voz": 0.022,
+        "confianza": -0.473
+      }
+    ]
+  },
+  "17-Bonus2.wav": {
+    "duracion": 4.6,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 4.3,
+        "texto": "Coin-operated games and attractions can generate additional revenue during the day.",
+        "sin_voz": 0.013,
+        "confianza": -0.138
+      }
+    ]
+  },
+  "18-Bonus3.wav": {
+    "duracion": 4.02,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 7.0,
+        "texto": "which means more money in your pocket ready for reinvestment",
+        "sin_voz": 0.02,
+        "confianza": -0.147
+      }
+    ]
+  },
+  "19-Health.wav": {
+    "duracion": 1.28,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 0.8,
+        "texto": "Health and safety.",
+        "sin_voz": 0.016,
+        "confianza": -0.42
+      }
+    ]
+  },
+  "20-Health2.wav": {
+    "duracion": 7.39,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 4.42,
+        "texto": "There may be times when you purchase something of questionable quality, and we don't blame you.",
+        "sin_voz": 0.007,
+        "confianza": -0.112
+      },
+      {
+        "inicio": 4.72,
+        "fin": 6.8,
+        "texto": "Cutting corners is just good business.",
+        "sin_voz": 0.007,
+        "confianza": -0.112
+      }
+    ]
+  },
+  "21-Health3.wav": {
+    "duracion": 5.63,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 3.78,
+        "texto": "But there are steps you can take to ensure you don't get sued for it.",
+        "sin_voz": 0.003,
+        "confianza": -0.156
+      },
+      {
+        "inicio": 3.78,
+        "fin": 5.78,
+        "texto": "And that brings us to...",
+        "sin_voz": 0.003,
+        "confianza": -0.156
+      }
+    ]
+  },
+  "22-Liability.wav": {
+    "duracion": 1.46,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.0,
+        "texto": "LIABILITY",
+        "sin_voz": 0.092,
+        "confianza": -0.698
+      }
+    ]
+  },
+  "23-Liability2.wav": {
+    "duracion": 6.76,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 6.28,
+        "texto": "Being a thrifty shopper is smart, but be aware that buying things on sale comes with a certain amount of risk.",
+        "sin_voz": 0.008,
+        "confianza": -0.051
+      }
+    ]
+  },
+  "24-Liability3.wav": {
+    "duracion": 4.26,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 4.24,
+        "texto": "Aside from the daily risk of lawsuits, there's also the risk that something might",
+        "sin_voz": 0.023,
+        "confianza": -0.068
+      }
+    ]
+  },
+  "25-Liability4.wav": {
+    "duracion": 5.16,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 4.6,
+        "texto": "be hiding inside whatever you just purchased with that steeply discounted price tag.",
+        "sin_voz": 0.061,
+        "confianza": -0.084
+      }
+    ]
+  },
+  "26-Liability5.wav": {
+    "duracion": 9.16,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 6.1,
+        "texto": "Of course, that would only be a serious danger if there were something outside that's been trying to get in for months now,",
+        "sin_voz": 0.005,
+        "confianza": -0.072
+      },
+      {
+        "inicio": 6.36,
+        "fin": 8.44,
+        "texto": "which we are not confirming to be the case.",
+        "sin_voz": 0.005,
+        "confianza": -0.072
+      }
+    ]
+  },
+  "27-end.wav": {
+    "duracion": 13.63,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 3.26,
+        "texto": "This concludes the amount of help we're legally obligated to provide.",
+        "sin_voz": 0.005,
+        "confianza": -0.112
+      },
+      {
+        "inicio": 3.94,
+        "fin": 9.04,
+        "texto": "Remember, you are now the face of the newly rebranded Freddy Fazbear's Pizza.",
+        "sin_voz": 0.005,
+        "confianza": -0.112
+      },
+      {
+        "inicio": 9.72,
+        "fin": 12.94,
+        "texto": "Wear that smile with pride, and let's make some money.",
+        "sin_voz": 0.005,
+        "confianza": -0.112
+      }
+    ]
+  },
+  "28-end2.wav": {
+    "duracion": 2.99,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.92,
+        "texto": "Fazbear Entertainment is not responsible for disappearance, death, or dismemberment.",
+        "sin_voz": 0.112,
+        "confianza": -0.093
+      }
+    ]
+  },
+  "A slice and a scoop.wav": {
+    "duracion": 49.3,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 29.98,
+        "texto": "Thanks for watching!",
+        "sin_voz": 0.776,
+        "confianza": -0.766
+      }
+    ]
+  },
+  "Bankruptcy-1.wav": {
+    "duracion": 2.76,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 1.38,
+        "texto": "You gave it your best shot.",
+        "sin_voz": 0.029,
+        "confianza": -0.165
+      },
+      {
+        "inicio": 1.64,
+        "fin": 2.46,
+        "texto": "You went all in.",
+        "sin_voz": 0.029,
+        "confianza": -0.165
+      }
+    ]
+  },
+  "Bankruptcy-2.wav": {
+    "duracion": 3.86,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 3.32,
+        "texto": "You put all your eggs into one basket and did the unthinkable.",
+        "sin_voz": 0.009,
+        "confianza": -0.095
+      }
+    ]
+  },
+  "Bankruptcy-3.wav": {
+    "duracion": 1.7,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 7.0,
+        "texto": "you ran out of cash",
+        "sin_voz": 0.039,
+        "confianza": -0.255
+      }
+    ]
+  },
+  "Bankruptcy-4.wav": {
+    "duracion": 3.34,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 3.04,
+        "texto": "While we encourage entrepreneurs to follow their dreams,",
+        "sin_voz": 0.017,
+        "confianza": -0.182
+      }
+    ]
+  },
+  "Bankruptcy-5.wav": {
+    "duracion": 3.54,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 3.08,
+        "texto": "We also recognize a lost cause when we see one.",
+        "sin_voz": 0.007,
+        "confianza": -0.113
+      }
+    ]
+  },
+  "Bankruptcy-6.wav": {
+    "duracion": 4.23,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 3.68,
+        "texto": "There are no do-overs and we trust that you know your way out.",
+        "sin_voz": 0.017,
+        "confianza": -0.207
+      }
+    ]
+  },
+  "Bankruptcy-7.wav": {
+    "duracion": 6.48,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.98,
+        "texto": "But before you go, take this certificate of bankruptcy.",
+        "sin_voz": 0.009,
+        "confianza": -0.169
+      },
+      {
+        "inicio": 3.64,
+        "fin": 5.98,
+        "texto": "Now do everyone a favor and get lost.",
+        "sin_voz": 0.009,
+        "confianza": -0.169
+      }
+    ]
+  },
+  "birthday1.wav": {
+    "duracion": 6.32,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.94,
+        "texto": "It feels like my birthday.",
+        "sin_voz": 0.091,
+        "confianza": -0.264
+      },
+      {
+        "inicio": 4.02,
+        "fin": 5.56,
+        "texto": "Did you have a gift for me?",
+        "sin_voz": 0.091,
+        "confianza": -0.264
+      }
+    ]
+  },
+  "BitterSweet.mp3": {
+    "duracion": 3.51,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.48,
+        "texto": "Bittersweet, but fitting.",
+        "sin_voz": 0.022,
+        "confianza": -0.403
+      }
+    ]
+  },
+  "Blacklist-1.wav": {
+    "duracion": 5.27,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 4.7,
+        "texto": "Congratulations! By some miracle, you've completed a full week on the job.",
+        "sin_voz": 0.01,
+        "confianza": -0.091
+      }
+    ]
+  },
+  "Blacklist-2.wav": {
+    "duracion": 8.52,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 4.14,
+        "texto": "Here at Fazbear Entertainment, we encourage a healthy spirit of entrepreneurship,",
+        "sin_voz": 0.031,
+        "confianza": -0.113
+      },
+      {
+        "inicio": 4.62,
+        "fin": 8.02,
+        "texto": "which sometimes means taking risks, but you took it a step further.",
+        "sin_voz": 0.031,
+        "confianza": -0.113
+      }
+    ]
+  },
+  "Blacklist-3.wav": {
+    "duracion": 9.65,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 5.06,
+        "texto": "You were reckless and borderline criminally negligent in almost every decision that you made.",
+        "sin_voz": 0.015,
+        "confianza": -0.105
+      },
+      {
+        "inicio": 5.48,
+        "fin": 9.18,
+        "texto": "So much so that you've been deemed a liability hazard, even for us.",
+        "sin_voz": 0.015,
+        "confianza": -0.105
+      }
+    ]
+  },
+  "Blacklist-4.wav": {
+    "duracion": 8.49,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 4.88,
+        "texto": "We'll mail you your final paycheck, minus the costs of wiping the security footage clean",
+        "sin_voz": 0.014,
+        "confianza": -0.142
+      },
+      {
+        "inicio": 4.88,
+        "fin": 8.02,
+        "texto": "and erasing all trace of your employment from our files.",
+        "sin_voz": 0.014,
+        "confianza": -0.142
+      }
+    ]
+  },
+  "Blacklist-5.wav": {
+    "duracion": 9.23,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.0,
+        "texto": "But don't feel like you're leaving empty-handed.",
+        "sin_voz": 0.006,
+        "confianza": -0.145
+      },
+      {
+        "inicio": 2.46,
+        "fin": 3.76,
+        "texto": "Take this blacklist certificate.",
+        "sin_voz": 0.006,
+        "confianza": -0.145
+      },
+      {
+        "inicio": 4.42,
+        "fin": 7.62,
+        "texto": "You'll be lucky to ever find employment in this town again.",
+        "sin_voz": 0.006,
+        "confianza": -0.145
+      },
+      {
+        "inicio": 8.04,
+        "fin": 8.8,
+        "texto": "Now take care.",
+        "sin_voz": 0.006,
+        "confianza": -0.145
+      }
+    ]
+  },
+  "complete.mp3": {
+    "duracion": 8.12,
+    "segmentos": [
+      {
+        "inicio": 0.82,
+        "fin": 5.24,
+        "texto": "You have completed the maintenance checklist and may proceed with the salvage.",
+        "sin_voz": 0.051,
+        "confianza": -0.182
+      },
+      {
+        "inicio": 5.24,
+        "fin": 7.68,
+        "texto": "Well done. End tape.",
+        "sin_voz": 0.051,
+        "confianza": -0.182
+      }
+    ]
+  },
+  "crash.wav": {
+    "duracion": 0.4,
+    "segmentos": []
+  },
+  "Dave_2linerB.mp3": {
+    "duracion": 13.42,
+    "segmentos": [
+      {
+        "inicio": 0.98,
+        "fin": 3.2,
+        "texto": "Congratulations on completing the week.",
+        "sin_voz": 0.239,
+        "confianza": -0.265
+      },
+      {
+        "inicio": 3.62,
+        "fin": 7.18,
+        "texto": "Unfortunately, you did not meet your special obligations under paragraph...",
+        "sin_voz": 0.239,
+        "confianza": -0.265
+      }
+    ]
+  },
+  "Deceptive.mp3": {
+    "duracion": 10.24,
+    "segmentos": [
+      {
+        "inicio": 0.5,
+        "fin": 8.4,
+        "texto": "a deceptive calling. I knew it was a lie the moment I heard it, obviously, but it is intriguing",
+        "sin_voz": 0.062,
+        "confianza": -0.216
+      },
+      {
+        "inicio": 8.4,
+        "fin": 9.14,
+        "texto": "nonetheless.",
+        "sin_voz": 0.062,
+        "confianza": -0.216
+      }
+    ]
+  },
+  "drive2.wav": {
+    "duracion": 0.33,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 0.32,
+        "texto": "...",
+        "sin_voz": 0.759,
+        "confianza": -0.676
+      }
+    ]
+  },
+  "employer.wav": {
+    "duracion": 5.22,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 5.2,
+        "texto": "You don't really know who your employer is, do you?",
+        "sin_voz": 0.021,
+        "confianza": -0.26
+      }
+    ]
+  },
+  "end01.wav": {
+    "duracion": 48.05,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.06,
+        "texto": "You played right into our hands.",
+        "sin_voz": 0.022,
+        "confianza": -0.277
+      },
+      {
+        "inicio": 3.36,
+        "fin": 7.5,
+        "texto": "Did you really think that this job just fell out of the sky for you?",
+        "sin_voz": 0.022,
+        "confianza": -0.277
+      },
+      {
+        "inicio": 8.76,
+        "fin": 9.44,
+        "texto": "No.",
+        "sin_voz": 0.022,
+        "confianza": -0.277
+      },
+      {
+        "inicio": 10.68,
+        "fin": 13.66,
+        "texto": "This was a gift for us.",
+        "sin_voz": 0.022,
+        "confianza": -0.277
+      },
+      {
+        "inicio": 14.78,
+        "fin": 17.54,
+        "texto": "You gathered them all together in one place.",
+        "sin_voz": 0.022,
+        "confianza": -0.277
+      },
+      {
+        "inicio": 18.48,
+        "fin": 20.78,
+        "texto": "Just like he asked you to.",
+        "sin_voz": 0.022,
+        "confianza": -0.277
+      },
+      {
+        "inicio": 20.78,
+        "fin": 26.38,
+        "texto": "All of those little souls in one place.",
+        "sin_voz": 0.022,
+        "confianza": -0.277
+      },
+      {
+        "inicio": 27.88,
+        "fin": 29.32,
+        "texto": "Just for us.",
+        "sin_voz": 0.022,
+        "confianza": -0.277
+      },
+      {
+        "inicio": 30.0,
+        "fin": 31.28,
+        "texto": "A gift.",
+        "sin_voz": 0.272,
+        "confianza": -0.391
+      },
+      {
+        "inicio": 32.88,
+        "fin": 35.52,
+        "texto": "Now we can do what we were created to do.",
+        "sin_voz": 0.272,
+        "confianza": -0.391
+      },
+      {
+        "inicio": 36.68,
+        "fin": 37.7,
+        "texto": "And be complete.",
+        "sin_voz": 0.272,
+        "confianza": -0.391
+      },
+      {
+        "inicio": 38.88,
+        "fin": 40.78,
+        "texto": "I will make you proud, Daddy.",
+        "sin_voz": 0.272,
+        "confianza": -0.391
+      },
+      {
+        "inicio": 42.36,
+        "fin": 42.9,
+        "texto": "Watch.",
+        "sin_voz": 0.272,
+        "confianza": -0.391
+      },
+      {
+        "inicio": 44.1,
+        "fin": 44.46,
+        "texto": "Listen.",
+        "sin_voz": 0.272,
+        "confianza": -0.391
+      },
+      {
+        "inicio": 45.46,
+        "fin": 46.78,
+        "texto": "And be full.",
+        "sin_voz": 0.272,
+        "confianza": -0.391
+      }
+    ]
+  },
+  "end_comm1.wav": {
+    "duracion": 17.97,
+    "segmentos": [
+      {
+        "inicio": 0.08,
+        "fin": 8.54,
+        "texto": "Connection terminated. I'm sorry to interrupt you, Elizabeth, if you still even remember that name, but I'm afraid you've been misinformed.",
+        "sin_voz": 0.374,
+        "confianza": -0.123
+      },
+      {
+        "inicio": 8.98,
+        "fin": 17.2,
+        "texto": "You are not here to receive a gift, nor have you been called here by the individual you assume, although you have indeed been called.",
+        "sin_voz": 0.374,
+        "confianza": -0.123
+      }
+    ]
+  },
+  "end_comm10.wav": {
+    "duracion": 4.97,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 4.36,
+        "texto": "I'm sorry that on that day, the day you were shut out and left to die.",
+        "sin_voz": 0.08,
+        "confianza": -0.133
+      }
+    ]
+  },
+  "end_comm11.wav": {
+    "duracion": 5.27,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.28,
+        "texto": "No one was there to lift you up into their arms.",
+        "sin_voz": 0.144,
+        "confianza": -0.173
+      }
+    ]
+  },
+  "end_comm12.wav": {
+    "duracion": 2.42,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 1.68,
+        "texto": "And then what became of you?",
+        "sin_voz": 0.04,
+        "confianza": -0.244
+      }
+    ]
+  },
+  "end_comm13.wav": {
+    "duracion": 7.71,
+    "segmentos": [
+      {
+        "inicio": 0.02,
+        "fin": 3.74,
+        "texto": "I should have known you wouldn't be content to disappear, not my daughter.",
+        "sin_voz": 0.079,
+        "confianza": -0.159
+      },
+      {
+        "inicio": 4.32,
+        "fin": 7.2,
+        "texto": "I couldn't save you then, so let me save you now.",
+        "sin_voz": 0.079,
+        "confianza": -0.159
+      }
+    ]
+  },
+  "end_comm14.wav": {
+    "duracion": 5.52,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 4.78,
+        "texto": "It's time to rest for you and for those you have carried in your arms.",
+        "sin_voz": 0.031,
+        "confianza": -0.094
+      }
+    ]
+  },
+  "end_comm2.wav": {
+    "duracion": 12.54,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 5.98,
+        "texto": "You have all been called here, into a labyrinth of sounds and smells, misdirection and misfortune.",
+        "sin_voz": 0.368,
+        "confianza": -0.121
+      },
+      {
+        "inicio": 6.42,
+        "fin": 9.34,
+        "texto": "A labyrinth with no exit, a maze with no prize.",
+        "sin_voz": 0.368,
+        "confianza": -0.121
+      },
+      {
+        "inicio": 10.04,
+        "fin": 12.04,
+        "texto": "You don't even realize that you are trapped.",
+        "sin_voz": 0.368,
+        "confianza": -0.121
+      }
+    ]
+  },
+  "end_comm3.wav": {
+    "duracion": 15.04,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 9.56,
+        "texto": "Your lust for blood has driven you in endless circles, chasing the cries of children in some unseen chamber always seeming so near, yet somehow out of reach.",
+        "sin_voz": 0.028,
+        "confianza": -0.121
+      },
+      {
+        "inicio": 10.0,
+        "fin": 12.34,
+        "texto": "But you will never find them. None of you will.",
+        "sin_voz": 0.028,
+        "confianza": -0.121
+      },
+      {
+        "inicio": 13.02,
+        "fin": 14.44,
+        "texto": "This is where your story ends.",
+        "sin_voz": 0.028,
+        "confianza": -0.121
+      }
+    ]
+  },
+  "end_comm4.wav": {
+    "duracion": 17.03,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 5.38,
+        "texto": "And to you, my brave volunteer, who somehow found this job listing not intended for you.",
+        "sin_voz": 0.042,
+        "confianza": -0.088
+      },
+      {
+        "inicio": 6.16,
+        "fin": 10.52,
+        "texto": "Although there was a way out planned for you, I have a feeling that's not what you want.",
+        "sin_voz": 0.042,
+        "confianza": -0.088
+      },
+      {
+        "inicio": 11.0,
+        "fin": 13.46,
+        "texto": "I have a feeling that you are right where you want to be.",
+        "sin_voz": 0.042,
+        "confianza": -0.088
+      },
+      {
+        "inicio": 14.24,
+        "fin": 16.42,
+        "texto": "I am remaining as well. I am nearby.",
+        "sin_voz": 0.042,
+        "confianza": -0.088
+      }
+    ]
+  },
+  "end_comm6.wav": {
+    "duracion": 7.37,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 6.98,
+        "texto": "And to you monsters trapped in the corridors, be still, and give up your spirits. They don't belong to you.",
+        "sin_voz": 0.215,
+        "confianza": -0.143
+      }
+    ]
+  },
+  "end_comm7.wav": {
+    "duracion": 6.31,
+    "segmentos": [
+      {
+        "inicio": 0.43,
+        "fin": 5.72,
+        "texto": "Most of you, I believe, smoke clears.",
+        "sin_voz": 0.297,
+        "confianza": -0.443
+      }
+    ]
+  },
+  "end_comm8.wav": {
+    "duracion": 8.68,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 8.08,
+        "texto": "Although for one of you, the darkest pit of hell has opened to swallow you whole, so don't keep the devil waiting, old friend.",
+        "sin_voz": 0.06,
+        "confianza": -0.148
+      }
+    ]
+  },
+  "end_comm9.wav": {
+    "duracion": 7.25,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 3.9,
+        "texto": "My daughter, if you can hear me, I knew you would return as well.",
+        "sin_voz": 0.086,
+        "confianza": -0.087
+      },
+      {
+        "inicio": 4.6,
+        "fin": 6.56,
+        "texto": "It's in your nature to protect the innocent.",
+        "sin_voz": 0.086,
+        "confianza": -0.087
+      }
+    ]
+  },
+  "Fascinating.mp3": {
+    "duracion": 4.6,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 3.76,
+        "texto": "Fascinating what they have become.",
+        "sin_voz": 0.018,
+        "confianza": -0.474
+      }
+    ]
+  },
+  "Fruitpunch.wav": {
+    "duracion": 1.46,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 1.28,
+        "texto": "Fruit Bunch For Everyone",
+        "sin_voz": 0.017,
+        "confianza": -0.455
+      }
+    ]
+  },
+  "Good-1.wav": {
+    "duracion": 13.66,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.76,
+        "texto": "Congratulations on completing your work week.",
+        "sin_voz": 0.049,
+        "confianza": -0.152
+      },
+      {
+        "inicio": 3.26,
+        "fin": 8.86,
+        "texto": "We apologize if your situation wasn't presented to you in a completely honest fashion when you first started,",
+        "sin_voz": 0.049,
+        "confianza": -0.152
+      },
+      {
+        "inicio": 9.24,
+        "fin": 12.94,
+        "texto": "but it was important that your intentions and actions be genuine.",
+        "sin_voz": 0.049,
+        "confianza": -0.152
+      }
+    ]
+  },
+  "Good-2.wav": {
+    "duracion": 10.97,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 4.12,
+        "texto": "Here at Fazbear Entertainment, we value fun, family, and food.",
+        "sin_voz": 0.008,
+        "confianza": -0.106
+      },
+      {
+        "inicio": 4.12,
+        "fin": 10.46,
+        "texto": "But more importantly, we value our commitment to atoning for past mistakes and tying up loose ends.",
+        "sin_voz": 0.008,
+        "confianza": -0.106
+      }
+    ]
+  },
+  "Good-3.wav": {
+    "duracion": 8.15,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 1.22,
+        "texto": "Thank you for your participation.",
+        "sin_voz": 0.009,
+        "confianza": -0.164
+      },
+      {
+        "inicio": 2.02,
+        "fin": 7.68,
+        "texto": "There is no need for you to return to work next week, as Fazbear Entertainment is no longer a corporate entity.",
+        "sin_voz": 0.009,
+        "confianza": -0.164
+      }
+    ]
+  },
+  "Good-4.wav": {
+    "duracion": 8.12,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.16,
+        "texto": "Please accept this certificate of completion.",
+        "sin_voz": 0.002,
+        "confianza": -0.149
+      },
+      {
+        "inicio": 2.86,
+        "fin": 6.06,
+        "texto": "Goodbye for now, and thank you for taking this journey with us.",
+        "sin_voz": 0.002,
+        "confianza": -0.149
+      }
+    ]
+  },
+  "happyfamily.wav": {
+    "duracion": 3.66,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.6,
+        "texto": "One big happy family.",
+        "sin_voz": 0.025,
+        "confianza": -0.368
+      }
+    ]
+  },
+  "heardyourcall.wav": {
+    "duracion": 1.95,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.0,
+        "texto": "I heard your call.",
+        "sin_voz": 0.081,
+        "confianza": -0.408
+      }
+    ]
+  },
+  "home2.wav": {
+    "duracion": 2.28,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 1.6,
+        "texto": "It feels like home.",
+        "sin_voz": 0.054,
+        "confianza": -0.397
+      }
+    ]
+  },
+  "HowcanIresist.mp3": {
+    "duracion": 5.9,
+    "segmentos": [
+      {
+        "inicio": 0.34,
+        "fin": 5.34,
+        "texto": "How can I resist a promise such as this?",
+        "sin_voz": 0.094,
+        "confianza": -0.298
+      }
+    ]
+  },
+  "Ialwayscomeback.mp3": {
+    "duracion": 3.71,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.4,
+        "texto": "I always come back.",
+        "sin_voz": 0.059,
+        "confianza": -0.371
+      }
+    ]
+  },
+  "Iamcadet.wav": {
+    "duracion": 7.73,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 7.52,
+        "texto": "I am a candy cadet. Come get your candy here. I have candy all day, every day. Candy. Candy. Candy.",
+        "sin_voz": 0.009,
+        "confianza": -0.127
+      }
+    ]
+  },
+  "Insanity-1.wav": {
+    "duracion": 9.45,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 8.9,
+        "texto": "Congratulations! You went somewhere you weren't supposed to go, saw something you weren't supposed to see, and prevented a tidy resolution to a messy problem.",
+        "sin_voz": 0.03,
+        "confianza": -0.125
+      }
+    ]
+  },
+  "Insanity-2.wav": {
+    "duracion": 2.17,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 1.7,
+        "texto": "Needless to say, you're fired.",
+        "sin_voz": 0.004,
+        "confianza": -0.247
+      }
+    ]
+  },
+  "Insanity-3.wav": {
+    "duracion": 10.3,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.94,
+        "texto": "But before you go, take this certificate of insanity.",
+        "sin_voz": 0.008,
+        "confianza": -0.111
+      },
+      {
+        "inicio": 3.46,
+        "fin": 6.42,
+        "texto": "We're giving it to you to ensure that no one believes you",
+        "sin_voz": 0.008,
+        "confianza": -0.111
+      },
+      {
+        "inicio": 6.42,
+        "fin": 9.72,
+        "texto": "and to ensure that we can promptly replace you without incident.",
+        "sin_voz": 0.008,
+        "confianza": -0.111
+      }
+    ]
+  },
+  "Insanity-4.wav": {
+    "duracion": 3.47,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.86,
+        "texto": "There is a truck waiting for you outside. Take care.",
+        "sin_voz": 0.004,
+        "confianza": -0.155
+      }
+    ]
+  },
+  "introrecording04e.mp3": {
+    "duracion": 102.65,
+    "segmentos": [
+      {
+        "inicio": 0.02,
+        "fin": 14.83,
+        "texto": "begin tape leaving dead space one the purpose of this tape is following audio stimuli if you",
+        "sin_voz": 0.102,
+        "confianza": -0.09
+      },
+      {
+        "inicio": 14.83,
+        "fin": 26.61,
+        "texto": "are playing that you've been checking outside it as you were instructed special obligations",
+        "sin_voz": 0.102,
+        "confianza": -0.09
+      },
+      {
+        "inicio": 26.61,
+        "fin": 32.85,
+        "texto": "under paragraph four follow these instructions document response times then safely secure the",
+        "sin_voz": 0.102,
+        "confianza": -0.09
+      },
+      {
+        "inicio": 32.85,
+        "fin": 56.56,
+        "texto": "space before leaving upon sealing the room you are not to return in three two one begin audio",
+        "sin_voz": 0.102,
+        "confianza": -0.09
+      },
+      {
+        "inicio": 56.56,
+        "fin": 102.54,
+        "texto": "prompt in three, two, one. Begin audio prompt in three, two, one. Begin audio prompt in three.",
+        "sin_voz": 0.436,
+        "confianza": -0.109
+      }
+    ]
+  },
+  "Itsstillme.mp3": {
+    "duracion": 5.45,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 4.88,
+        "texto": "You may not recognize me at first, but I assure you, it's still me.",
+        "sin_voz": 0.082,
+        "confianza": -0.177
+      }
+    ]
+  },
+  "jointheparty.wav": {
+    "duracion": 5.72,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 5.4,
+        "texto": "Thanks for letting me join the party. I'll try not to disappoint.",
+        "sin_voz": 0.044,
+        "confianza": -0.238
+      }
+    ]
+  },
+  "jump.wav": {
+    "duracion": 0.24,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 29.98,
+        "texto": "Thanks for watching!",
+        "sin_voz": 0.83,
+        "confianza": -0.679
+      }
+    ]
+  },
+  "Just Add Water.wav": {
+    "duracion": 96.0,
+    "segmentos": []
+  },
+  "knockknock2.wav": {
+    "duracion": 4.49,
+    "segmentos": [
+      {
+        "inicio": 0.21,
+        "fin": 4.21,
+        "texto": "Knock knock! I'm here!",
+        "sin_voz": 0.386,
+        "confianza": -0.51
+      }
+    ]
+  },
+  "laser.wav": {
+    "duracion": 0.11,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 29.98,
+        "texto": "Thanks for watching!",
+        "sin_voz": 0.789,
+        "confianza": -0.59
+      }
+    ]
+  },
+  "laugh1.wav": {
+    "duracion": 4.16,
+    "segmentos": []
+  },
+  "laugh3.wav": {
+    "duracion": 2.48,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.0,
+        "texto": "Ha, ha, ha, ha.",
+        "sin_voz": 0.812,
+        "confianza": -0.871
+      }
+    ]
+  },
+  "Lemonade_2.wav": {
+    "duracion": 1.91,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 1.72,
+        "texto": "Lemonade for Everone",
+        "sin_voz": 0.062,
+        "confianza": -0.599
+      }
+    ]
+  },
+  "Mediocre-1.wav": {
+    "duracion": 8.79,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 8.16,
+        "texto": "Congratulations! You've completed a full week on the job and you've done it in such a lackluster way that no one is proud or disappointed.",
+        "sin_voz": 0.014,
+        "confianza": -0.101
+      }
+    ]
+  },
+  "Mediocre-2.wav": {
+    "duracion": 8.94,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 8.3,
+        "texto": "It's a fine line to walk, but you did it, completing your job with such an efficient level of laziness that we're surprised you're able to dress yourself in the morning.",
+        "sin_voz": 0.033,
+        "confianza": -0.077
+      }
+    ]
+  },
+  "Mediocre-3.wav": {
+    "duracion": 8.24,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 4.64,
+        "texto": "While such a minimalist work ethic is rare, it doesn't mean that we want you back.",
+        "sin_voz": 0.009,
+        "confianza": -0.131
+      },
+      {
+        "inicio": 4.64,
+        "fin": 7.72,
+        "texto": "In fact, it means you should look for employment elsewhere.",
+        "sin_voz": 0.009,
+        "confianza": -0.131
+      }
+    ]
+  },
+  "Mediocre-4.wav": {
+    "duracion": 12.65,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 3.38,
+        "texto": "But before you go, take this certificate of mediocrity.",
+        "sin_voz": 0.007,
+        "confianza": -0.157
+      },
+      {
+        "inicio": 3.92,
+        "fin": 4.84,
+        "texto": "You should be proud.",
+        "sin_voz": 0.007,
+        "confianza": -0.157
+      },
+      {
+        "inicio": 5.3,
+        "fin": 9.02,
+        "texto": "You stood on two feet and convinced someone that you could do something,",
+        "sin_voz": 0.007,
+        "confianza": -0.157
+      },
+      {
+        "inicio": 9.38,
+        "fin": 10.6,
+        "texto": "when in fact you couldn't.",
+        "sin_voz": 0.007,
+        "confianza": -0.157
+      },
+      {
+        "inicio": 10.94,
+        "fin": 11.84,
+        "texto": "Now get out.",
+        "sin_voz": 0.007,
+        "confianza": -0.157
+      }
+    ]
+  },
+  "notexpected.wav": {
+    "duracion": 2.74,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.0,
+        "texto": "You're not who I expected to see.",
+        "sin_voz": 0.038,
+        "confianza": -0.177
+      }
+    ]
+  },
+  "offguard.wav": {
+    "duracion": 2.41,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.0,
+        "texto": "Did I catch you off guard?",
+        "sin_voz": 0.04,
+        "confianza": -0.333
+      }
+    ]
+  },
+  "Part2A.wav": {
+    "duracion": 75.45,
+    "segmentos": [
+      {
+        "inicio": 0.38,
+        "fin": 2.8,
+        "texto": "Congratulations on completing your first day.",
+        "sin_voz": 0.001,
+        "confianza": -0.229
+      },
+      {
+        "inicio": 4.54,
+        "fin": 5.9,
+        "texto": "It isn't over just yet.",
+        "sin_voz": 0.001,
+        "confianza": -0.229
+      },
+      {
+        "inicio": 6.7,
+        "fin": 7.72,
+        "texto": "There is another aspect,",
+        "sin_voz": 0.001,
+        "confianza": -0.229
+      },
+      {
+        "inicio": 10.3,
+        "fin": 12.54,
+        "texto": "and that is inspecting and salvaging",
+        "sin_voz": 0.001,
+        "confianza": -0.229
+      },
+      {
+        "inicio": 12.54,
+        "fin": 14.12,
+        "texto": "any animatronics found.",
+        "sin_voz": 0.001,
+        "confianza": -0.229
+      },
+      {
+        "inicio": 16.96,
+        "fin": 18.26,
+        "texto": "Things are found here quite often,",
+        "sin_voz": 0.001,
+        "confianza": -0.229
+      },
+      {
+        "inicio": 18.82,
+        "fin": 20.42,
+        "texto": "and while we aren't sure why,",
+        "sin_voz": 0.001,
+        "confianza": -0.229
+      },
+      {
+        "inicio": 20.94,
+        "fin": 24.0,
+        "texto": "what we do know is that they can be used for parts,",
+        "sin_voz": 0.001,
+        "confianza": -0.229
+      },
+      {
+        "inicio": 24.44,
+        "fin": 26.9,
+        "texto": "which can mean a much-needed revenue boost",
+        "sin_voz": 0.001,
+        "confianza": -0.229
+      },
+      {
+        "inicio": 26.9,
+        "fin": 28.34,
+        "texto": "before starting your next day.",
+        "sin_voz": 0.001,
+        "confianza": -0.229
+      },
+      {
+        "inicio": 39.36,
+        "fin": 41.32,
+        "texto": "You get no money for the salvage.",
+        "sin_voz": 0.001,
+        "confianza": -0.229
+      },
+      {
+        "inicio": 41.82,
+        "fin": 42.66,
+        "texto": "Choose to keep it,",
+        "sin_voz": 0.001,
+        "confianza": -0.229
+      },
+      {
+        "inicio": 42.66,
+        "fin": 45.69,
+        "texto": "and you run the risk of certain things,",
+        "sin_voz": 0.001,
+        "confianza": -0.229
+      },
+      {
+        "inicio": 45.85,
+        "fin": 47.09,
+        "texto": "namely death,",
+        "sin_voz": 0.001,
+        "confianza": -0.229
+      },
+      {
+        "inicio": 47.57,
+        "fin": 48.75,
+        "texto": "should the item in question",
+        "sin_voz": 0.001,
+        "confianza": -0.229
+      },
+      {
+        "inicio": 52.29,
+        "fin": 67.07,
+        "texto": "If you do decide to try to salvage it, use the taser.",
+        "sin_voz": 0.039,
+        "confianza": -0.151
+      },
+      {
+        "inicio": 67.07,
+        "fin": 70.07,
+        "texto": "You can use it three times without damaging the hardware.",
+        "sin_voz": 0.039,
+        "confianza": -0.151
+      },
+      {
+        "inicio": 70.07,
+        "fin": 75.07,
+        "texto": "Every use over three, however, will decrease the item's salvage value.",
+        "sin_voz": 0.039,
+        "confianza": -0.151
+      }
+    ]
+  },
+  "Part2C.wav": {
+    "duracion": 18.82,
+    "segmentos": [
+      {
+        "inicio": 0.47,
+        "fin": 3.15,
+        "texto": "Before you is an animatronic found in the back alley.",
+        "sin_voz": 0.116,
+        "confianza": -0.201
+      },
+      {
+        "inicio": 3.67,
+        "fin": 17.02,
+        "texto": "We are unsure of its origin, or if you choose to, you can throw it back into the alley where you found it.",
+        "sin_voz": 0.116,
+        "confianza": -0.201
+      },
+      {
+        "inicio": 17.32,
+        "fin": 18.56,
+        "texto": "Please make your choice now.",
+        "sin_voz": 0.116,
+        "confianza": -0.201
+      }
+    ]
+  },
+  "prompt1.wav": {
+    "duracion": 33.31,
+    "segmentos": [
+      {
+        "inicio": 0.27,
+        "fin": 3.43,
+        "texto": "You have chosen to proceed with the maintenance checklist.",
+        "sin_voz": 0.123,
+        "confianza": -0.166
+      },
+      {
+        "inicio": 4.09,
+        "fin": 12.01,
+        "texto": "Remember, use your company-issued taser state if you feel that it's becoming unstable or aggressive.",
+        "sin_voz": 0.123,
+        "confianza": -0.166
+      },
+      {
+        "inicio": 12.85,
+        "fin": 22.5,
+        "texto": "You can only use it three times before in three, two, one.",
+        "sin_voz": 0.123,
+        "confianza": -0.166
+      }
+    ]
+  },
+  "prompt2.wav": {
+    "duracion": 18.65,
+    "segmentos": [
+      {
+        "inicio": 1.74,
+        "fin": 5.9,
+        "texto": "Begin audio prompt in three, two, one.",
+        "sin_voz": 0.036,
+        "confianza": -0.44
+      },
+      {
+        "inicio": 16.92,
+        "fin": 18.22,
+        "texto": "Document results.",
+        "sin_voz": 0.036,
+        "confianza": -0.44
+      }
+    ]
+  },
+  "prompt3.wav": {
+    "duracion": 20.93,
+    "segmentos": [
+      {
+        "inicio": 1.65,
+        "fin": 22.55,
+        "texto": "begin audio prompt in 3 2 1 document results",
+        "sin_voz": 0.041,
+        "confianza": -0.427
+      }
+    ]
+  },
+  "prompt4.wav": {
+    "duracion": 14.6,
+    "segmentos": [
+      {
+        "inicio": 1.49,
+        "fin": 5.63,
+        "texto": "Begin audio prompt in 3, 2, 1.",
+        "sin_voz": 0.042,
+        "confianza": -0.376
+      },
+      {
+        "inicio": 10.85,
+        "fin": 14.05,
+        "texto": "Document results.",
+        "sin_voz": 0.042,
+        "confianza": -0.376
+      }
+    ]
+  },
+  "prompt5.wav": {
+    "duracion": 38.8,
+    "segmentos": [
+      {
+        "inicio": 0.82,
+        "fin": 4.94,
+        "texto": "Begin audio prompt in 3, 2, 1.",
+        "sin_voz": 0.066,
+        "confianza": -0.302
+      },
+      {
+        "inicio": 37.46,
+        "fin": 38.54,
+        "texto": "Document results.",
+        "sin_voz": 0.066,
+        "confianza": -0.302
+      }
+    ]
+  },
+  "rain.mp3": {
+    "duracion": 147.32,
+    "segmentos": [
+      {
+        "inicio": 0.78,
+        "fin": 30.76,
+        "texto": "Thank you.",
+        "sin_voz": 0.842,
+        "confianza": -0.481
+      }
+    ]
+  },
+  "returnlater.wav": {
+    "duracion": 3.88,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 3.7,
+        "texto": "Return to Candy Cadet again, and maybe I will tell you a story?",
+        "sin_voz": 0.002,
+        "confianza": -0.1
+      }
+    ]
+  },
+  "round.wav": {
+    "duracion": 0.93,
+    "segmentos": []
+  },
+  "score.wav": {
+    "duracion": 1.1,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 29.98,
+        "texto": "Thanks for watching!",
+        "sin_voz": 0.806,
+        "confianza": -0.762
+      }
+    ]
+  },
+  "shouldhaveknown1.wav": {
+    "duracion": 2.74,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.0,
+        "texto": "You should have known I'd find you.",
+        "sin_voz": 0.091,
+        "confianza": -0.225
+      }
+    ]
+  },
+  "story1.wav": {
+    "duracion": 42.19,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 4.6,
+        "texto": "Now I will tell you a story, a story about a kind man who would visit five oftens and",
+        "sin_voz": 0.005,
+        "confianza": -0.06
+      },
+      {
+        "inicio": 4.6,
+        "fin": 6.12,
+        "texto": "bring them toys and gladness.",
+        "sin_voz": 0.005,
+        "confianza": -0.06
+      },
+      {
+        "inicio": 6.8,
+        "fin": 11.02,
+        "texto": "The man lived alone, and lived in fear that someone might break into the house of one",
+        "sin_voz": 0.005,
+        "confianza": -0.06
+      },
+      {
+        "inicio": 11.02,
+        "fin": 16.04,
+        "texto": "of the five children, so he adopted all five, and brought them together in one place, in",
+        "sin_voz": 0.005,
+        "confianza": -0.06
+      },
+      {
+        "inicio": 16.04,
+        "fin": 16.76,
+        "texto": "his own home.",
+        "sin_voz": 0.005,
+        "confianza": -0.06
+      },
+      {
+        "inicio": 17.38,
+        "fin": 21.94,
+        "texto": "He promised them to never leave them, and they promised to always come home, and never",
+        "sin_voz": 0.005,
+        "confianza": -0.06
+      },
+      {
+        "inicio": 21.94,
+        "fin": 22.94,
+        "texto": "stay out too late.",
+        "sin_voz": 0.005,
+        "confianza": -0.06
+      },
+      {
+        "inicio": 23.58,
+        "fin": 28.96,
+        "texto": "He left one day to buy food, his heart being filled with gladness, but returned to find",
+        "sin_voz": 0.005,
+        "confianza": -0.06
+      },
+      {
+        "inicio": 28.96,
+        "fin": 34.04,
+        "texto": "that the burglar had chosen his home, and killed all five of the children. The man could only",
+        "sin_voz": 0.013,
+        "confianza": -0.078
+      },
+      {
+        "inicio": 34.04,
+        "fin": 39.16,
+        "texto": "afford one coffin, so he stitched the five bodies together to make one, and buried the child.",
+        "sin_voz": 0.013,
+        "confianza": -0.078
+      },
+      {
+        "inicio": 39.86,
+        "fin": 42.06,
+        "texto": "That night, there was a knock at the door.",
+        "sin_voz": 0.013,
+        "confianza": -0.078
+      }
+    ]
+  },
+  "story2b.wav": {
+    "duracion": 44.02,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.16,
+        "texto": "Now I will tell you a story about a little boy.",
+        "sin_voz": 0.002,
+        "confianza": -0.112
+      },
+      {
+        "inicio": 2.84,
+        "fin": 7.04,
+        "texto": "He had already a snake that he kept in a metal cage, whose hunger could not be satisfied.",
+        "sin_voz": 0.002,
+        "confianza": -0.112
+      },
+      {
+        "inicio": 7.74,
+        "fin": 11.6,
+        "texto": "One day, the boy found five baby kittens outside his house.",
+        "sin_voz": 0.002,
+        "confianza": -0.112
+      },
+      {
+        "inicio": 12.28,
+        "fin": 14.66,
+        "texto": "He brought them inside and kept them in a shoebox.",
+        "sin_voz": 0.002,
+        "confianza": -0.112
+      },
+      {
+        "inicio": 15.42,
+        "fin": 19.72,
+        "texto": "He knew that the snake might kill them, but could not bring himself to get rid of the snake.",
+        "sin_voz": 0.002,
+        "confianza": -0.112
+      },
+      {
+        "inicio": 20.06,
+        "fin": 26.68,
+        "texto": "He knew that if he chose one kitten to feed to the snake, it might be satisfied, but he could not choose.",
+        "sin_voz": 0.002,
+        "confianza": -0.112
+      },
+      {
+        "inicio": 27.14,
+        "fin": 29.78,
+        "texto": "So, he went to bed, leaving the cage open.",
+        "sin_voz": 0.002,
+        "confianza": -0.112
+      },
+      {
+        "inicio": 30.5,
+        "fin": 34.44,
+        "texto": "The snake went to the shoebox, chose a kitten at random, and ate it.",
+        "sin_voz": 0.016,
+        "confianza": -0.123
+      },
+      {
+        "inicio": 34.88,
+        "fin": 39.5,
+        "texto": "After five nights had gone by, the boy was full of regret, and cut snake open.",
+        "sin_voz": 0.016,
+        "confianza": -0.123
+      },
+      {
+        "inicio": 40.12,
+        "fin": 43.78,
+        "texto": "He pieced the remains together, and put the kitten back into the shoebox.",
+        "sin_voz": 0.016,
+        "confianza": -0.123
+      }
+    ]
+  },
+  "story3b.wav": {
+    "duracion": 41.64,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 3.76,
+        "texto": "Now I will tell you a story about a young woman who was sealed in a small room.",
+        "sin_voz": 0.003,
+        "confianza": -0.101
+      },
+      {
+        "inicio": 4.44,
+        "fin": 6.92,
+        "texto": "In the room was a furnace, and five keys.",
+        "sin_voz": 0.003,
+        "confianza": -0.101
+      },
+      {
+        "inicio": 7.62,
+        "fin": 12.0,
+        "texto": "She was told that each of the five keys would unlock one of five doors outside her room.",
+        "sin_voz": 0.003,
+        "confianza": -0.101
+      },
+      {
+        "inicio": 12.72,
+        "fin": 16.28,
+        "texto": "Inside each room was a child that she could take with her as she fled the building.",
+        "sin_voz": 0.003,
+        "confianza": -0.101
+      },
+      {
+        "inicio": 16.96,
+        "fin": 21.0,
+        "texto": "But she was only allowed to leave her own room with one key, not all five.",
+        "sin_voz": 0.003,
+        "confianza": -0.101
+      },
+      {
+        "inicio": 21.52,
+        "fin": 26.32,
+        "texto": "Desperate to find a way to save all five children, the woman melted the five keys together in",
+        "sin_voz": 0.003,
+        "confianza": -0.101
+      },
+      {
+        "inicio": 26.32,
+        "fin": 32.76,
+        "texto": "furnace to create a single key, hoping it would unlock all five doors. Of course, it did not work",
+        "sin_voz": 0.018,
+        "confianza": -0.047
+      },
+      {
+        "inicio": 32.76,
+        "fin": 38.34,
+        "texto": "that way. Now her key opened none of the doors. Rather than leaving her room with a key to one",
+        "sin_voz": 0.018,
+        "confianza": -0.047
+      },
+      {
+        "inicio": 38.34,
+        "fin": 41.4,
+        "texto": "life, she had taken with her the key to five deaths.",
+        "sin_voz": 0.018,
+        "confianza": -0.047
+      }
+    ]
+  },
+  "surprise2.wav": {
+    "duracion": 3.0,
+    "segmentos": [
+      {
+        "inicio": 0.94,
+        "fin": 2.94,
+        "texto": "pleasant surprise!",
+        "sin_voz": 0.223,
+        "confianza": -0.698
+      }
+    ]
+  },
+  "Tape03.mp3": {
+    "duracion": 85.22,
+    "segmentos": [
+      {
+        "inicio": 0.14,
+        "fin": 10.24,
+        "texto": "It's only now that I understand the depth of this monster that as if what he had already done wasn't enough",
+        "sin_voz": 0.164,
+        "confianza": -0.207
+      },
+      {
+        "inicio": 10.46,
+        "fin": 23.64,
+        "texto": "He found a new way to denizens the loss of every small souls trapped in prisons of mine",
+        "sin_voz": 0.164,
+        "confianza": -0.207
+      },
+      {
+        "inicio": 23.64,
+        "fin": 51.93,
+        "texto": "Not until I undo what he has done and heal this wound inflicted on me",
+        "sin_voz": 0.164,
+        "confianza": -0.207
+      },
+      {
+        "inicio": 52.37,
+        "fin": 60.04,
+        "texto": "He said some what it was",
+        "sin_voz": 0.164,
+        "confianza": -0.207
+      },
+      {
+        "inicio": 60.38,
+        "fin": 82.16,
+        "texto": "He overpowered him all back all of them together",
+        "sin_voz": 0.164,
+        "confianza": -0.207
+      }
+    ]
+  },
+  "tell.wav": {
+    "duracion": 2.48,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.36,
+        "texto": "Tell anyone about this and I cut your throat.",
+        "sin_voz": 0.004,
+        "confianza": -0.17
+      }
+    ]
+  },
+  "Thatwaseasier.mp3": {
+    "duracion": 4.16,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 3.04,
+        "texto": "That was easier than I thought it would be.",
+        "sin_voz": 0.009,
+        "confianza": -0.291
+      }
+    ]
+  },
+  "togetheragain.wav": {
+    "duracion": 2.69,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.0,
+        "texto": "TOGETHER AGAIN!",
+        "sin_voz": 0.026,
+        "confianza": -0.297
+      }
+    ]
+  },
+  "tutorial01.wav": {
+    "duracion": 47.4,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 4.44,
+        "texto": "Let's see how much cash you had left over after purchasing your franchise package.",
+        "sin_voz": 0.0,
+        "confianza": -0.137
+      },
+      {
+        "inicio": 5.12,
+        "fin": 7.28,
+        "texto": "Great! That should be more than enough.",
+        "sin_voz": 0.0,
+        "confianza": -0.137
+      },
+      {
+        "inicio": 7.78,
+        "fin": 8.94,
+        "texto": "Now let's get started.",
+        "sin_voz": 0.0,
+        "confianza": -0.137
+      },
+      {
+        "inicio": 9.68,
+        "fin": 12.06,
+        "texto": "On your left are your product catalogs.",
+        "sin_voz": 0.0,
+        "confianza": -0.137
+      },
+      {
+        "inicio": 12.46,
+        "fin": 17.24,
+        "texto": "You can unlock more expensive catalogs by simply purchasing items for your pizzeria.",
+        "sin_voz": 0.0,
+        "confianza": -0.137
+      },
+      {
+        "inicio": 17.76,
+        "fin": 23.08,
+        "texto": "Use the arrows in the bottom right of the item window to browse the products for each catalog.",
+        "sin_voz": 0.0,
+        "confianza": -0.137
+      },
+      {
+        "inicio": 24.0,
+        "fin": 29.48,
+        "texto": "When you're finished shopping, click the button labeled Blueprint Mode to place your items.",
+        "sin_voz": 0.0,
+        "confianza": -0.137
+      },
+      {
+        "inicio": 30.0,
+        "fin": 37.3,
+        "texto": "You can switch back and forth between Catalog mode and Blueprint mode as often as you like before opening your doors to the public.",
+        "sin_voz": 0.013,
+        "confianza": -0.141
+      },
+      {
+        "inicio": 38.14,
+        "fin": 44.02,
+        "texto": "When you're ready to open your restaurant for business for the day, click the button labeled Finished in Blueprint mode.",
+        "sin_voz": 0.013,
+        "confianza": -0.141
+      },
+      {
+        "inicio": 44.56,
+        "fin": 46.6,
+        "texto": "Give it a try and do some shopping!",
+        "sin_voz": 0.013,
+        "confianza": -0.141
+      }
+    ]
+  },
+  "tutorial02.wav": {
+    "duracion": 92.68,
+    "segmentos": [
+      {
+        "inicio": 0.08,
+        "fin": 3.62,
+        "texto": "Your restaurant is now officially open. Awesome!",
+        "sin_voz": 0.005,
+        "confianza": -0.092
+      },
+      {
+        "inicio": 4.26,
+        "fin": 6.16,
+        "texto": "That doesn't mean your job is finished, however.",
+        "sin_voz": 0.005,
+        "confianza": -0.092
+      },
+      {
+        "inicio": 6.82,
+        "fin": 10.88,
+        "texto": "You have a lot of work to do while patrons eat their pizza in the other room.",
+        "sin_voz": 0.005,
+        "confianza": -0.092
+      },
+      {
+        "inicio": 11.72,
+        "fin": 16.32,
+        "texto": "From your terminal, you have supplies to buy, papers to print, and repairs to make.",
+        "sin_voz": 0.005,
+        "confianza": -0.092
+      },
+      {
+        "inicio": 17.0,
+        "fin": 22.78,
+        "texto": "Once you've taken care of all the items on your to-do list, you can log off for the day and get out of there.",
+        "sin_voz": 0.005,
+        "confianza": -0.092
+      },
+      {
+        "inicio": 23.34,
+        "fin": 28.96,
+        "texto": "Money for supplies and repairs comes out of petty cash, so don't worry about it coming out of your pocket.",
+        "sin_voz": 0.005,
+        "confianza": -0.092
+      },
+      {
+        "inicio": 28.96,
+        "fin": 33.62,
+        "texto": "it. We've got you covered. The only money you have to worry about is if you choose to",
+        "sin_voz": 0.024,
+        "confianza": -0.092
+      },
+      {
+        "inicio": 33.62,
+        "fin": 39.78,
+        "texto": "upgrade any of the equipment in your office. Now, onto other matters. Something to be aware",
+        "sin_voz": 0.024,
+        "confianza": -0.092
+      },
+      {
+        "inicio": 39.78,
+        "fin": 44.56,
+        "texto": "of is that the ventilation system and your terminal are pretty loud, and may prevent",
+        "sin_voz": 0.024,
+        "confianza": -0.092
+      },
+      {
+        "inicio": 44.56,
+        "fin": 49.48,
+        "texto": "you from hearing things in adjoining air vents. That won't be a problem if there is nothing",
+        "sin_voz": 0.024,
+        "confianza": -0.092
+      },
+      {
+        "inicio": 49.48,
+        "fin": 54.46,
+        "texto": "in the vents. However, if you feel that something might be in the vents, you have a few tools",
+        "sin_voz": 0.024,
+        "confianza": -0.092
+      },
+      {
+        "inicio": 54.46,
+        "fin": 57.18,
+        "texto": "at your disposal to protect yourself.",
+        "sin_voz": 0.005,
+        "confianza": -0.104
+      },
+      {
+        "inicio": 57.18,
+        "fin": 61.92,
+        "texto": "You can shut off your terminal and the ventilation system at any time to decrease the amount",
+        "sin_voz": 0.005,
+        "confianza": -0.104
+      },
+      {
+        "inicio": 61.92,
+        "fin": 64.42,
+        "texto": "of attention you are drawing to yourself.",
+        "sin_voz": 0.005,
+        "confianza": -0.104
+      },
+      {
+        "inicio": 64.42,
+        "fin": 69.64,
+        "texto": "Also, shining your light directly into a vent will most likely prevent anything from jumping",
+        "sin_voz": 0.005,
+        "confianza": -0.104
+      },
+      {
+        "inicio": 69.64,
+        "fin": 70.9,
+        "texto": "out.",
+        "sin_voz": 0.005,
+        "confianza": -0.104
+      },
+      {
+        "inicio": 70.9,
+        "fin": 74.7,
+        "texto": "You also have three tools available from the terminal itself.",
+        "sin_voz": 0.005,
+        "confianza": -0.104
+      },
+      {
+        "inicio": 74.7,
+        "fin": 80.2,
+        "texto": "There is a motion detector, an audio decoy, and a secondary ventilation unit.",
+        "sin_voz": 0.005,
+        "confianza": -0.104
+      },
+      {
+        "inicio": 80.2,
+        "fin": 85.96,
+        "texto": "Keep in mind, however, that you can only have one of these active at any given time.",
+        "sin_voz": 0.007,
+        "confianza": -0.206
+      },
+      {
+        "inicio": 85.96,
+        "fin": 87.32,
+        "texto": "Now get to it!",
+        "sin_voz": 0.007,
+        "confianza": -0.206
+      },
+      {
+        "inicio": 87.32,
+        "fin": 92.7,
+        "texto": "Simply log off when you've completed your tasks for the day, and you can go get some coffee.",
+        "sin_voz": 0.007,
+        "confianza": -0.206
+      }
+    ]
+  },
+  "tutorial03.wav": {
+    "duracion": 19.05,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.7,
+        "texto": "Great job! It looks like you're getting the hang of this.",
+        "sin_voz": 0.011,
+        "confianza": -0.095
+      },
+      {
+        "inicio": 3.2,
+        "fin": 6.3,
+        "texto": "Now let's just focus on getting you through your first week.",
+        "sin_voz": 0.011,
+        "confianza": -0.095
+      },
+      {
+        "inicio": 6.82,
+        "fin": 11.44,
+        "texto": "There's a big party here Saturday, and you should view that day as your ultimate test.",
+        "sin_voz": 0.011,
+        "confianza": -0.095
+      },
+      {
+        "inicio": 11.98,
+        "fin": 18.78,
+        "texto": "Make it through Saturday, and you will have proven yourself as the successful entrepreneur that we all know you can be.",
+        "sin_voz": 0.011,
+        "confianza": -0.095
+      }
+    ]
+  },
+  "tutorial04.wav": {
+    "duracion": 4.84,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 3.56,
+        "texto": "Don't forget Saturday. You want them all to be in one place.",
+        "sin_voz": 0.033,
+        "confianza": -0.119
+      }
+    ]
+  },
+  "twoone3.mp3": {
+    "duracion": 2.0,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.0,
+        "texto": "two, one.",
+        "sin_voz": 0.266,
+        "confianza": -0.846
+      }
+    ]
+  },
+  "whereareyou2.wav": {
+    "duracion": 1.47,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 1.44,
+        "texto": "Where are you?",
+        "sin_voz": 0.093,
+        "confianza": -0.474
+      }
+    ]
+  },
+  "boom.wav": {
+    "duracion": 2.39,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.0,
+        "texto": "You",
+        "sin_voz": 0.859,
+        "confianza": -0.867
+      }
+    ]
+  },
+  "end_comm15.wav": {
+    "duracion": 4.57,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 3.56,
+        "texto": "This ends for all of us in communication.",
+        "sin_voz": 0.008,
+        "confianza": -0.214
+      }
+    ]
+  },
+  "Shh2.mp3": {
+    "duracion": 4.04,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 2.0,
+        "texto": "Shhh!",
+        "sin_voz": 0.889,
+        "confianza": -0.985
+      }
+    ]
+  },
+  "end_comm5.wav": {
+    "duracion": 11.1,
+    "segmentos": [
+      {
+        "inicio": 0.0,
+        "fin": 10.34,
+        "texto": "This place will not be remembered, and the memory of everything that started this can finally begin to fade away, as the agony of every tragedy should.",
+        "sin_voz": 0.04,
+        "confianza": -0.084
+      }
+    ]
+  }
+}

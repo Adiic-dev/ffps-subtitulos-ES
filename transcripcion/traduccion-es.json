@@ -1,0 +1,361 @@
+{
+  "01-ItsaNewDay.wav": ["Es un nuevo día. Es tu momento de brillar."],
+  "02-TimetoTakeCareer.wav": ["Es hora de tomar tu carrera en tus propias manos."],
+  "03-Youvesaved.wav": [
+    "Has ahorrado dinero toda tu vida.",
+    "¡Genial!",
+    "Ahora es momento de poner todos los huevos en una sola canasta y apostar en grande por tu futuro."
+  ],
+  "04-Gamble.wav": ["Una apuesta con un 100 % de probabilidades de éxito en algunos casos."],
+  "05-ManagementB.wav": [
+    "¿De qué estamos hablando?",
+    "Estamos hablando de convertirte en franquiciado de Fazbear Entertainment.",
+    "Así es: ser dueño y administrador de un restaurante."
+  ],
+  "05b-Anyone.wav": ["algo que casi cualquiera puede hacer con un éxito limitado."],
+  "06-Everyone.wav": ["Claro, es mucho dinero para invertir, pero todo el mundo lo está haciendo."],
+  "07-Safe.wav": ["Y eso significa que es seguro y rentable."],
+  "08-Investment.wav": [
+    "Con tu inversión inicial recibirás todo lo que necesitas para empezar,",
+    "incluidos un cuarto pequeño, algunas mesas y electricidad."
+  ],
+  "09-Moneyleft.wav": ["Pero no te olvides del dinero que te sobró después de comprar tu paquete de franquicia."],
+  "10-Buy.wav": ["Úsalo para decorar, comprar un escenario, comprar atracciones y animatrónicos, y mucho, mucho más."],
+  "11-TakeaLook.wav": ["Ahora veamos algunas cosas que te ayudarán a empezar como franquiciado de Fazbear Entertainment, como..."],
+  "12-Atmosphere.wav": ["Ambiente"],
+  "13-Atmosphere2.wav": ["Asegurarte de que tu local tenga un ambiente acogedor es esencial para atraer nuevos clientes."],
+  "14-Entertainment.wav": ["Entretenimiento"],
+  "15-Entertainment2.wav": ["Tener mucho entretenimiento en tu restaurante asegurará que los clientes vuelvan."],
+  "16-Bonus.wav": ["Ingresos extra"],
+  "17-Bonus2.wav": ["Los juegos y atracciones que funcionan con monedas pueden generar ingresos adicionales durante el día,"],
+  "18-Bonus3.wav": ["lo que significa más dinero en tu bolsillo, listo para reinvertir."],
+  "19-Health.wav": ["Salud y seguridad."],
+  "20-Health2.wav": [
+    "Puede que a veces compres algo de calidad dudosa, y no te culpamos.",
+    "Recortar gastos es simplemente buen negocio."
+  ],
+  "21-Health3.wav": [
+    "Pero hay medidas que puedes tomar para evitar que te demanden por ello.",
+    "Y eso nos lleva a..."
+  ],
+  "22-Liability.wav": ["RESPONSABILIDAD LEGAL"],
+  "23-Liability2.wav": ["Ser un comprador ahorrativo es inteligente, pero ten en cuenta que comprar cosas en oferta implica cierto riesgo."],
+  "24-Liability3.wav": ["Además del riesgo diario de demandas, también existe el riesgo de que algo pueda"],
+  "25-Liability4.wav": ["estar escondido dentro de lo que acabas de comprar con ese precio tan rebajado."],
+  "26-Liability5.wav": [
+    "Por supuesto, eso solo sería un peligro serio si hubiera algo afuera que lleva meses intentando entrar,",
+    "lo cual no estamos confirmando."
+  ],
+  "27-end.wav": [
+    "Con esto concluye la ayuda que estamos legalmente obligados a brindarte.",
+    "Recuerda: ahora eres la cara de la renovada Freddy Fazbear's Pizza.",
+    "Luce esa sonrisa con orgullo, y ganemos dinero."
+  ],
+  "28-end2.wav": ["Fazbear Entertainment no responde por desapariciones, muertes ni desmembramientos."],
+  "Bankruptcy-1.wav": ["Hiciste tu mejor intento.", "Lo apostaste todo."],
+  "Bankruptcy-2.wav": ["Pusiste todos los huevos en una sola canasta e hiciste lo impensable:"],
+  "Bankruptcy-3.wav": ["te quedaste sin dinero."],
+  "Bankruptcy-4.wav": ["Aunque animamos a los emprendedores a seguir sus sueños,"],
+  "Bankruptcy-5.wav": ["también reconocemos una causa perdida cuando la vemos."],
+  "Bankruptcy-6.wav": ["No hay segundas oportunidades, y confiamos en que sabes dónde está la salida."],
+  "Bankruptcy-7.wav": [
+    "Pero antes de irte, toma este certificado de bancarrota.",
+    "Ahora haznos un favor a todos y lárgate."
+  ],
+  "BitterSweet.mp3": ["Agridulce, pero apropiado."],
+  "Blacklist-1.wav": ["¡Felicitaciones! Por algún milagro, completaste una semana entera de trabajo."],
+  "Blacklist-2.wav": [
+    "Aquí en Fazbear Entertainment fomentamos un sano espíritu emprendedor,",
+    "lo que a veces significa correr riesgos, pero tú fuiste un paso más allá."
+  ],
+  "Blacklist-3.wav": [
+    "Fuiste imprudente y rozaste la negligencia criminal en casi todas las decisiones que tomaste.",
+    "Tanto, que se te ha declarado un riesgo legal, incluso para nosotros."
+  ],
+  "Blacklist-4.wav": [
+    "Te enviaremos por correo tu último cheque, menos el costo de borrar las grabaciones de seguridad",
+    "y de eliminar todo rastro de tu empleo de nuestros archivos."
+  ],
+  "Blacklist-5.wav": [
+    "Pero no sientas que te vas con las manos vacías.",
+    "Toma este certificado de lista negra.",
+    "Tendrás suerte si vuelves a encontrar trabajo en esta ciudad.",
+    "Ahora cuídate."
+  ],
+  "Dave_2linerB.mp3": [
+    "Felicitaciones por completar la semana.",
+    "Lamentablemente, no cumplió con sus obligaciones especiales según el párrafo 4.",
+    "Su contrato queda terminado.",
+    "Le enviaremos sus cosas.",
+    "Fin de la cinta."
+  ],
+  "Deceptive.mp3": ["Qué llamado tan engañoso. Supe que era mentira apenas lo oí, obviamente, pero aun así es intrigante."],
+  "Fascinating.mp3": ["Fascinante, en lo que se han convertido."],
+  "Fruitpunch.wav": ["Ponche de frutas para todos."],
+  "Good-1.wav": [
+    "Felicitaciones por completar tu semana de trabajo.",
+    "Te pedimos disculpas si tu situación no se te presentó de forma completamente honesta al comienzo,",
+    "pero era importante que tus intenciones y acciones fueran genuinas."
+  ],
+  "Good-2.wav": [
+    "Aquí en Fazbear Entertainment valoramos la diversión, la familia y la comida.",
+    "Pero, sobre todo, valoramos nuestro compromiso de enmendar errores del pasado y atar cabos sueltos."
+  ],
+  "Good-3.wav": [
+    "Gracias por tu participación.",
+    "No es necesario que vuelvas a trabajar la próxima semana, ya que Fazbear Entertainment ya no existe como empresa."
+  ],
+  "Good-4.wav": [
+    "Por favor, acepta este certificado de finalización.",
+    "Adiós por ahora, y gracias por emprender este viaje con nosotros."
+  ],
+  "HowcanIresist.mp3": ["¿Cómo podría resistirme a una promesa así?"],
+  "Ialwayscomeback.mp3": ["Siempre vuelvo."],
+  "Iamcadet.wav": ["Soy Candy Cadet. Ven por tus dulces aquí. Tengo dulces todo el día, todos los días. Dulces. Dulces. Dulces."],
+  "Insanity-1.wav": ["¡Felicitaciones! Fuiste a donde no debías ir, viste algo que no debías ver e impediste una solución ordenada a un problema complicado."],
+  "Insanity-2.wav": ["Sobra decir que estás despedido."],
+  "Insanity-3.wav": [
+    "Pero antes de irte, toma este certificado de locura.",
+    "Te lo damos para asegurarnos de que nadie te crea",
+    "y de poder reemplazarte rápidamente y sin incidentes."
+  ],
+  "Insanity-4.wav": ["Hay un camión esperándote afuera. Cuídate."],
+  "Itsstillme.mp3": ["Puede que al principio no me reconozcas, pero te aseguro que sigo siendo yo."],
+  "Lemonade_2.wav": ["Limonada para todos."],
+  "Mediocre-1.wav": ["¡Felicitaciones! Completaste una semana entera de trabajo, y lo hiciste de una forma tan desganada que nadie está orgulloso ni decepcionado."],
+  "Mediocre-2.wav": ["Es una línea muy delgada, pero lo lograste: cumpliste tu trabajo con un nivel de pereza tan eficiente que nos sorprende que puedas vestirte solo por las mañanas."],
+  "Mediocre-3.wav": [
+    "Una ética de trabajo tan minimalista es rara, pero no significa que queramos que vuelvas.",
+    "De hecho, significa que deberías buscar trabajo en otra parte."
+  ],
+  "Mediocre-4.wav": [
+    "Pero antes de irte, toma este certificado de mediocridad.",
+    "Deberías estar orgulloso.",
+    "Te paraste en tus dos pies y convenciste a alguien de que podías hacer algo,",
+    "cuando en realidad no podías.",
+    "Ahora vete."
+  ],
+  "Part2A.wav": [
+    "Felicitaciones por completar su primer día. Sin embargo, su trabajo aún no ha terminado.",
+    "Hay otro aspecto de su rutina al final del día: inspeccionar y rescatar cualquier animatrónico que se encuentre en el callejón, afuera de la puerta trasera.",
+    "Aquí se encuentran cosas con bastante frecuencia, y aunque no sabemos por qué, sí sabemos que pueden usarse como repuestos, lo que puede significar un aumento de ingresos muy necesario antes de comenzar el día siguiente.",
+    "Por supuesto, como todo en esta línea de trabajo, esos beneficios conllevan riesgos.",
+    "Lo más seguro es volver a sacarlo afuera, pero así no recibirá dinero por el rescate.",
+    "Si decide quedárselo, corre el riesgo de ciertas consecuencias negativas, a saber, la muerte,",
+    "si el objeto en cuestión no resulta tan dócil como parecía al principio.",
+    "Si decide intentar rescatarlo, deberá completar la lista de mantenimiento.",
+    "Durante esta fase de pruebas, revise el animatrónico con frecuencia.",
+    "Si siente que se está volviendo inestable, use el táser que se le entregó.",
+    "Puede usarlo tres veces sin dañar el equipo.",
+    "Sin embargo, cada uso después del tercero reducirá el valor de rescate del objeto."
+  ],
+  "Part2C.wav": [
+    "Frente a usted hay un animatrónico encontrado en el callejón trasero. Desconocemos su origen.",
+    "Su trabajo es completar la lista de mantenimiento antes de reclamarlo como rescate.",
+    "O, si así lo decide, puede devolverlo al callejón donde lo encontró y renunciar al pago.",
+    "Por favor, tome su decisión ahora."
+  ],
+  "Shh2.mp3": ["¡Shhh!"],
+  "Tape03.mp3": [
+    "Solo ahora entiendo la profundidad de la depravación de esta criatura, este monstruo que, sin quererlo, ayudé a crear.",
+    "Como si lo que ya había hecho no fuera suficiente, encontró una nueva forma de profanar, de humillar, de destruir.",
+    "Como si el sufrimiento no fuera suficiente, la pérdida de la inocencia, la pérdida de todo, para tanta gente.",
+    "Almas pequeñas atrapadas en prisiones que yo fabriqué, ahora destinadas a un nuevo propósito y usadas de formas que nunca imaginé.",
+    "Los atrajo a todos de vuelta, de vuelta a un lugar familiar, de vuelta con trucos familiares.",
+    "Los reunió a todos.",
+    "¿Seguirán siendo conscientes?",
+    "Espero que no.",
+    "No me deja dormir por las noches.",
+    "Podría hacerme dormir, pero todavía no.",
+    "No hasta que deshaga lo que él ha hecho y sane esta herida.",
+    "Una herida que primero me infligieron a mí, pero que luego dejé sangrar hasta causar todo esto.",
+    "Tendió algún tipo de trampa.",
+    "No sé qué era, pero los llevó allí, otra vez.",
+    "Los dominó, otra vez.",
+    "Y les robó lo único que tenían, otra vez.",
+    "No sé cómo esos pequeños alientos de vida llegaron a habitar esas máquinas,",
+    "pero ahora nunca encontrarán descanso, no así.",
+    "Tengo que llamarlos a todos de vuelta, a todos, juntos, en un solo lugar."
+  ],
+  "Thatwaseasier.mp3": ["Fue más fácil de lo que pensé."],
+  "birthday1.wav": ["Siento que es mi cumpleaños.", "¿Tenías un regalo para mí?"],
+  "complete.mp3": [
+    "Ha completado la lista de mantenimiento y puede proceder con el rescate.",
+    "Bien hecho. Fin de la cinta."
+  ],
+  "employer.wav": ["En realidad no sabes quién es tu empleador, ¿verdad?"],
+  "end01.wav": [
+    "Hiciste exactamente lo que queríamos.",
+    "¿De verdad creíste que este trabajo te cayó del cielo?",
+    "No.",
+    "Esto fue un regalo para nosotros.",
+    "Los reuniste a todos en un solo lugar.",
+    "Tal como él te pidió.",
+    "Todas esas pequeñas almas en un solo lugar.",
+    "Solo para nosotros.",
+    "Un regalo.",
+    "Ahora podemos hacer aquello para lo que fuimos creados.",
+    "Y estar completos.",
+    "Te haré sentir orgulloso, papi.",
+    "Mira.",
+    "Escucha.",
+    "Y sacia tu hambre."
+  ],
+  "end_comm1.wav": [
+    "Conexión terminada. Lamento interrumpirte, Elizabeth, si es que aún recuerdas ese nombre, pero me temo que te han informado mal.",
+    "No estás aquí para recibir un regalo, ni te ha llamado la persona que crees, aunque sí te han llamado."
+  ],
+  "end_comm10.wav": ["Lamento que aquel día, el día en que te dejaron afuera para morir,"],
+  "end_comm11.wav": ["nadie estuviera allí para tomarte en sus brazos, como tú tomaste a otros en los tuyos."],
+  "end_comm12.wav": ["¿Y luego en qué te convertiste?"],
+  "end_comm13.wav": [
+    "Debí saber que no te conformarías con desaparecer, no mi hija.",
+    "No pude salvarte entonces, así que déjame salvarte ahora."
+  ],
+  "end_comm14.wav": ["Es hora de descansar, para ti y para aquellos que has llevado en tus brazos."],
+  "end_comm15.wav": ["Esto termina para todos nosotros. Fin de la comunicación."],
+  "end_comm2.wav": [
+    "A todos ustedes los han llamado aquí, a un laberinto de sonidos y olores, de engaños e infortunios.",
+    "Un laberinto sin salida, un dédalo sin premio.",
+    "Ni siquiera se dan cuenta de que están atrapados."
+  ],
+  "end_comm3.wav": [
+    "Su sed de sangre los ha hecho dar vueltas sin fin, persiguiendo los llantos de niños en alguna cámara oculta, que siempre parecen tan cerca y, sin embargo, fuera de su alcance.",
+    "Pero nunca los encontrarán. Ninguno de ustedes.",
+    "Aquí es donde termina su historia."
+  ],
+  "end_comm4.wav": [
+    "Y a ti, mi valiente voluntario, que de algún modo encontraste este anuncio de empleo que no era para ti.",
+    "Aunque había una salida planeada para ti, tengo la sensación de que no es lo que quieres.",
+    "Tengo la sensación de que estás justo donde quieres estar.",
+    "Yo también me quedo. Estoy cerca."
+  ],
+  "end_comm5.wav": ["Este lugar no será recordado, y el recuerdo de todo lo que inició esto por fin podrá empezar a desvanecerse, como debería ocurrir con el dolor de toda tragedia."],
+  "end_comm6.wav": ["Y a ustedes, monstruos atrapados en los pasillos: quédense quietos y entreguen sus espíritus. No les pertenecen."],
+  "end_comm7.wav": ["Para la mayoría de ustedes, creo que hay paz, y quizá algo más, esperándolos cuando se disipe el humo."],
+  "end_comm8.wav": ["Aunque, para uno de ustedes, el pozo más oscuro del infierno se ha abierto para tragarlo entero, así que no hagas esperar al diablo, viejo amigo."],
+  "end_comm9.wav": [
+    "Hija mía, si puedes oírme, sabía que tú también volverías.",
+    "Está en tu naturaleza proteger a los inocentes."
+  ],
+  "happyfamily.wav": ["Una gran familia feliz."],
+  "heardyourcall.wav": ["Escuché tu llamado."],
+  "home2.wav": ["Se siente como en casa."],
+  "introrecording04e.mp3": [
+    "Inicio de la cinta. Dejando espacio en blanco. 3, 2, 1.",
+    "El propósito de esta cinta es probar los tiempos de respuesta automatizada y las reacciones de atracciones interactivas antiguas ante estímulos de audio.",
+    "Si está reproduciendo esta cinta, significa que no solo ha estado revisando afuera al final de cada turno, como se le indicó,",
+    "sino también que ha encontrado algo que cumple con los criterios de sus obligaciones especiales según el párrafo 4.",
+    "Siga estas instrucciones: documente los tiempos de respuesta y luego asegure el espacio antes de salir.",
+    "Una vez sellada la habitación, no debe regresar.",
+    "Iniciando estímulo de audio en 3, 2, 1.",
+    "Documente los resultados.",
+    "Iniciando estímulo de audio en 3, 2, 1.",
+    "Documente los resultados.",
+    "Iniciando estímulo de audio en 3, 2, 1.",
+    "Documente los resultados.",
+    "Iniciando estímulo de audio en tres..."
+  ],
+  "jointheparty.wav": ["Gracias por dejarme unirme a la fiesta. Intentaré no decepcionar."],
+  "knockknock2.wav": ["¡Toc, toc! ¡Ya llegué!"],
+  "laugh3.wav": ["[risa]"],
+  "notexpected.wav": ["No eres a quien esperaba ver."],
+  "offguard.wav": ["¿Te tomé por sorpresa?"],
+  "prompt1.wav": [
+    "Ha decidido continuar con la lista de mantenimiento.",
+    "Recuerde: use el táser que le entregó la empresa para devolver el animatrónico a un estado neutral",
+    "si siente que se está volviendo inestable o agresivo.",
+    "Solo puede usarlo tres veces antes de que empiece a dañar el animatrónico y a reducir su valor.",
+    "Iniciando estímulo de audio en 3, 2, 1.",
+    "Documente los resultados."
+  ],
+  "prompt2.wav": ["Iniciando estímulo de audio en 3, 2, 1. Documente los resultados."],
+  "prompt3.wav": ["Iniciando estímulo de audio en 3, 2, 1.", "Documente los resultados."],
+  "prompt4.wav": ["Iniciando estímulo de audio en 3, 2, 1.", "Documente los resultados."],
+  "prompt5.wav": ["Iniciando estímulo de audio en 3, 2, 1.", "Documente los resultados."],
+  "returnlater.wav": ["Vuelve a visitar a Candy Cadet, ¿y quizá te cuente una historia?"],
+  "shouldhaveknown1.wav": ["Debiste saber que te encontraría."],
+  "story1.wav": [
+    "Ahora te contaré una historia, la de un hombre bondadoso que visitaba a cinco huérfanos y",
+    "les llevaba juguetes y alegría.",
+    "El hombre vivía solo, y vivía con miedo de que alguien entrara a la casa de uno",
+    "de los cinco niños, así que adoptó a los cinco y los reunió en un solo lugar, en",
+    "su propio hogar.",
+    "Les prometió que nunca los abandonaría, y ellos prometieron volver siempre a casa y nunca",
+    "quedarse afuera hasta muy tarde.",
+    "Un día salió a comprar comida, con el corazón lleno de alegría, pero al volver descubrió",
+    "que el ladrón había elegido su casa y había matado a los cinco niños. El hombre solo podía",
+    "pagar un ataúd, así que cosió los cinco cuerpos para formar uno solo, y enterró al niño.",
+    "Esa noche, alguien llamó a la puerta."
+  ],
+  "story2b.wav": [
+    "Ahora te contaré una historia sobre un niño pequeño.",
+    "Tenía una serpiente roja que guardaba en una jaula de metal, y cuya hambre no podía saciarse.",
+    "Un día, el niño encontró cinco gatitos afuera de su casa.",
+    "Los llevó adentro y los guardó en una caja de zapatos.",
+    "Sabía que la serpiente podía matarlos, pero no era capaz de deshacerse de ella.",
+    "Sabía que si elegía un gatito para dárselo a la serpiente, quizá quedaría satisfecha, pero no pudo elegir.",
+    "Así que se fue a dormir y dejó la jaula abierta.",
+    "La serpiente fue a la caja de zapatos, eligió un gatito al azar y se lo comió.",
+    "Cuando pasaron cinco noches, el niño estaba lleno de remordimiento, y abrió a la serpiente.",
+    "Juntó los restos y volvió a poner al gatito en la caja de zapatos."
+  ],
+  "story3b.wav": [
+    "Ahora te contaré una historia sobre una joven que fue encerrada en un cuarto pequeño.",
+    "En el cuarto había un horno y cinco llaves.",
+    "Le dijeron que cada una de las cinco llaves abría una de cinco puertas afuera de su cuarto.",
+    "En cada cuarto había un niño al que podía llevarse consigo al huir del edificio.",
+    "Pero solo le permitían salir de su cuarto con una llave, no con las cinco.",
+    "Desesperada por salvar a los cinco niños, la mujer fundió las cinco llaves en el",
+    "horno para crear una sola llave, con la esperanza de que abriera las cinco puertas. Por supuesto, no funcionó",
+    "así. Ahora su llave no abría ninguna puerta. En lugar de salir de su cuarto con la llave de una",
+    "vida, se había llevado la llave de cinco muertes."
+  ],
+  "surprise2.wav": ["Oh, qué agradable sorpresa."],
+  "tell.wav": ["Cuéntale a alguien sobre esto y te corto el cuello."],
+  "togetheragain.wav": ["¡JUNTOS OTRA VEZ!"],
+  "tutorial01.wav": [
+    "Veamos cuánto dinero te quedó después de comprar tu paquete de franquicia.",
+    "¡Genial! Eso debería ser más que suficiente.",
+    "Ahora, empecemos.",
+    "A tu izquierda están tus catálogos de productos.",
+    "Puedes desbloquear catálogos más caros simplemente comprando artículos para tu pizzería.",
+    "Usa las flechas de la esquina inferior derecha de la ventana de artículos para ver los productos de cada catálogo.",
+    "Cuando termines de comprar, haz clic en el botón «Blueprint Mode» (modo plano) para colocar tus artículos.",
+    "Puedes alternar entre el modo catálogo y el modo plano todas las veces que quieras antes de abrir tus puertas al público.",
+    "Cuando estés listo para abrir tu restaurante por hoy, haz clic en el botón «Finished» del modo plano.",
+    "¡Inténtalo y ve de compras!"
+  ],
+  "tutorial02.wav": [
+    "Tu restaurante ya está oficialmente abierto. ¡Genial!",
+    "Pero tu trabajo no ha terminado.",
+    "Tienes mucho que hacer mientras los clientes comen pizza en la otra sala.",
+    "Desde tu terminal tienes insumos que comprar, papeles que imprimir y reparaciones que hacer.",
+    "Cuando hayas terminado todo lo de tu lista de tareas, puedes cerrar sesión por hoy e irte.",
+    "El dinero para insumos y reparaciones sale de la caja chica, así que no te preocupes: no sale de tu bolsillo.",
+    "Nosotros nos encargamos. El único dinero que debe preocuparte es si decides",
+    "mejorar algún equipo de tu oficina. Ahora, pasemos a otros asuntos. Algo que debes tener en cuenta",
+    "es que el sistema de ventilación y tu terminal hacen bastante ruido, y pueden impedir",
+    "que oigas cosas en los ductos de ventilación cercanos. Eso no será un problema si no hay nada",
+    "en los ductos. Sin embargo, si sientes que podría haber algo en ellos, tienes algunas herramientas",
+    "a tu disposición para protegerte.",
+    "Puedes apagar tu terminal y el sistema de ventilación en cualquier momento para reducir la",
+    "atención que atraes hacia ti.",
+    "Además, apuntar tu linterna directamente a un ducto probablemente evitará que algo salte",
+    "hacia afuera.",
+    "También tienes tres herramientas disponibles en la propia terminal.",
+    "Hay un detector de movimiento, un señuelo de audio y una unidad de ventilación secundaria.",
+    "Pero ten en cuenta que solo puedes tener una de ellas activa a la vez.",
+    "¡Ahora, manos a la obra!",
+    "Simplemente cierra sesión cuando hayas terminado tus tareas del día, y podrás ir por un café."
+  ],
+  "tutorial03.wav": [
+    "¡Buen trabajo! Parece que ya le estás tomando el ritmo.",
+    "Ahora concentrémonos en que superes tu primera semana.",
+    "El sábado hay una gran fiesta aquí, y deberías verla como tu prueba definitiva.",
+    "Supera el sábado y habrás demostrado ser el emprendedor exitoso que todos sabemos que puedes ser."
+  ],
+  "tutorial04.wav": ["No olvides el sábado. Quieres que todos estén en un solo lugar."],
+  "twoone3.mp3": ["dos, uno."],
+  "whereareyou2.wav": ["¿Dónde estás?"]
+}

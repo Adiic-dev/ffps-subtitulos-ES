@@ -1,0 +1,1266 @@
+{
+  "20.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.866,
+      "confianza": -0.757
+    }
+  ],
+  "240 Bits Per Mile draft 2.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 10.0,
+      "texto": "This is the end of the video, thank you for watching and I'll see you in the next one.",
+      "sin_voz": 0.941,
+      "confianza": -0.953
+    },
+    {
+      "inicio": 30.0,
+      "fin": 36.0,
+      "texto": "This is the end of the video, thank you so much for watching, and I'll see you in the next one.",
+      "sin_voz": 0.95,
+      "confianza": -0.926
+    },
+    {
+      "inicio": 60.0,
+      "fin": 80.0,
+      "texto": "Thanks for watching!",
+      "sin_voz": 0.831,
+      "confianza": -0.742
+    }
+  ],
+  "Alchemists Fantasy.wav": [
+    {
+      "inicio": 30.0,
+      "fin": 51.36,
+      "texto": "Thanks for watching!",
+      "sin_voz": 0.867,
+      "confianza": -0.913
+    }
+  ],
+  "BEEP.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 0.5,
+      "texto": "Beep",
+      "sin_voz": 0.804,
+      "confianza": -0.8
+    }
+  ],
+  "BallastHumMedium2c.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.923,
+      "confianza": -0.791
+    }
+  ],
+  "Creme De La Creme.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "Oh",
+      "sin_voz": 0.893,
+      "confianza": -0.924
+    },
+    {
+      "inicio": 60.0,
+      "fin": 69.76,
+      "texto": "I'll see you in the next video!",
+      "sin_voz": 0.818,
+      "confianza": -0.868
+    }
+  ],
+  "Forgotton Sunday Show.wav": [
+    {
+      "inicio": 60.0,
+      "fin": 62.0,
+      "texto": "You",
+      "sin_voz": 0.949,
+      "confianza": -0.7
+    }
+  ],
+  "Four Bits to the Left.wav": [
+    {
+      "inicio": 60.0,
+      "fin": 84.68,
+      "texto": "I'll see you guys in the next video.",
+      "sin_voz": 0.73,
+      "confianza": -0.95
+    }
+  ],
+  "FourBitsV2.wav": [
+    {
+      "inicio": 90.0,
+      "fin": 97.0,
+      "texto": "I'll see you guys in the next video.",
+      "sin_voz": 0.76,
+      "confianza": -0.991
+    }
+  ],
+  "FourBitsV3.wav": [
+    {
+      "inicio": 90.0,
+      "fin": 92.0,
+      "texto": "Oh",
+      "sin_voz": 0.899,
+      "confianza": -0.839
+    },
+    {
+      "inicio": 120.0,
+      "fin": 129.52,
+      "texto": "I'll see you guys in the next video.",
+      "sin_voz": 0.748,
+      "confianza": -0.914
+    }
+  ],
+  "GO3.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "Thanks for watching!",
+      "sin_voz": 0.81,
+      "confianza": -0.824
+    }
+  ],
+  "Groovy Gravy.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 19.72,
+      "texto": "I'll see you guys in the next video.",
+      "sin_voz": 0.549,
+      "confianza": -0.896
+    }
+  ],
+  "Jumpscare 9B.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "No!",
+      "sin_voz": 0.071,
+      "confianza": -1.114
+    }
+  ],
+  "Legal_Woes.wav": [
+    {
+      "inicio": 60.0,
+      "fin": 62.0,
+      "texto": "Oh",
+      "sin_voz": 0.871,
+      "confianza": -0.99
+    }
+  ],
+  "Minor Corrosion of the Bizet.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 27.26,
+      "texto": "🎵",
+      "sin_voz": 0.344,
+      "confianza": -1.039
+    }
+  ],
+  "No Time For Popcorn.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 24.0,
+      "texto": "I'll see you in the next video.",
+      "sin_voz": 0.659,
+      "confianza": -0.804
+    }
+  ],
+  "Nowhere to Run.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 6.0,
+      "texto": "Music",
+      "sin_voz": 0.363,
+      "confianza": -1.417
+    }
+  ],
+  "Shh2.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "Shh",
+      "sin_voz": 0.451,
+      "confianza": -0.493
+    }
+  ],
+  "Smashing Windshields v2.wav": [
+    {
+      "inicio": 60.0,
+      "fin": 87.24,
+      "texto": "Thanks for watching!",
+      "sin_voz": 0.6,
+      "confianza": -0.768
+    }
+  ],
+  "Swallowed By The Void.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 5.0,
+      "texto": ".",
+      "sin_voz": 0.518,
+      "confianza": -0.432
+    },
+    {
+      "inicio": 5.0,
+      "fin": 10.0,
+      "texto": ".",
+      "sin_voz": 0.518,
+      "confianza": -0.432
+    },
+    {
+      "inicio": 10.0,
+      "fin": 15.0,
+      "texto": ".",
+      "sin_voz": 0.518,
+      "confianza": -0.432
+    },
+    {
+      "inicio": 15.0,
+      "fin": 20.0,
+      "texto": ".",
+      "sin_voz": 0.518,
+      "confianza": -0.432
+    },
+    {
+      "inicio": 20.0,
+      "fin": 25.0,
+      "texto": ".",
+      "sin_voz": 0.518,
+      "confianza": -0.432
+    },
+    {
+      "inicio": 25.0,
+      "fin": 27.0,
+      "texto": "You",
+      "sin_voz": 0.902,
+      "confianza": -0.935
+    },
+    {
+      "inicio": 55.0,
+      "fin": 57.0,
+      "texto": "You",
+      "sin_voz": 0.937,
+      "confianza": -0.917
+    },
+    {
+      "inicio": 145.0,
+      "fin": 147.0,
+      "texto": "You",
+      "sin_voz": 0.856,
+      "confianza": -0.823
+    }
+  ],
+  "Thank You For Your Patience (2).wav": [
+    {
+      "inicio": 60.0,
+      "fin": 62.06,
+      "texto": "you",
+      "sin_voz": 0.848,
+      "confianza": -0.834
+    }
+  ],
+  "The Runaway.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 23.28,
+      "texto": "Thanks for watching!",
+      "sin_voz": 0.719,
+      "confianza": -0.843
+    }
+  ],
+  "TitleScreen.wav": [
+    {
+      "inicio": 30.0,
+      "fin": 52.12,
+      "texto": "I'll see you in the next video.",
+      "sin_voz": 0.829,
+      "confianza": -0.966
+    }
+  ],
+  "ad.wav": [
+    {
+      "inicio": 60.0,
+      "fin": 62.0,
+      "texto": "You",
+      "sin_voz": 0.936,
+      "confianza": -0.714
+    }
+  ],
+  "airhorn2.wav": [],
+  "amb_env.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 1.0,
+      "texto": ".",
+      "sin_voz": 0.458,
+      "confianza": -0.988
+    },
+    {
+      "inicio": 1.0,
+      "fin": 2.0,
+      "texto": ".",
+      "sin_voz": 0.458,
+      "confianza": -0.988
+    },
+    {
+      "inicio": 2.0,
+      "fin": 3.0,
+      "texto": ".",
+      "sin_voz": 0.458,
+      "confianza": -0.988
+    },
+    {
+      "inicio": 120.0,
+      "fin": 122.0,
+      "texto": "You",
+      "sin_voz": 0.914,
+      "confianza": -0.907
+    },
+    {
+      "inicio": 150.0,
+      "fin": 152.0,
+      "texto": "You",
+      "sin_voz": 0.851,
+      "confianza": -0.826
+    }
+  ],
+  "amb_people.wav": [
+    {
+      "inicio": 150.0,
+      "fin": 152.0,
+      "texto": "You",
+      "sin_voz": 0.754,
+      "confianza": -0.98
+    }
+  ],
+  "away.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.87,
+      "confianza": -0.988
+    }
+  ],
+  "ballpit2.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.769,
+      "confianza": -0.778
+    }
+  ],
+  "bankrupt.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.883,
+      "confianza": -0.734
+    }
+  ],
+  "bb.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "you",
+      "sin_voz": 0.84,
+      "confianza": -0.862
+    }
+  ],
+  "bing1.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "you",
+      "sin_voz": 0.768,
+      "confianza": -0.812
+    }
+  ],
+  "bing5.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "Thank you for watching!",
+      "sin_voz": 0.755,
+      "confianza": -0.936
+    }
+  ],
+  "bing6.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "you",
+      "sin_voz": 0.757,
+      "confianza": -0.779
+    }
+  ],
+  "birds.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 20.0,
+      "texto": ".",
+      "sin_voz": 0.367,
+      "confianza": -0.935
+    },
+    {
+      "inicio": 20.0,
+      "fin": 24.0,
+      "texto": ".",
+      "sin_voz": 0.367,
+      "confianza": -0.935
+    },
+    {
+      "inicio": 24.0,
+      "fin": 27.0,
+      "texto": ".",
+      "sin_voz": 0.367,
+      "confianza": -0.935
+    }
+  ],
+  "blip.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "you",
+      "sin_voz": 0.87,
+      "confianza": -0.947
+    }
+  ],
+  "block.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "you",
+      "sin_voz": 0.876,
+      "confianza": -0.876
+    }
+  ],
+  "block4.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": ".",
+      "sin_voz": 0.889,
+      "confianza": -0.935
+    }
+  ],
+  "boom.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "BOOM",
+      "sin_voz": 0.345,
+      "confianza": -0.734
+    }
+  ],
+  "boomfade.wav": [],
+  "bootup2.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "Thank you very much.",
+      "sin_voz": 0.602,
+      "confianza": -0.997
+    }
+  ],
+  "bounce.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.768,
+      "confianza": -0.969
+    }
+  ],
+  "bump.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": ".",
+      "sin_voz": 0.876,
+      "confianza": -0.981
+    }
+  ],
+  "bump2.wav": [],
+  "clicks1B.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 11.64,
+      "texto": "I'll see you in the next video.",
+      "sin_voz": 0.593,
+      "confianza": -0.938
+    }
+  ],
+  "clicks3B.mp3": [
+    {
+      "inicio": 30.0,
+      "fin": 39.3,
+      "texto": "Thanks for watching.",
+      "sin_voz": 0.692,
+      "confianza": -0.743
+    }
+  ],
+  "computer2.wav": [],
+  "con7.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 1.0,
+      "texto": "So, thank you very much.",
+      "sin_voz": 0.788,
+      "confianza": -0.94
+    },
+    {
+      "inicio": 1.0,
+      "fin": 2.0,
+      "texto": "Thank you.",
+      "sin_voz": 0.788,
+      "confianza": -0.94
+    },
+    {
+      "inicio": 2.0,
+      "fin": 2.5,
+      "texto": "Thank you.",
+      "sin_voz": 0.788,
+      "confianza": -0.94
+    }
+  ],
+  "countdown.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.803,
+      "confianza": -0.762
+    }
+  ],
+  "crack.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.812,
+      "confianza": -0.782
+    }
+  ],
+  "credits.wav": [
+    {
+      "inicio": 90.0,
+      "fin": 92.0,
+      "texto": "You",
+      "sin_voz": 0.9,
+      "confianza": -0.807
+    }
+  ],
+  "crickets01.mp3": [],
+  "drumroll1.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.85,
+      "confianza": -0.838
+    }
+  ],
+  "eat2.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.848,
+      "confianza": -0.748
+    }
+  ],
+  "end.wav": [],
+  "end_comm15.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 4.0,
+      "texto": "This ends, for all of us, in communication.",
+      "sin_voz": 0.003,
+      "confianza": -0.313
+    }
+  ],
+  "end_comm5.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 11.0,
+      "texto": "This place will not be remembered, and the memory of everything that started this can finally begin to fade away, as the agony of every tragedy should.",
+      "sin_voz": 0.01,
+      "confianza": -0.162
+    }
+  ],
+  "explode.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.82,
+      "confianza": -0.903
+    }
+  ],
+  "explode2.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "Thank you for watching!",
+      "sin_voz": 0.892,
+      "confianza": -0.917
+    }
+  ],
+  "failed.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "you",
+      "sin_voz": 0.857,
+      "confianza": -0.939
+    }
+  ],
+  "fanblow.wav": [],
+  "fanfare5.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "Thanks for watching!",
+      "sin_voz": 0.882,
+      "confianza": -0.817
+    }
+  ],
+  "fanstart2.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.669,
+      "confianza": -0.833
+    }
+  ],
+  "firework2.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "Thank you for watching!",
+      "sin_voz": 0.799,
+      "confianza": -0.913
+    }
+  ],
+  "fruit1.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.823,
+      "confianza": -0.806
+    }
+  ],
+  "fruit2.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "Thanks for watching!",
+      "sin_voz": 0.783,
+      "confianza": -0.899
+    }
+  ],
+  "fruit3.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.78,
+      "confianza": -0.806
+    }
+  ],
+  "fruit4.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.925,
+      "confianza": -0.861
+    }
+  ],
+  "func.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": ".",
+      "sin_voz": 0.912,
+      "confianza": -0.938
+    }
+  ],
+  "heartbeatsC.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.596,
+      "confianza": -1.07
+    }
+  ],
+  "honk3.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 0.5,
+      "texto": "Hee hee!",
+      "sin_voz": 0.77,
+      "confianza": -0.956
+    }
+  ],
+  "hoop.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.873,
+      "confianza": -0.882
+    }
+  ],
+  "horn.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 1.0,
+      "texto": "HONK",
+      "sin_voz": 0.406,
+      "confianza": -0.936
+    }
+  ],
+  "jump2.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "Thanks for watching!",
+      "sin_voz": 0.846,
+      "confianza": -0.915
+    }
+  ],
+  "knock1.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 1.56,
+      "texto": "Knock, knock, knock, knock, knock.",
+      "sin_voz": 0.61,
+      "confianza": -0.831
+    }
+  ],
+  "knock3.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.514,
+      "confianza": -1.07
+    }
+  ],
+  "landthud2.mp3": [],
+  "lap.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.921,
+      "confianza": -0.908
+    }
+  ],
+  "laser2.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.77,
+      "confianza": -0.738
+    }
+  ],
+  "laserprinter3.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 7.0,
+      "texto": "I'm going to go ahead and start the car.",
+      "sin_voz": 0.596,
+      "confianza": -1.589
+    },
+    {
+      "inicio": 60.0,
+      "fin": 62.0,
+      "texto": "You",
+      "sin_voz": 0.696,
+      "confianza": -0.895
+    }
+  ],
+  "laugh2.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 3.18,
+      "texto": "EHHEHEHEHEHEHEHEHEHEHEHEH",
+      "sin_voz": 0.094,
+      "confianza": -1.156
+    }
+  ],
+  "mark.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "you",
+      "sin_voz": 0.407,
+      "confianza": -0.954
+    }
+  ],
+  "movement.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": ".",
+      "sin_voz": 0.846,
+      "confianza": -0.963
+    }
+  ],
+  "option.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "Thank you for watching!",
+      "sin_voz": 0.826,
+      "confianza": -0.94
+    }
+  ],
+  "orderitem3.mp3": [],
+  "out.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "you",
+      "sin_voz": 0.894,
+      "confianza": -0.792
+    }
+  ],
+  "pageturn1.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.827,
+      "confianza": -0.9
+    }
+  ],
+  "pageturn2.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.616,
+      "confianza": -0.878
+    }
+  ],
+  "pickup.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.802,
+      "confianza": -0.808
+    }
+  ],
+  "ping.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.9,
+      "confianza": -0.84
+    }
+  ],
+  "play7e (2).wav": [],
+  "play7e.wav": [],
+  "poof02.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "Thanks for watching!",
+      "sin_voz": 0.855,
+      "confianza": -0.885
+    }
+  ],
+  "poof08.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 1.0,
+      "texto": "I'll see you guys in the next video.",
+      "sin_voz": 0.687,
+      "confianza": -0.948
+    },
+    {
+      "inicio": 1.0,
+      "fin": 1.02,
+      "texto": "Bye.",
+      "sin_voz": 0.687,
+      "confianza": -0.948
+    }
+  ],
+  "pow1.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.803,
+      "confianza": -0.682
+    }
+  ],
+  "pow2.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.915,
+      "confianza": -0.573
+    }
+  ],
+  "pow3.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": ".",
+      "sin_voz": 0.836,
+      "confianza": -0.943
+    }
+  ],
+  "pow4.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.903,
+      "confianza": -0.746
+    }
+  ],
+  "powerdown4.mp3": [],
+  "powerdown5.mp3": [],
+  "printing.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 7.0,
+      "texto": "I'll see you in the next video.",
+      "sin_voz": 0.364,
+      "confianza": -1.219
+    }
+  ],
+  "put.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.81,
+      "confianza": -0.811
+    }
+  ],
+  "rain2.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.937,
+      "confianza": -0.683
+    }
+  ],
+  "rain3.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.903,
+      "confianza": -0.719
+    }
+  ],
+  "reg3.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 1.56,
+      "texto": "I'll see you next time.",
+      "sin_voz": 0.528,
+      "confianza": -1.131
+    }
+  ],
+  "reg5.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.812,
+      "confianza": -0.792
+    }
+  ],
+  "reg6.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "Thank you for watching!",
+      "sin_voz": 0.737,
+      "confianza": -0.934
+    }
+  ],
+  "rimshot.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "Thanks for watching!",
+      "sin_voz": 0.764,
+      "confianza": -0.774
+    }
+  ],
+  "shock.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.863,
+      "confianza": -0.913
+    }
+  ],
+  "shoot2.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.846,
+      "confianza": -0.787
+    }
+  ],
+  "speed2.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "Thanks for watching!",
+      "sin_voz": 0.942,
+      "confianza": -0.93
+    }
+  ],
+  "stamp1.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "Thanks for watching!",
+      "sin_voz": 0.679,
+      "confianza": -0.905
+    }
+  ],
+  "stamp2.mp3": [],
+  "start.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "Thanks for watching!",
+      "sin_voz": 0.842,
+      "confianza": -0.865
+    }
+  ],
+  "stop3.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.748,
+      "confianza": -0.86
+    }
+  ],
+  "stop4.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.669,
+      "confianza": -0.819
+    }
+  ],
+  "throw2.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.833,
+      "confianza": -0.857
+    }
+  ],
+  "thunder1.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.471,
+      "confianza": -1.145
+    }
+  ],
+  "thunder2.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 7.0,
+      "texto": "The End.",
+      "sin_voz": 0.465,
+      "confianza": -1.427
+    }
+  ],
+  "tryagain.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.913,
+      "confianza": -0.758
+    }
+  ],
+  "twinkle05.mp3": [],
+  "twinkle08.mp3": [],
+  "twinkle09.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.862,
+      "confianza": -0.591
+    }
+  ],
+  "vent1.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "Thanks for watching!",
+      "sin_voz": 0.762,
+      "confianza": -0.93
+    }
+  ],
+  "vent10.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "Thanks for watching!",
+      "sin_voz": 0.756,
+      "confianza": -0.946
+    }
+  ],
+  "vent11.wav": [],
+  "vent12.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.623,
+      "confianza": -0.998
+    }
+  ],
+  "vent2.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "Thanks for watching!",
+      "sin_voz": 0.77,
+      "confianza": -0.814
+    }
+  ],
+  "vent3.wav": [],
+  "vent4.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.812,
+      "confianza": -0.884
+    }
+  ],
+  "vent5.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.532,
+      "confianza": -0.897
+    }
+  ],
+  "vent6.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "you",
+      "sin_voz": 0.736,
+      "confianza": -0.973
+    }
+  ],
+  "vent7.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "Thanks for watching!",
+      "sin_voz": 0.874,
+      "confianza": -0.831
+    }
+  ],
+  "vent8.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "Thanks for watching!",
+      "sin_voz": 0.677,
+      "confianza": -0.95
+    }
+  ],
+  "vent9.wav": [],
+  "wah wah wah.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 3.44,
+      "texto": "Mm hmm. Mm hmm. Mm hmm.",
+      "sin_voz": 0.635,
+      "confianza": -0.91
+    }
+  ],
+  "whirringb.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 7.0,
+      "texto": "I hope you enjoyed this video, and I'll see you in the next one.",
+      "sin_voz": 0.55,
+      "confianza": -0.979
+    }
+  ],
+  "win game 1.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "You",
+      "sin_voz": 0.697,
+      "confianza": -1.0
+    }
+  ],
+  "win.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "Thanks for watching!",
+      "sin_voz": 0.842,
+      "confianza": -0.77
+    }
+  ],
+  "win2.wav": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "Thanks for watching!",
+      "sin_voz": 0.932,
+      "confianza": -0.942
+    }
+  ],
+  "winds.mp3": [
+    {
+      "inicio": 0.0,
+      "fin": 7.0,
+      "texto": "The next stop is the Baguio-Bua-Nueva-Nueva-Nueva-Nueva.",
+      "sin_voz": 0.435,
+      "confianza": -1.117
+    }
+  ]
+}

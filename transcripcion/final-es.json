@@ -1,0 +1,2122 @@
+{
+ "01-ItsaNewDay.wav": {
+  "duracion": 2.71,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.44,
+    "texto": "Es un nuevo día. Es tu momento de brillar."
+   }
+  ]
+ },
+ "02-TimetoTakeCareer.wav": {
+  "duracion": 3.44,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.02,
+    "texto": "Es hora de tomar tu carrera en tus propias manos."
+   }
+  ]
+ },
+ "03-Youvesaved.wav": {
+  "duracion": 7.98,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 1.76,
+    "texto": "Has ahorrado dinero toda tu vida."
+   },
+   {
+    "inicio": 2.06,
+    "fin": 2.32,
+    "texto": "¡Genial!"
+   },
+   {
+    "inicio": 2.72,
+    "fin": 7.56,
+    "texto": "Ahora es momento de poner todos los huevos en una sola canasta y apostar en grande por tu futuro."
+   }
+  ]
+ },
+ "04-Gamble.wav": {
+  "duracion": 4.84,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.04,
+    "texto": "Una apuesta con un 100 % de probabilidades de éxito en algunos casos."
+   }
+  ]
+ },
+ "05-ManagementB.wav": {
+  "duracion": 8.43,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 1.04,
+    "texto": "¿De qué estamos hablando?"
+   },
+   {
+    "inicio": 1.4,
+    "fin": 5.1,
+    "texto": "Estamos hablando de convertirte en franquiciado de Fazbear Entertainment."
+   },
+   {
+    "inicio": 5.5,
+    "fin": 8.14,
+    "texto": "Así es: ser dueño y administrador de un restaurante."
+   }
+  ]
+ },
+ "05b-Anyone.wav": {
+  "duracion": 3.9,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.36,
+    "texto": "algo que casi cualquiera puede hacer con un éxito limitado."
+   }
+  ]
+ },
+ "06-Everyone.wav": {
+  "duracion": 3.69,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.52,
+    "texto": "Claro, es mucho dinero para invertir, pero todo el mundo lo está haciendo."
+   }
+  ]
+ },
+ "07-Safe.wav": {
+  "duracion": 2.93,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.16,
+    "texto": "Y eso significa que es seguro y rentable."
+   }
+  ]
+ },
+ "08-Investment.wav": {
+  "duracion": 8.05,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.58,
+    "texto": "Con tu inversión inicial recibirás todo lo que necesitas para empezar,"
+   },
+   {
+    "inicio": 3.94,
+    "fin": 7.2,
+    "texto": "incluidos un cuarto pequeño, algunas mesas y electricidad."
+   }
+  ]
+ },
+ "09-Moneyleft.wav": {
+  "duracion": 4.66,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.12,
+    "texto": "Pero no te olvides del dinero que te sobró después de comprar tu paquete de franquicia."
+   }
+  ]
+ },
+ "10-Buy.wav": {
+  "duracion": 5.98,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 5.34,
+    "texto": "Úsalo para decorar, comprar un escenario, comprar atracciones y animatrónicos, y mucho, mucho más."
+   }
+  ]
+ },
+ "11-TakeaLook.wav": {
+  "duracion": 7.26,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 7.0,
+    "texto": "Ahora veamos algunas cosas que te ayudarán a empezar como franquiciado de Fazbear Entertainment, como..."
+   }
+  ]
+ },
+ "12-Atmosphere.wav": {
+  "duracion": 1.2,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 1.2,
+    "texto": "Ambiente"
+   }
+  ]
+ },
+ "13-Atmosphere2.wav": {
+  "duracion": 5.76,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 5.04,
+    "texto": "Asegurarte de que tu local tenga un ambiente acogedor es esencial para atraer nuevos clientes."
+   }
+  ]
+ },
+ "14-Entertainment.wav": {
+  "duracion": 1.12,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 1.12,
+    "texto": "Entretenimiento"
+   }
+  ]
+ },
+ "15-Entertainment2.wav": {
+  "duracion": 5.17,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.4,
+    "texto": "Tener mucho entretenimiento en tu restaurante asegurará que los clientes vuelvan."
+   }
+  ]
+ },
+ "16-Bonus.wav": {
+  "duracion": 1.38,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 0.8,
+    "texto": "Ingresos extra"
+   }
+  ]
+ },
+ "17-Bonus2.wav": {
+  "duracion": 4.6,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.3,
+    "texto": "Los juegos y atracciones que funcionan con monedas pueden generar ingresos adicionales durante el día,"
+   }
+  ]
+ },
+ "18-Bonus3.wav": {
+  "duracion": 4.02,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.02,
+    "texto": "lo que significa más dinero en tu bolsillo, listo para reinvertir."
+   }
+  ]
+ },
+ "19-Health.wav": {
+  "duracion": 1.28,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 0.8,
+    "texto": "Salud y seguridad."
+   }
+  ]
+ },
+ "20-Health2.wav": {
+  "duracion": 7.39,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.42,
+    "texto": "Puede que a veces compres algo de calidad dudosa, y no te culpamos."
+   },
+   {
+    "inicio": 4.72,
+    "fin": 6.8,
+    "texto": "Recortar gastos es simplemente buen negocio."
+   }
+  ]
+ },
+ "21-Health3.wav": {
+  "duracion": 5.63,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.78,
+    "texto": "Pero hay medidas que puedes tomar para evitar que te demanden por ello."
+   },
+   {
+    "inicio": 3.78,
+    "fin": 5.63,
+    "texto": "Y eso nos lleva a..."
+   }
+  ]
+ },
+ "22-Liability.wav": {
+  "duracion": 1.46,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 1.46,
+    "texto": "RESPONSABILIDAD LEGAL"
+   }
+  ]
+ },
+ "23-Liability2.wav": {
+  "duracion": 6.76,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 6.28,
+    "texto": "Ser un comprador ahorrativo es inteligente, pero ten en cuenta que comprar cosas en oferta implica cierto riesgo."
+   }
+  ]
+ },
+ "24-Liability3.wav": {
+  "duracion": 4.26,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.24,
+    "texto": "Además del riesgo diario de demandas, también existe el riesgo de que algo pueda"
+   }
+  ]
+ },
+ "25-Liability4.wav": {
+  "duracion": 5.16,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.6,
+    "texto": "estar escondido dentro de lo que acabas de comprar con ese precio tan rebajado."
+   }
+  ]
+ },
+ "26-Liability5.wav": {
+  "duracion": 9.16,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 6.1,
+    "texto": "Por supuesto, eso solo sería un peligro serio si hubiera algo afuera que lleva meses intentando entrar,"
+   },
+   {
+    "inicio": 6.36,
+    "fin": 8.44,
+    "texto": "lo cual no estamos confirmando."
+   }
+  ]
+ },
+ "27-end.wav": {
+  "duracion": 13.63,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.26,
+    "texto": "Con esto concluye la ayuda que estamos legalmente obligados a brindarte."
+   },
+   {
+    "inicio": 3.94,
+    "fin": 9.04,
+    "texto": "Recuerda: ahora eres la cara de la renovada Freddy Fazbear's Pizza."
+   },
+   {
+    "inicio": 9.72,
+    "fin": 12.94,
+    "texto": "Luce esa sonrisa con orgullo, y ganemos dinero."
+   }
+  ]
+ },
+ "28-end2.wav": {
+  "duracion": 2.99,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.92,
+    "texto": "Fazbear Entertainment no responde por desapariciones, muertes ni desmembramientos."
+   }
+  ]
+ },
+ "Bankruptcy-1.wav": {
+  "duracion": 2.76,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 1.38,
+    "texto": "Hiciste tu mejor intento."
+   },
+   {
+    "inicio": 1.64,
+    "fin": 2.46,
+    "texto": "Lo apostaste todo."
+   }
+  ]
+ },
+ "Bankruptcy-2.wav": {
+  "duracion": 3.86,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.32,
+    "texto": "Pusiste todos los huevos en una sola canasta e hiciste lo impensable:"
+   }
+  ]
+ },
+ "Bankruptcy-3.wav": {
+  "duracion": 1.7,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 1.7,
+    "texto": "te quedaste sin dinero."
+   }
+  ]
+ },
+ "Bankruptcy-4.wav": {
+  "duracion": 3.34,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.04,
+    "texto": "Aunque animamos a los emprendedores a seguir sus sueños,"
+   }
+  ]
+ },
+ "Bankruptcy-5.wav": {
+  "duracion": 3.54,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.08,
+    "texto": "también reconocemos una causa perdida cuando la vemos."
+   }
+  ]
+ },
+ "Bankruptcy-6.wav": {
+  "duracion": 4.23,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.68,
+    "texto": "No hay segundas oportunidades, y confiamos en que sabes dónde está la salida."
+   }
+  ]
+ },
+ "Bankruptcy-7.wav": {
+  "duracion": 6.48,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.98,
+    "texto": "Pero antes de irte, toma este certificado de bancarrota."
+   },
+   {
+    "inicio": 3.64,
+    "fin": 5.98,
+    "texto": "Ahora haznos un favor a todos y lárgate."
+   }
+  ]
+ },
+ "BitterSweet.mp3": {
+  "duracion": 3.51,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.48,
+    "texto": "Agridulce, pero apropiado."
+   }
+  ]
+ },
+ "Blacklist-1.wav": {
+  "duracion": 5.27,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.7,
+    "texto": "¡Felicitaciones! Por algún milagro, completaste una semana entera de trabajo."
+   }
+  ]
+ },
+ "Blacklist-2.wav": {
+  "duracion": 8.52,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.14,
+    "texto": "Aquí en Fazbear Entertainment fomentamos un sano espíritu emprendedor,"
+   },
+   {
+    "inicio": 4.62,
+    "fin": 8.02,
+    "texto": "lo que a veces significa correr riesgos, pero tú fuiste un paso más allá."
+   }
+  ]
+ },
+ "Blacklist-3.wav": {
+  "duracion": 9.65,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 5.06,
+    "texto": "Fuiste imprudente y rozaste la negligencia criminal en casi todas las decisiones que tomaste."
+   },
+   {
+    "inicio": 5.48,
+    "fin": 9.18,
+    "texto": "Tanto, que se te ha declarado un riesgo legal, incluso para nosotros."
+   }
+  ]
+ },
+ "Blacklist-4.wav": {
+  "duracion": 8.49,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.88,
+    "texto": "Te enviaremos por correo tu último cheque, menos el costo de borrar las grabaciones de seguridad"
+   },
+   {
+    "inicio": 4.88,
+    "fin": 8.02,
+    "texto": "y de eliminar todo rastro de tu empleo de nuestros archivos."
+   }
+  ]
+ },
+ "Blacklist-5.wav": {
+  "duracion": 9.23,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.0,
+    "texto": "Pero no sientas que te vas con las manos vacías."
+   },
+   {
+    "inicio": 2.46,
+    "fin": 3.76,
+    "texto": "Toma este certificado de lista negra."
+   },
+   {
+    "inicio": 4.42,
+    "fin": 7.62,
+    "texto": "Tendrás suerte si vuelves a encontrar trabajo en esta ciudad."
+   },
+   {
+    "inicio": 8.04,
+    "fin": 8.8,
+    "texto": "Ahora cuídate."
+   }
+  ]
+ },
+ "Dave_2linerB.mp3": {
+  "duracion": 13.42,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.18,
+    "texto": "Felicitaciones por completar la semana."
+   },
+   {
+    "inicio": 3.62,
+    "fin": 7.6,
+    "texto": "Lamentablemente, no cumplió con sus obligaciones especiales según el párrafo 4."
+   },
+   {
+    "inicio": 8.08,
+    "fin": 9.42,
+    "texto": "Su contrato queda terminado."
+   },
+   {
+    "inicio": 9.9,
+    "fin": 11.16,
+    "texto": "Le enviaremos sus cosas."
+   },
+   {
+    "inicio": 11.58,
+    "fin": 12.26,
+    "texto": "Fin de la cinta."
+   }
+  ]
+ },
+ "Deceptive.mp3": {
+  "duracion": 10.24,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 9.12,
+    "texto": "Qué llamado tan engañoso. Supe que era mentira apenas lo oí, obviamente, pero aun así es intrigante."
+   }
+  ]
+ },
+ "Fascinating.mp3": {
+  "duracion": 4.6,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.76,
+    "texto": "Fascinante, en lo que se han convertido."
+   }
+  ]
+ },
+ "Fruitpunch.wav": {
+  "duracion": 1.46,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 1.28,
+    "texto": "Ponche de frutas para todos."
+   }
+  ]
+ },
+ "Good-1.wav": {
+  "duracion": 13.66,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.76,
+    "texto": "Felicitaciones por completar tu semana de trabajo."
+   },
+   {
+    "inicio": 3.26,
+    "fin": 8.86,
+    "texto": "Te pedimos disculpas si tu situación no se te presentó de forma completamente honesta al comienzo,"
+   },
+   {
+    "inicio": 9.24,
+    "fin": 12.94,
+    "texto": "pero era importante que tus intenciones y acciones fueran genuinas."
+   }
+  ]
+ },
+ "Good-2.wav": {
+  "duracion": 10.97,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.12,
+    "texto": "Aquí en Fazbear Entertainment valoramos la diversión, la familia y la comida."
+   },
+   {
+    "inicio": 4.12,
+    "fin": 10.46,
+    "texto": "Pero, sobre todo, valoramos nuestro compromiso de enmendar errores del pasado y atar cabos sueltos."
+   }
+  ]
+ },
+ "Good-3.wav": {
+  "duracion": 8.15,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 1.22,
+    "texto": "Gracias por tu participación."
+   },
+   {
+    "inicio": 2.02,
+    "fin": 7.68,
+    "texto": "No es necesario que vuelvas a trabajar la próxima semana, ya que Fazbear Entertainment ya no existe como empresa."
+   }
+  ]
+ },
+ "Good-4.wav": {
+  "duracion": 8.12,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.16,
+    "texto": "Por favor, acepta este certificado de finalización."
+   },
+   {
+    "inicio": 2.86,
+    "fin": 6.06,
+    "texto": "Adiós por ahora, y gracias por emprender este viaje con nosotros."
+   }
+  ]
+ },
+ "HowcanIresist.mp3": {
+  "duracion": 5.9,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 5.64,
+    "texto": "¿Cómo podría resistirme a una promesa así?"
+   }
+  ]
+ },
+ "Ialwayscomeback.mp3": {
+  "duracion": 3.71,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.4,
+    "texto": "Siempre vuelvo."
+   }
+  ]
+ },
+ "Iamcadet.wav": {
+  "duracion": 7.73,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 7.52,
+    "texto": "Soy Candy Cadet. Ven por tus dulces aquí. Tengo dulces todo el día, todos los días. Dulces. Dulces. Dulces."
+   }
+  ]
+ },
+ "Insanity-1.wav": {
+  "duracion": 9.45,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 8.9,
+    "texto": "¡Felicitaciones! Fuiste a donde no debías ir, viste algo que no debías ver e impediste una solución ordenada a un problema complicado."
+   }
+  ]
+ },
+ "Insanity-2.wav": {
+  "duracion": 2.17,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 1.7,
+    "texto": "Sobra decir que estás despedido."
+   }
+  ]
+ },
+ "Insanity-3.wav": {
+  "duracion": 10.3,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.94,
+    "texto": "Pero antes de irte, toma este certificado de locura."
+   },
+   {
+    "inicio": 3.46,
+    "fin": 6.42,
+    "texto": "Te lo damos para asegurarnos de que nadie te crea"
+   },
+   {
+    "inicio": 6.42,
+    "fin": 9.72,
+    "texto": "y de poder reemplazarte rápidamente y sin incidentes."
+   }
+  ]
+ },
+ "Insanity-4.wav": {
+  "duracion": 3.47,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.86,
+    "texto": "Hay un camión esperándote afuera. Cuídate."
+   }
+  ]
+ },
+ "Itsstillme.mp3": {
+  "duracion": 5.45,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.88,
+    "texto": "Puede que al principio no me reconozcas, pero te aseguro que sigo siendo yo."
+   }
+  ]
+ },
+ "Lemonade_2.wav": {
+  "duracion": 1.91,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 1.72,
+    "texto": "Limonada para todos."
+   }
+  ]
+ },
+ "Mediocre-1.wav": {
+  "duracion": 8.79,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 8.16,
+    "texto": "¡Felicitaciones! Completaste una semana entera de trabajo, y lo hiciste de una forma tan desganada que nadie está orgulloso ni decepcionado."
+   }
+  ]
+ },
+ "Mediocre-2.wav": {
+  "duracion": 8.94,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 8.3,
+    "texto": "Es una línea muy delgada, pero lo lograste: cumpliste tu trabajo con un nivel de pereza tan eficiente que nos sorprende que puedas vestirte solo por las mañanas."
+   }
+  ]
+ },
+ "Mediocre-3.wav": {
+  "duracion": 8.24,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.64,
+    "texto": "Una ética de trabajo tan minimalista es rara, pero no significa que queramos que vuelvas."
+   },
+   {
+    "inicio": 4.64,
+    "fin": 7.72,
+    "texto": "De hecho, significa que deberías buscar trabajo en otra parte."
+   }
+  ]
+ },
+ "Mediocre-4.wav": {
+  "duracion": 12.65,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.38,
+    "texto": "Pero antes de irte, toma este certificado de mediocridad."
+   },
+   {
+    "inicio": 3.92,
+    "fin": 4.84,
+    "texto": "Deberías estar orgulloso."
+   },
+   {
+    "inicio": 5.3,
+    "fin": 9.02,
+    "texto": "Te paraste en tus dos pies y convenciste a alguien de que podías hacer algo,"
+   },
+   {
+    "inicio": 9.38,
+    "fin": 10.6,
+    "texto": "cuando en realidad no podías."
+   },
+   {
+    "inicio": 10.94,
+    "fin": 11.84,
+    "texto": "Ahora vete."
+   }
+  ]
+ },
+ "Part2A.wav": {
+  "duracion": 75.45,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 5.9,
+    "texto": "Felicitaciones por completar su primer día. Sin embargo, su trabajo aún no ha terminado."
+   },
+   {
+    "inicio": 6.32,
+    "fin": 16.02,
+    "texto": "Hay otro aspecto de su rutina al final del día: inspeccionar y rescatar cualquier animatrónico que se encuentre en el callejón, afuera de la puerta trasera."
+   },
+   {
+    "inicio": 16.94,
+    "fin": 28.42,
+    "texto": "Aquí se encuentran cosas con bastante frecuencia, y aunque no sabemos por qué, sí sabemos que pueden usarse como repuestos, lo que puede significar un aumento de ingresos muy necesario antes de comenzar el día siguiente."
+   },
+   {
+    "inicio": 29.1,
+    "fin": 34.32,
+    "texto": "Por supuesto, como todo en esta línea de trabajo, esos beneficios conllevan riesgos."
+   },
+   {
+    "inicio": 34.96,
+    "fin": 41.3,
+    "texto": "Lo más seguro es volver a sacarlo afuera, pero así no recibirá dinero por el rescate."
+   },
+   {
+    "inicio": 41.84,
+    "fin": 47.1,
+    "texto": "Si decide quedárselo, corre el riesgo de ciertas consecuencias negativas, a saber, la muerte,"
+   },
+   {
+    "inicio": 47.58,
+    "fin": 51.16,
+    "texto": "si el objeto en cuestión no resulta tan dócil como parecía al principio."
+   },
+   {
+    "inicio": 52.12,
+    "fin": 57.4,
+    "texto": "Si decide intentar rescatarlo, deberá completar la lista de mantenimiento."
+   },
+   {
+    "inicio": 57.4,
+    "fin": 61.4,
+    "texto": "Durante esta fase de pruebas, revise el animatrónico con frecuencia."
+   },
+   {
+    "inicio": 61.4,
+    "fin": 66.4,
+    "texto": "Si siente que se está volviendo inestable, use el táser que se le entregó."
+   },
+   {
+    "inicio": 66.4,
+    "fin": 69.4,
+    "texto": "Puede usarlo tres veces sin dañar el equipo."
+   },
+   {
+    "inicio": 69.4,
+    "fin": 75.4,
+    "texto": "Sin embargo, cada uso después del tercero reducirá el valor de rescate del objeto."
+   }
+  ]
+ },
+ "Part2C.wav": {
+  "duracion": 18.82,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.22,
+    "fin": 5.86,
+    "texto": "Frente a usted hay un animatrónico encontrado en el callejón trasero. Desconocemos su origen."
+   },
+   {
+    "inicio": 6.6,
+    "fin": 11.08,
+    "texto": "Su trabajo es completar la lista de mantenimiento antes de reclamarlo como rescate."
+   },
+   {
+    "inicio": 11.34,
+    "fin": 16.7,
+    "texto": "O, si así lo decide, puede devolverlo al callejón donde lo encontró y renunciar al pago."
+   },
+   {
+    "inicio": 17.3,
+    "fin": 18.54,
+    "texto": "Por favor, tome su decisión ahora."
+   }
+  ]
+ },
+ "Shh2.mp3": {
+  "duracion": 4.04,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.0,
+    "texto": "¡Shhh!"
+   }
+  ]
+ },
+ "Tape03.mp3": {
+  "duracion": 85.22,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.38,
+    "fin": 7.38,
+    "texto": "Solo ahora entiendo la profundidad de la depravación de esta criatura, este monstruo que, sin quererlo, ayudé a crear."
+   },
+   {
+    "inicio": 7.9,
+    "fin": 14.38,
+    "texto": "Como si lo que ya había hecho no fuera suficiente, encontró una nueva forma de profanar, de humillar, de destruir."
+   },
+   {
+    "inicio": 15.16,
+    "fin": 20.7,
+    "texto": "Como si el sufrimiento no fuera suficiente, la pérdida de la inocencia, la pérdida de todo, para tanta gente."
+   },
+   {
+    "inicio": 21.3,
+    "fin": 29.04,
+    "texto": "Almas pequeñas atrapadas en prisiones que yo fabriqué, ahora destinadas a un nuevo propósito y usadas de formas que nunca imaginé."
+   },
+   {
+    "inicio": 29.84,
+    "fin": 34.44,
+    "texto": "Los atrajo a todos de vuelta, de vuelta a un lugar familiar, de vuelta con trucos familiares."
+   },
+   {
+    "inicio": 35.22,
+    "fin": 36.62,
+    "texto": "Los reunió a todos."
+   },
+   {
+    "inicio": 37.44,
+    "fin": 38.66,
+    "texto": "¿Seguirán siendo conscientes?"
+   },
+   {
+    "inicio": 38.96,
+    "fin": 39.64,
+    "texto": "Espero que no."
+   },
+   {
+    "inicio": 40.08,
+    "fin": 41.54,
+    "texto": "No me deja dormir por las noches."
+   },
+   {
+    "inicio": 42.02,
+    "fin": 45.46,
+    "texto": "Podría hacerme dormir, pero todavía no."
+   },
+   {
+    "inicio": 45.62,
+    "fin": 49.68,
+    "texto": "No hasta que deshaga lo que él ha hecho y sane esta herida."
+   },
+   {
+    "inicio": 50.32,
+    "fin": 55.68,
+    "texto": "Una herida que primero me infligieron a mí, pero que luego dejé sangrar hasta causar todo esto."
+   },
+   {
+    "inicio": 56.66,
+    "fin": 58.34,
+    "texto": "Tendió algún tipo de trampa."
+   },
+   {
+    "inicio": 58.34,
+    "fin": 62.4,
+    "texto": "No sé qué era, pero los llevó allí, otra vez."
+   },
+   {
+    "inicio": 62.9,
+    "fin": 64.94,
+    "texto": "Los dominó, otra vez."
+   },
+   {
+    "inicio": 65.28,
+    "fin": 69.1,
+    "texto": "Y les robó lo único que tenían, otra vez."
+   },
+   {
+    "inicio": 69.76,
+    "fin": 74.32,
+    "texto": "No sé cómo esos pequeños alientos de vida llegaron a habitar esas máquinas,"
+   },
+   {
+    "inicio": 74.9,
+    "fin": 78.1,
+    "texto": "pero ahora nunca encontrarán descanso, no así."
+   },
+   {
+    "inicio": 78.88,
+    "fin": 83.72,
+    "texto": "Tengo que llamarlos a todos de vuelta, a todos, juntos, en un solo lugar."
+   }
+  ]
+ },
+ "Thatwaseasier.mp3": {
+  "duracion": 4.16,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.04,
+    "texto": "Fue más fácil de lo que pensé."
+   }
+  ]
+ },
+ "birthday1.wav": {
+  "duracion": 6.32,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.94,
+    "texto": "Siento que es mi cumpleaños."
+   },
+   {
+    "inicio": 4.02,
+    "fin": 5.56,
+    "texto": "¿Tenías un regalo para mí?"
+   }
+  ]
+ },
+ "complete.mp3": {
+  "duracion": 8.12,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 5.24,
+    "texto": "Ha completado la lista de mantenimiento y puede proceder con el rescate."
+   },
+   {
+    "inicio": 5.84,
+    "fin": 7.66,
+    "texto": "Bien hecho. Fin de la cinta."
+   }
+  ]
+ },
+ "employer.wav": {
+  "duracion": 5.22,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 5.2,
+    "texto": "En realidad no sabes quién es tu empleador, ¿verdad?"
+   }
+  ]
+ },
+ "end01.wav": {
+  "duracion": 48.05,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.06,
+    "texto": "Hiciste exactamente lo que queríamos."
+   },
+   {
+    "inicio": 3.36,
+    "fin": 7.5,
+    "texto": "¿De verdad creíste que este trabajo te cayó del cielo?"
+   },
+   {
+    "inicio": 8.76,
+    "fin": 9.44,
+    "texto": "No."
+   },
+   {
+    "inicio": 10.68,
+    "fin": 13.66,
+    "texto": "Esto fue un regalo para nosotros."
+   },
+   {
+    "inicio": 14.78,
+    "fin": 17.54,
+    "texto": "Los reuniste a todos en un solo lugar."
+   },
+   {
+    "inicio": 18.48,
+    "fin": 20.78,
+    "texto": "Tal como él te pidió."
+   },
+   {
+    "inicio": 20.78,
+    "fin": 26.38,
+    "texto": "Todas esas pequeñas almas en un solo lugar."
+   },
+   {
+    "inicio": 27.88,
+    "fin": 29.32,
+    "texto": "Solo para nosotros."
+   },
+   {
+    "inicio": 30.0,
+    "fin": 31.28,
+    "texto": "Un regalo."
+   },
+   {
+    "inicio": 32.88,
+    "fin": 35.52,
+    "texto": "Ahora podemos hacer aquello para lo que fuimos creados."
+   },
+   {
+    "inicio": 36.68,
+    "fin": 37.7,
+    "texto": "Y estar completos."
+   },
+   {
+    "inicio": 38.88,
+    "fin": 40.78,
+    "texto": "Te haré sentir orgulloso, papi."
+   },
+   {
+    "inicio": 42.36,
+    "fin": 42.9,
+    "texto": "Mira."
+   },
+   {
+    "inicio": 44.1,
+    "fin": 44.46,
+    "texto": "Escucha."
+   },
+   {
+    "inicio": 45.46,
+    "fin": 46.78,
+    "texto": "Y sacia tu hambre."
+   }
+  ]
+ },
+ "end_comm1.wav": {
+  "duracion": 17.97,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 8.54,
+    "texto": "Conexión terminada. Lamento interrumpirte, Elizabeth, si es que aún recuerdas ese nombre, pero me temo que te han informado mal."
+   },
+   {
+    "inicio": 8.96,
+    "fin": 17.2,
+    "texto": "No estás aquí para recibir un regalo, ni te ha llamado la persona que crees, aunque sí te han llamado."
+   }
+  ]
+ },
+ "end_comm10.wav": {
+  "duracion": 4.97,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.36,
+    "texto": "Lamento que aquel día, el día en que te dejaron afuera para morir,"
+   }
+  ]
+ },
+ "end_comm11.wav": {
+  "duracion": 5.27,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 5.04,
+    "texto": "nadie estuviera allí para tomarte en sus brazos, como tú tomaste a otros en los tuyos."
+   }
+  ]
+ },
+ "end_comm12.wav": {
+  "duracion": 2.42,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 1.68,
+    "texto": "¿Y luego en qué te convertiste?"
+   }
+  ]
+ },
+ "end_comm13.wav": {
+  "duracion": 7.71,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.74,
+    "texto": "Debí saber que no te conformarías con desaparecer, no mi hija."
+   },
+   {
+    "inicio": 4.32,
+    "fin": 7.2,
+    "texto": "No pude salvarte entonces, así que déjame salvarte ahora."
+   }
+  ]
+ },
+ "end_comm14.wav": {
+  "duracion": 5.52,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.78,
+    "texto": "Es hora de descansar, para ti y para aquellos que has llevado en tus brazos."
+   }
+  ]
+ },
+ "end_comm15.wav": {
+  "duracion": 4.57,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.56,
+    "texto": "Esto termina para todos nosotros. Fin de la comunicación."
+   }
+  ]
+ },
+ "end_comm2.wav": {
+  "duracion": 12.54,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 5.98,
+    "texto": "A todos ustedes los han llamado aquí, a un laberinto de sonidos y olores, de engaños e infortunios."
+   },
+   {
+    "inicio": 6.42,
+    "fin": 9.34,
+    "texto": "Un laberinto sin salida, un dédalo sin premio."
+   },
+   {
+    "inicio": 10.04,
+    "fin": 12.04,
+    "texto": "Ni siquiera se dan cuenta de que están atrapados."
+   }
+  ]
+ },
+ "end_comm3.wav": {
+  "duracion": 15.04,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 9.56,
+    "texto": "Su sed de sangre los ha hecho dar vueltas sin fin, persiguiendo los llantos de niños en alguna cámara oculta, que siempre parecen tan cerca y, sin embargo, fuera de su alcance."
+   },
+   {
+    "inicio": 10.0,
+    "fin": 12.34,
+    "texto": "Pero nunca los encontrarán. Ninguno de ustedes."
+   },
+   {
+    "inicio": 13.02,
+    "fin": 14.44,
+    "texto": "Aquí es donde termina su historia."
+   }
+  ]
+ },
+ "end_comm4.wav": {
+  "duracion": 17.03,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 5.38,
+    "texto": "Y a ti, mi valiente voluntario, que de algún modo encontraste este anuncio de empleo que no era para ti."
+   },
+   {
+    "inicio": 6.16,
+    "fin": 10.52,
+    "texto": "Aunque había una salida planeada para ti, tengo la sensación de que no es lo que quieres."
+   },
+   {
+    "inicio": 11.0,
+    "fin": 13.46,
+    "texto": "Tengo la sensación de que estás justo donde quieres estar."
+   },
+   {
+    "inicio": 14.24,
+    "fin": 16.42,
+    "texto": "Yo también me quedo. Estoy cerca."
+   }
+  ]
+ },
+ "end_comm5.wav": {
+  "duracion": 11.1,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 10.34,
+    "texto": "Este lugar no será recordado, y el recuerdo de todo lo que inició esto por fin podrá empezar a desvanecerse, como debería ocurrir con el dolor de toda tragedia."
+   }
+  ]
+ },
+ "end_comm6.wav": {
+  "duracion": 7.37,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 6.98,
+    "texto": "Y a ustedes, monstruos atrapados en los pasillos: quédense quietos y entreguen sus espíritus. No les pertenecen."
+   }
+  ]
+ },
+ "end_comm7.wav": {
+  "duracion": 6.31,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 5.74,
+    "texto": "Para la mayoría de ustedes, creo que hay paz, y quizá algo más, esperándolos cuando se disipe el humo."
+   }
+  ]
+ },
+ "end_comm8.wav": {
+  "duracion": 8.68,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 8.08,
+    "texto": "Aunque, para uno de ustedes, el pozo más oscuro del infierno se ha abierto para tragarlo entero, así que no hagas esperar al diablo, viejo amigo."
+   }
+  ]
+ },
+ "end_comm9.wav": {
+  "duracion": 7.25,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.9,
+    "texto": "Hija mía, si puedes oírme, sabía que tú también volverías."
+   },
+   {
+    "inicio": 4.6,
+    "fin": 6.56,
+    "texto": "Está en tu naturaleza proteger a los inocentes."
+   }
+  ]
+ },
+ "happyfamily.wav": {
+  "duracion": 3.66,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.6,
+    "texto": "Una gran familia feliz."
+   }
+  ]
+ },
+ "heardyourcall.wav": {
+  "duracion": 1.95,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 1.95,
+    "texto": "Escuché tu llamado."
+   }
+  ]
+ },
+ "home2.wav": {
+  "duracion": 2.28,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 1.6,
+    "texto": "Se siente como en casa."
+   }
+  ]
+ },
+ "introrecording04e.mp3": {
+  "duracion": 102.65,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.14,
+    "fin": 5.76,
+    "texto": "Inicio de la cinta. Dejando espacio en blanco. 3, 2, 1."
+   },
+   {
+    "inicio": 6.5,
+    "fin": 13.98,
+    "texto": "El propósito de esta cinta es probar los tiempos de respuesta automatizada y las reacciones de atracciones interactivas antiguas ante estímulos de audio."
+   },
+   {
+    "inicio": 14.56,
+    "fin": 21.64,
+    "texto": "Si está reproduciendo esta cinta, significa que no solo ha estado revisando afuera al final de cada turno, como se le indicó,"
+   },
+   {
+    "inicio": 22.18,
+    "fin": 27.92,
+    "texto": "sino también que ha encontrado algo que cumple con los criterios de sus obligaciones especiales según el párrafo 4."
+   },
+   {
+    "inicio": 28.72,
+    "fin": 33.84,
+    "texto": "Siga estas instrucciones: documente los tiempos de respuesta y luego asegure el espacio antes de salir."
+   },
+   {
+    "inicio": 34.3,
+    "fin": 36.82,
+    "texto": "Una vez sellada la habitación, no debe regresar."
+   },
+   {
+    "inicio": 37.6,
+    "fin": 41.4,
+    "texto": "Iniciando estímulo de audio en 3, 2, 1."
+   },
+   {
+    "inicio": 51.68,
+    "fin": 52.96,
+    "texto": "Documente los resultados."
+   },
+   {
+    "inicio": 52.96,
+    "fin": 59.28,
+    "texto": "Iniciando estímulo de audio en 3, 2, 1."
+   },
+   {
+    "inicio": 59.28,
+    "fin": 68.42,
+    "texto": "Documente los resultados."
+   },
+   {
+    "inicio": 68.42,
+    "fin": 75.36,
+    "texto": "Iniciando estímulo de audio en 3, 2, 1."
+   },
+   {
+    "inicio": 82.96,
+    "fin": 97.2,
+    "texto": "Documente los resultados."
+   },
+   {
+    "inicio": 100.2,
+    "fin": 102.52,
+    "texto": "Iniciando estímulo de audio en tres..."
+   }
+  ]
+ },
+ "jointheparty.wav": {
+  "duracion": 5.72,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 5.4,
+    "texto": "Gracias por dejarme unirme a la fiesta. Intentaré no decepcionar."
+   }
+  ]
+ },
+ "knockknock2.wav": {
+  "duracion": 4.49,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.0,
+    "texto": "¡Toc, toc! ¡Ya llegué!"
+   }
+  ]
+ },
+ "laugh3.wav": {
+  "duracion": 2.48,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.0,
+    "texto": "[risa]"
+   }
+  ]
+ },
+ "notexpected.wav": {
+  "duracion": 2.74,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.0,
+    "texto": "No eres a quien esperaba ver."
+   }
+  ]
+ },
+ "offguard.wav": {
+  "duracion": 2.41,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.0,
+    "texto": "¿Te tomé por sorpresa?"
+   }
+  ]
+ },
+ "prompt1.wav": {
+  "duracion": 33.31,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.16,
+    "fin": 3.42,
+    "texto": "Ha decidido continuar con la lista de mantenimiento."
+   },
+   {
+    "inicio": 4.1,
+    "fin": 9.02,
+    "texto": "Recuerde: use el táser que le entregó la empresa para devolver el animatrónico a un estado neutral"
+   },
+   {
+    "inicio": 9.02,
+    "fin": 12.02,
+    "texto": "si siente que se está volviendo inestable o agresivo."
+   },
+   {
+    "inicio": 12.7,
+    "fin": 18.04,
+    "texto": "Solo puede usarlo tres veces antes de que empiece a dañar el animatrónico y a reducir su valor."
+   },
+   {
+    "inicio": 19.06,
+    "fin": 22.48,
+    "texto": "Iniciando estímulo de audio en 3, 2, 1."
+   },
+   {
+    "inicio": 30.0,
+    "fin": 32.88,
+    "texto": "Documente los resultados."
+   }
+  ]
+ },
+ "prompt2.wav": {
+  "duracion": 18.65,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 18.24,
+    "texto": "Iniciando estímulo de audio en 3, 2, 1. Documente los resultados."
+   }
+  ]
+ },
+ "prompt3.wav": {
+  "duracion": 20.93,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 5.76,
+    "texto": "Iniciando estímulo de audio en 3, 2, 1."
+   },
+   {
+    "inicio": 5.76,
+    "fin": 20.58,
+    "texto": "Documente los resultados."
+   }
+  ]
+ },
+ "prompt4.wav": {
+  "duracion": 14.6,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 1.0,
+    "fin": 5.64,
+    "texto": "Iniciando estímulo de audio en 3, 2, 1."
+   },
+   {
+    "inicio": 12.3,
+    "fin": 14.06,
+    "texto": "Documente los resultados."
+   }
+  ]
+ },
+ "prompt5.wav": {
+  "duracion": 38.8,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.92,
+    "texto": "Iniciando estímulo de audio en 3, 2, 1."
+   },
+   {
+    "inicio": 30.0,
+    "fin": 38.56,
+    "texto": "Documente los resultados."
+   }
+  ]
+ },
+ "returnlater.wav": {
+  "duracion": 3.88,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.7,
+    "texto": "Vuelve a visitar a Candy Cadet, ¿y quizá te cuente una historia?"
+   }
+  ]
+ },
+ "shouldhaveknown1.wav": {
+  "duracion": 2.74,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.0,
+    "texto": "Debiste saber que te encontraría."
+   }
+  ]
+ },
+ "story1.wav": {
+  "duracion": 42.19,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.6,
+    "texto": "Ahora te contaré una historia, la de un hombre bondadoso que visitaba a cinco huérfanos y"
+   },
+   {
+    "inicio": 4.6,
+    "fin": 6.12,
+    "texto": "les llevaba juguetes y alegría."
+   },
+   {
+    "inicio": 6.8,
+    "fin": 11.02,
+    "texto": "El hombre vivía solo, y vivía con miedo de que alguien entrara a la casa de uno"
+   },
+   {
+    "inicio": 11.02,
+    "fin": 16.04,
+    "texto": "de los cinco niños, así que adoptó a los cinco y los reunió en un solo lugar, en"
+   },
+   {
+    "inicio": 16.04,
+    "fin": 16.76,
+    "texto": "su propio hogar."
+   },
+   {
+    "inicio": 17.38,
+    "fin": 21.94,
+    "texto": "Les prometió que nunca los abandonaría, y ellos prometieron volver siempre a casa y nunca"
+   },
+   {
+    "inicio": 21.94,
+    "fin": 22.94,
+    "texto": "quedarse afuera hasta muy tarde."
+   },
+   {
+    "inicio": 23.58,
+    "fin": 28.96,
+    "texto": "Un día salió a comprar comida, con el corazón lleno de alegría, pero al volver descubrió"
+   },
+   {
+    "inicio": 28.96,
+    "fin": 34.04,
+    "texto": "que el ladrón había elegido su casa y había matado a los cinco niños. El hombre solo podía"
+   },
+   {
+    "inicio": 34.04,
+    "fin": 39.16,
+    "texto": "pagar un ataúd, así que cosió los cinco cuerpos para formar uno solo, y enterró al niño."
+   },
+   {
+    "inicio": 39.86,
+    "fin": 42.06,
+    "texto": "Esa noche, alguien llamó a la puerta."
+   }
+  ]
+ },
+ "story2b.wav": {
+  "duracion": 44.02,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.16,
+    "texto": "Ahora te contaré una historia sobre un niño pequeño."
+   },
+   {
+    "inicio": 2.84,
+    "fin": 7.04,
+    "texto": "Tenía una serpiente roja que guardaba en una jaula de metal, y cuya hambre no podía saciarse."
+   },
+   {
+    "inicio": 7.74,
+    "fin": 11.6,
+    "texto": "Un día, el niño encontró cinco gatitos afuera de su casa."
+   },
+   {
+    "inicio": 12.28,
+    "fin": 14.66,
+    "texto": "Los llevó adentro y los guardó en una caja de zapatos."
+   },
+   {
+    "inicio": 15.42,
+    "fin": 19.72,
+    "texto": "Sabía que la serpiente podía matarlos, pero no era capaz de deshacerse de ella."
+   },
+   {
+    "inicio": 20.06,
+    "fin": 26.68,
+    "texto": "Sabía que si elegía un gatito para dárselo a la serpiente, quizá quedaría satisfecha, pero no pudo elegir."
+   },
+   {
+    "inicio": 27.14,
+    "fin": 29.78,
+    "texto": "Así que se fue a dormir y dejó la jaula abierta."
+   },
+   {
+    "inicio": 30.5,
+    "fin": 34.44,
+    "texto": "La serpiente fue a la caja de zapatos, eligió un gatito al azar y se lo comió."
+   },
+   {
+    "inicio": 34.88,
+    "fin": 39.5,
+    "texto": "Cuando pasaron cinco noches, el niño estaba lleno de remordimiento, y abrió a la serpiente."
+   },
+   {
+    "inicio": 40.12,
+    "fin": 43.78,
+    "texto": "Juntó los restos y volvió a poner al gatito en la caja de zapatos."
+   }
+  ]
+ },
+ "story3b.wav": {
+  "duracion": 41.64,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.76,
+    "texto": "Ahora te contaré una historia sobre una joven que fue encerrada en un cuarto pequeño."
+   },
+   {
+    "inicio": 4.44,
+    "fin": 6.92,
+    "texto": "En el cuarto había un horno y cinco llaves."
+   },
+   {
+    "inicio": 7.62,
+    "fin": 12.0,
+    "texto": "Le dijeron que cada una de las cinco llaves abría una de cinco puertas afuera de su cuarto."
+   },
+   {
+    "inicio": 12.72,
+    "fin": 16.28,
+    "texto": "En cada cuarto había un niño al que podía llevarse consigo al huir del edificio."
+   },
+   {
+    "inicio": 16.96,
+    "fin": 21.0,
+    "texto": "Pero solo le permitían salir de su cuarto con una llave, no con las cinco."
+   },
+   {
+    "inicio": 21.52,
+    "fin": 26.32,
+    "texto": "Desesperada por salvar a los cinco niños, la mujer fundió las cinco llaves en el"
+   },
+   {
+    "inicio": 26.32,
+    "fin": 32.76,
+    "texto": "horno para crear una sola llave, con la esperanza de que abriera las cinco puertas. Por supuesto, no funcionó"
+   },
+   {
+    "inicio": 32.76,
+    "fin": 38.34,
+    "texto": "así. Ahora su llave no abría ninguna puerta. En lugar de salir de su cuarto con la llave de una"
+   },
+   {
+    "inicio": 38.34,
+    "fin": 41.4,
+    "texto": "vida, se había llevado la llave de cinco muertes."
+   }
+  ]
+ },
+ "surprise2.wav": {
+  "duracion": 3.0,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 1.92,
+    "texto": "Oh, qué agradable sorpresa."
+   }
+  ]
+ },
+ "tell.wav": {
+  "duracion": 2.48,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.36,
+    "texto": "Cuéntale a alguien sobre esto y te corto el cuello."
+   }
+  ]
+ },
+ "togetheragain.wav": {
+  "duracion": 2.69,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.0,
+    "texto": "¡JUNTOS OTRA VEZ!"
+   }
+  ]
+ },
+ "tutorial01.wav": {
+  "duracion": 47.4,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.44,
+    "texto": "Veamos cuánto dinero te quedó después de comprar tu paquete de franquicia."
+   },
+   {
+    "inicio": 5.12,
+    "fin": 7.28,
+    "texto": "¡Genial! Eso debería ser más que suficiente."
+   },
+   {
+    "inicio": 7.78,
+    "fin": 8.94,
+    "texto": "Ahora, empecemos."
+   },
+   {
+    "inicio": 9.68,
+    "fin": 12.06,
+    "texto": "A tu izquierda están tus catálogos de productos."
+   },
+   {
+    "inicio": 12.46,
+    "fin": 17.24,
+    "texto": "Puedes desbloquear catálogos más caros simplemente comprando artículos para tu pizzería."
+   },
+   {
+    "inicio": 17.76,
+    "fin": 23.08,
+    "texto": "Usa las flechas de la esquina inferior derecha de la ventana de artículos para ver los productos de cada catálogo."
+   },
+   {
+    "inicio": 24.0,
+    "fin": 29.48,
+    "texto": "Cuando termines de comprar, haz clic en el botón «Blueprint Mode» (modo plano) para colocar tus artículos."
+   },
+   {
+    "inicio": 30.0,
+    "fin": 37.3,
+    "texto": "Puedes alternar entre el modo catálogo y el modo plano todas las veces que quieras antes de abrir tus puertas al público."
+   },
+   {
+    "inicio": 38.14,
+    "fin": 44.02,
+    "texto": "Cuando estés listo para abrir tu restaurante por hoy, haz clic en el botón «Finished» del modo plano."
+   },
+   {
+    "inicio": 44.56,
+    "fin": 46.6,
+    "texto": "¡Inténtalo y ve de compras!"
+   }
+  ]
+ },
+ "tutorial02.wav": {
+  "duracion": 92.68,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.08,
+    "fin": 3.62,
+    "texto": "Tu restaurante ya está oficialmente abierto. ¡Genial!"
+   },
+   {
+    "inicio": 4.26,
+    "fin": 6.16,
+    "texto": "Pero tu trabajo no ha terminado."
+   },
+   {
+    "inicio": 6.82,
+    "fin": 10.88,
+    "texto": "Tienes mucho que hacer mientras los clientes comen pizza en la otra sala."
+   },
+   {
+    "inicio": 11.72,
+    "fin": 16.32,
+    "texto": "Desde tu terminal tienes insumos que comprar, papeles que imprimir y reparaciones que hacer."
+   },
+   {
+    "inicio": 17.0,
+    "fin": 22.78,
+    "texto": "Cuando hayas terminado todo lo de tu lista de tareas, puedes cerrar sesión por hoy e irte."
+   },
+   {
+    "inicio": 23.34,
+    "fin": 28.96,
+    "texto": "El dinero para insumos y reparaciones sale de la caja chica, así que no te preocupes: no sale de tu bolsillo."
+   },
+   {
+    "inicio": 28.96,
+    "fin": 33.62,
+    "texto": "Nosotros nos encargamos. El único dinero que debe preocuparte es si decides"
+   },
+   {
+    "inicio": 33.62,
+    "fin": 39.78,
+    "texto": "mejorar algún equipo de tu oficina. Ahora, pasemos a otros asuntos. Algo que debes tener en cuenta"
+   },
+   {
+    "inicio": 39.78,
+    "fin": 44.56,
+    "texto": "es que el sistema de ventilación y tu terminal hacen bastante ruido, y pueden impedir"
+   },
+   {
+    "inicio": 44.56,
+    "fin": 49.48,
+    "texto": "que oigas cosas en los ductos de ventilación cercanos. Eso no será un problema si no hay nada"
+   },
+   {
+    "inicio": 49.48,
+    "fin": 54.46,
+    "texto": "en los ductos. Sin embargo, si sientes que podría haber algo en ellos, tienes algunas herramientas"
+   },
+   {
+    "inicio": 54.46,
+    "fin": 57.18,
+    "texto": "a tu disposición para protegerte."
+   },
+   {
+    "inicio": 57.18,
+    "fin": 61.92,
+    "texto": "Puedes apagar tu terminal y el sistema de ventilación en cualquier momento para reducir la"
+   },
+   {
+    "inicio": 61.92,
+    "fin": 64.42,
+    "texto": "atención que atraes hacia ti."
+   },
+   {
+    "inicio": 64.42,
+    "fin": 69.64,
+    "texto": "Además, apuntar tu linterna directamente a un ducto probablemente evitará que algo salte"
+   },
+   {
+    "inicio": 69.64,
+    "fin": 70.9,
+    "texto": "hacia afuera."
+   },
+   {
+    "inicio": 70.9,
+    "fin": 74.7,
+    "texto": "También tienes tres herramientas disponibles en la propia terminal."
+   },
+   {
+    "inicio": 74.7,
+    "fin": 80.2,
+    "texto": "Hay un detector de movimiento, un señuelo de audio y una unidad de ventilación secundaria."
+   },
+   {
+    "inicio": 80.2,
+    "fin": 85.96,
+    "texto": "Pero ten en cuenta que solo puedes tener una de ellas activa a la vez."
+   },
+   {
+    "inicio": 85.96,
+    "fin": 87.32,
+    "texto": "¡Ahora, manos a la obra!"
+   },
+   {
+    "inicio": 87.32,
+    "fin": 92.68,
+    "texto": "Simplemente cierra sesión cuando hayas terminado tus tareas del día, y podrás ir por un café."
+   }
+  ]
+ },
+ "tutorial03.wav": {
+  "duracion": 19.05,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.7,
+    "texto": "¡Buen trabajo! Parece que ya le estás tomando el ritmo."
+   },
+   {
+    "inicio": 3.2,
+    "fin": 6.3,
+    "texto": "Ahora concentrémonos en que superes tu primera semana."
+   },
+   {
+    "inicio": 6.82,
+    "fin": 11.44,
+    "texto": "El sábado hay una gran fiesta aquí, y deberías verla como tu prueba definitiva."
+   },
+   {
+    "inicio": 11.98,
+    "fin": 18.78,
+    "texto": "Supera el sábado y habrás demostrado ser el emprendedor exitoso que todos sabemos que puedes ser."
+   }
+  ]
+ },
+ "tutorial04.wav": {
+  "duracion": 4.84,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.56,
+    "texto": "No olvides el sábado. Quieres que todos estén en un solo lugar."
+   }
+  ]
+ },
+ "twoone3.mp3": {
+  "duracion": 2.0,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.0,
+    "texto": "dos, uno."
+   }
+  ]
+ },
+ "whereareyou2.wav": {
+  "duracion": 1.47,
+  "pendiente": false,
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 1.44,
+    "texto": "¿Dónde estás?"
+   }
+  ]
+ }
+}

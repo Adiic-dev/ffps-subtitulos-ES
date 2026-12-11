@@ -1,0 +1,351 @@
+﻿== 01-ItsaNewDay.wav
+  voz    0.0-   2.7 s  esperadas ~   7  medium= 9.0  large= 9.0
+== 02-TimetoTakeCareer.wav
+  voz    0.0-   3.4 s  esperadas ~   9  medium=10.0  large=10.0
+== 03-Youvesaved.wav
+  voz    0.0-   8.0 s  esperadas ~  20  medium=26.0  large=26.0
+== 04-Gamble.wav
+  voz    0.0-   4.8 s  esperadas ~  12  medium=13.0  large=13.0
+== 05-ManagementB.wav
+  voz    0.0-   8.4 s  esperadas ~  21  medium=19.0  large=19.0
+== 05b-Anyone.wav
+  voz    0.0-   3.9 s  esperadas ~  10  medium=11.0  large=11.0
+== 06-Everyone.wav
+  voz    0.0-   3.7 s  esperadas ~   9  medium=12.0  large=12.0
+== 07-Safe.wav
+  voz    0.0-   2.9 s  esperadas ~   7  medium= 7.0  large= 7.0
+== 08-Investment.wav
+  voz    0.0-   8.0 s  esperadas ~  20  medium=20.0  large=20.0
+== 09-Moneyleft.wav
+  voz    0.0-   4.7 s  esperadas ~  12  medium=15.0  large=15.0
+== 10-Buy.wav
+  voz    0.0-   6.0 s  esperadas ~  15  medium=15.0  large=15.0
+== 11-TakeaLook.wav
+  voz    0.0-   7.3 s  esperadas ~  18  medium=22.0  large=22.0
+== 12-Atmosphere.wav
+  voz    0.0-   1.2 s  esperadas ~   3  medium= 1.0  large= 1.0  <-- FALTA TEXTO
+== 13-Atmosphere2.wav
+  voz    0.0-   5.8 s  esperadas ~  14  medium=15.0  large=15.0
+== 14-Entertainment.wav
+  voz    0.0-   1.1 s  esperadas ~   3  medium= 0.6  large= 0.6  <-- FALTA TEXTO
+== 15-Entertainment2.wav
+  voz    0.0-   5.2 s  esperadas ~  13  medium=15.0  large=15.0
+== 16-Bonus.wav
+  voz    0.0-   1.4 s  esperadas ~   3  medium= 2.0  large= 2.0
+== 17-Bonus2.wav
+  voz    0.0-   4.6 s  esperadas ~  11  medium=12.0  large=11.0
+== 18-Bonus3.wav
+  voz    0.0-   4.0 s  esperadas ~  10  medium=10.0  large= 5.7
+== 19-Health.wav
+  voz    0.0-   1.3 s  esperadas ~   3  medium= 1.9  large= 3.0
+== 20-Health2.wav
+  voz    0.0-   7.4 s  esperadas ~  18  medium=22.0  large=22.0
+== 21-Health3.wav
+  voz    0.0-   5.6 s  esperadas ~  14  medium=20.0  large=19.6
+== 22-Liability.wav
+  voz    0.0-   1.5 s  esperadas ~   4  medium= 1.0  large= 0.7  <-- FALTA TEXTO
+== 23-Liability2.wav
+  voz    0.0-   6.8 s  esperadas ~  17  medium=21.0  large=21.0
+== 24-Liability3.wav
+  voz    0.0-   4.3 s  esperadas ~  11  medium=14.0  large=14.0
+== 25-Liability4.wav
+  voz    0.0-   5.2 s  esperadas ~  13  medium=13.0  large=13.0
+== 26-Liability5.wav
+  voz    0.0-   9.2 s  esperadas ~  23  medium=32.0  large=32.0
+== 27-end.wav
+  voz    0.0-  13.6 s  esperadas ~  34  medium=34.0  large=34.0
+== 28-end2.wav
+  voz    0.0-   3.0 s  esperadas ~   7  medium=10.0  large=10.0
+== Bankruptcy-1.wav
+  voz    0.0-   2.8 s  esperadas ~   7  medium=10.0  large=10.0
+== Bankruptcy-2.wav
+  voz    0.0-   3.9 s  esperadas ~  10  medium=12.0  large=12.0
+== Bankruptcy-3.wav
+  voz    0.0-   1.7 s  esperadas ~   4  medium= 5.0  large= 1.2
+== Bankruptcy-4.wav
+  voz    0.0-   3.3 s  esperadas ~   8  medium= 8.0  large= 8.0
+== Bankruptcy-5.wav
+  voz    0.0-   3.5 s  esperadas ~   9  medium=10.0  large=10.0
+== Bankruptcy-6.wav
+  voz    0.0-   4.2 s  esperadas ~  11  medium=13.0  large=13.0
+== Bankruptcy-7.wav
+  voz    0.0-   6.5 s  esperadas ~  16  medium=17.0  large=17.0
+== BitterSweet.mp3
+  voz    0.0-   1.5 s  esperadas ~   4  medium= 1.3  large= 1.8
+  voz    1.7-   2.9 s  esperadas ~   3  medium= 1.1  large= 0.9  <-- FALTA TEXTO
+== Blacklist-1.wav
+  voz    0.0-   5.3 s  esperadas ~  13  medium=12.0  large=12.0
+== Blacklist-2.wav
+  voz    0.0-   8.5 s  esperadas ~  21  medium=23.0  large=23.0
+== Blacklist-3.wav
+  voz    0.0-   9.6 s  esperadas ~  24  medium=27.0  large=27.0
+== Blacklist-4.wav
+  voz    0.0-   8.5 s  esperadas ~  21  medium=25.0  large=25.0
+== Blacklist-5.wav
+  voz    0.0-   9.2 s  esperadas ~  23  medium=25.0  large=25.0
+== Dave_2linerB.mp3
+  voz    1.0-   5.3 s  esperadas ~  11  medium=10.7  large= 9.8
+  voz    5.9-   7.1 s  esperadas ~   3  medium= 3.0  large= 3.5
+== Deceptive.mp3
+  voz    0.5-   2.6 s  esperadas ~   5  medium= 4.5  large= 5.1
+  voz    3.2-   4.2 s  esperadas ~   2  medium= 2.1  large= 2.4
+  voz    5.4-  10.2 s  esperadas ~  12  medium= 9.8  large= 8.2
+== Fascinating.mp3
+  voz    0.0-   1.5 s  esperadas ~   4  medium= 1.7  large= 2.0
+  voz    1.7-   4.1 s  esperadas ~   6  medium= 2.7  large= 2.7
+== Fruitpunch.wav
+  voz    0.0-   1.5 s  esperadas ~   4  medium= 4.0  large= 4.0
+== Good-1.wav
+  voz    0.0-  13.7 s  esperadas ~  34  medium=35.0  large=35.0
+== Good-2.wav
+  voz    0.0-  11.0 s  esperadas ~  27  medium=27.0  large=27.0
+== Good-3.wav
+  voz    0.0-   8.2 s  esperadas ~  20  medium=26.0  large=26.0
+== Good-4.wav
+  voz    0.0-   6.5 s  esperadas ~  16  medium=18.0  large=18.0
+== HowcanIresist.mp3
+  voz    0.3-   2.0 s  esperadas ~   4  medium= 2.5  large= 3.0
+  voz    2.1-   3.5 s  esperadas ~   4  medium= 2.1  large= 2.6
+  voz    3.7-   4.8 s  esperadas ~   3  medium= 1.7  large= 2.1
+== Ialwayscomeback.mp3
+  voz    0.0-   2.7 s  esperadas ~   7  medium= 4.0  large= 4.0
+== Iamcadet.wav
+  voz    0.0-   7.7 s  esperadas ~  19  medium=20.0  large=20.0
+== Insanity-1.wav
+  voz    0.0-   9.4 s  esperadas ~  24  medium=25.0  large=25.0
+== Insanity-2.wav
+  voz    0.0-   2.2 s  esperadas ~   5  medium= 5.0  large= 5.0
+== Insanity-3.wav
+  voz    0.0-  10.3 s  esperadas ~  26  medium=32.0  large=32.0
+== Insanity-4.wav
+  voz    0.0-   3.5 s  esperadas ~   9  medium=10.0  large=10.0
+== Itsstillme.mp3
+  voz    0.0-   5.4 s  esperadas ~  14  medium=14.0  large=14.0
+== Lemonade_2.wav
+  voz    0.0-   1.9 s  esperadas ~   5  medium= 2.9  large= 3.0
+== Mediocre-1.wav
+  voz    0.0-   8.8 s  esperadas ~  22  medium=25.0  large=25.0
+== Mediocre-2.wav
+  voz    0.0-   8.9 s  esperadas ~  22  medium=31.0  large=31.0
+== Mediocre-3.wav
+  voz    0.0-   8.2 s  esperadas ~  21  medium=26.0  large=26.0
+== Mediocre-4.wav
+  voz    0.0-  12.7 s  esperadas ~  32  medium=34.0  large=34.0
+== Part2A.wav
+  voz    0.2-   2.8 s  esperadas ~   6  medium= 3.9  large= 6.0
+  voz    4.4-   5.6 s  esperadas ~   3  medium= 1.8  large= 3.8
+  voz    6.6-   7.7 s  esperadas ~   3  medium= 1.6  large= 4.0
+  voz   10.1-  11.2 s  esperadas ~   3  medium= 1.6  large= 2.3
+  voz   12.0-  14.2 s  esperadas ~   5  medium= 3.5  large= 4.4
+  voz   16.9-  18.5 s  esperadas ~   4  medium= 2.6  large= 6.0
+  voz   18.7-  21.6 s  esperadas ~   7  medium= 9.7  large= 8.8
+  voz   22.3-  23.7 s  esperadas ~   4  medium= 4.8  large= 5.8
+  voz   24.1-  26.8 s  esperadas ~   7  medium= 4.3  large= 6.7
+  voz   27.2-  28.4 s  esperadas ~   3  medium= 1.1  large= 3.8
+  voz   39.0-  44.2 s  esperadas ~  13  medium=10.5  large=15.0
+  voz   45.6-  46.8 s  esperadas ~   3  medium= 3.0  large= 1.9
+  voz   47.6-  48.8 s  esperadas ~   3  medium= 2.1  large= 4.9
+  voz   52.0-  54.9 s  esperadas ~   7  medium= 2.7  large= 2.1  <-- FALTA TEXTO
+  voz   64.3-  65.4 s  esperadas ~   3  medium= 1.0  large= 0.9  <-- FALTA TEXTO
+  voz   66.7-  69.8 s  esperadas ~   8  medium= 5.1  large= 9.4
+  voz   70.2-  71.8 s  esperadas ~   4  medium= 3.5  large= 3.4
+  voz   72.4-  75.4 s  esperadas ~   8  medium= 5.5  large= 5.9
+== Part2C.wav
+  voz    0.0-   5.5 s  esperadas ~  14  medium=14.0  large=13.1
+  voz   11.0-  15.6 s  esperadas ~  12  medium= 8.7  large= 8.0
+  voz   17.0-  18.8 s  esperadas ~   5  medium= 2.7  large= 5.0
+== Shh2.mp3
+== Tape03.mp3
+  voz    0.1-   2.9 s  esperadas ~   7  medium= 5.5  large= 5.7
+  voz    4.5-   5.6 s  esperadas ~   3  medium= 2.1  large= 2.1
+  voz    7.6-   9.9 s  esperadas ~   6  medium= 4.0  large= 4.9
+  voz   10.9-  12.1 s  esperadas ~   3  medium= 1.5  large= 1.7
+  voz   17.8-  19.3 s  esperadas ~   4  medium= 1.9  large= 2.1
+  voz   21.2-  22.6 s  esperadas ~   3  medium= 0.4  large= 1.8
+  voz   22.8-  23.8 s  esperadas ~   2  medium= 0.3  large= 1.2
+  voz   45.9-  47.8 s  esperadas ~   5  medium= 2.4  large= 1.0
+  voz   48.2-  49.6 s  esperadas ~   4  medium= 2.0  large= 0.7
+  voz   51.2-  52.4 s  esperadas ~   3  medium= 1.8  large= 0.5
+  voz   56.4-  57.6 s  esperadas ~   3  medium= 1.4  large= 0.9
+  voz   59.3-  60.5 s  esperadas ~   3  medium= 1.3  large= 0.6
+  voz   62.6-  63.8 s  esperadas ~   3  medium= 0.7  large= 0.5  <-- FALTA TEXTO
+  voz   79.7-  80.8 s  esperadas ~   3  medium= 0.5  large= 0.4  <-- FALTA TEXTO
+  voz   81.8-  83.0 s  esperadas ~   3  medium= 3.1  large= 0.1
+== Thatwaseasier.mp3
+  voz    0.0-   3.5 s  esperadas ~   9  medium= 9.0  large= 9.0
+== birthday1.wav
+  voz    0.0-   1.7 s  esperadas ~   4  medium= 3.7  large= 3.0
+  voz    1.8-   3.7 s  esperadas ~   5  medium= 4.0  large= 1.9
+  voz    3.8-   6.0 s  esperadas ~   6  medium= 3.9  large= 7.0
+== complete.mp3
+  voz    0.8-   3.5 s  esperadas ~   7  medium= 6.4  large= 7.3
+  voz    3.6-   7.7 s  esperadas ~  10  medium= 9.4  large= 8.4
+== employer.wav
+  voz    0.0-   3.3 s  esperadas ~   8  medium= 6.6  large= 6.4
+  voz    3.6-   5.2 s  esperadas ~   4  medium= 2.9  large= 3.1
+== end01.wav
+  voz    0.0-   2.6 s  esperadas ~   7  medium= 7.3  large= 6.0
+  voz    3.0-   8.0 s  esperadas ~  12  medium=12.9  large=15.0
+  voz    8.7-  10.0 s  esperadas ~   3  medium= 1.9  large= 1.0
+  voz   10.8-  14.2 s  esperadas ~   8  medium= 5.3  large= 5.8
+  voz   14.5-  18.1 s  esperadas ~   9  medium= 4.5  large= 8.0
+  voz   18.4-  21.3 s  esperadas ~   7  medium= 4.3  large= 6.8
+  voz   21.8-  26.9 s  esperadas ~  13  medium= 8.4  large= 6.6
+  voz   27.5-  29.8 s  esperadas ~   6  medium= 2.5  large= 3.0
+  voz   30.2-  31.7 s  esperadas ~   4  medium= 2.6  large= 1.6
+  voz   32.6-  36.0 s  esperadas ~   9  medium= 6.3  large=10.0
+  voz   36.5-  38.4 s  esperadas ~   5  medium= 3.5  large= 3.0
+  voz   38.8-  41.4 s  esperadas ~   6  medium= 3.1  large= 6.0
+  voz   42.1-  43.4 s  esperadas ~   3  medium= 1.1  large= 1.0  <-- FALTA TEXTO
+  voz   43.9-  45.1 s  esperadas ~   3  medium= 1.0  large= 1.0  <-- FALTA TEXTO
+  voz   45.5-  47.4 s  esperadas ~   5  medium= 1.5  large= 2.9
+== end_comm1.wav
+  voz    0.1-   1.7 s  esperadas ~   4  medium= 3.8  large= 4.1
+  voz    1.9-   6.5 s  esperadas ~  12  medium=10.8  large=11.5
+  voz    6.6-   8.5 s  esperadas ~   5  medium= 4.3  large= 4.6
+  voz    9.0-  14.9 s  esperadas ~  15  medium=16.3  large=17.9
+  voz   14.9-  17.6 s  esperadas ~   7  medium= 7.5  large= 7.1
+== end_comm10.wav
+  voz    0.0-   1.7 s  esperadas ~   4  medium= 5.8  large= 6.4
+  voz    1.7-   5.0 s  esperadas ~   8  medium=10.2  large= 9.6
+== end_comm11.wav
+  voz    0.0-   0.9 s  esperadas ~   2  medium= 4.2  large= 4.4
+  voz    1.2-   2.3 s  esperadas ~   3  medium= 5.0  large= 5.2
+== end_comm12.wav
+  voz    0.0-   1.9 s  esperadas ~   5  medium= 5.6  large= 6.0
+== end_comm13.wav
+  voz    0.0-   2.0 s  esperadas ~   5  medium= 6.0  large= 6.8
+  voz    2.7-   7.7 s  esperadas ~  13  medium=15.9  large=14.7
+== end_comm14.wav
+  voz    0.0-   1.5 s  esperadas ~   4  medium= 4.5  large= 4.7
+  voz    2.4-   4.9 s  esperadas ~   6  medium= 7.7  large= 7.6
+== end_comm15.wav
+== end_comm2.wav
+  voz    0.0-   1.5 s  esperadas ~   4  medium= 3.9  large= 4.1
+  voz    1.7-   5.9 s  esperadas ~  11  medium=10.9  large=11.4
+  voz    6.1-   9.7 s  esperadas ~   9  medium=10.0  large=10.0
+  voz    9.7-  12.5 s  esperadas ~   7  medium= 8.3  large= 8.0
+== end_comm3.wav
+  voz    0.0-   1.3 s  esperadas ~   3  medium= 3.7  large= 3.9
+  voz    1.6-   9.8 s  esperadas ~  21  medium=22.8  large=23.4
+  voz   10.0-  12.7 s  esperadas ~   7  medium= 8.9  large= 9.9
+  voz   12.7-  14.2 s  esperadas ~   4  medium= 4.7  large= 4.8
+== end_comm4.wav
+  voz    0.0-   5.8 s  esperadas ~  15  medium=15.5  large=16.0
+  voz    5.9-  10.6 s  esperadas ~  12  medium=16.8  large=18.0
+  voz   10.7-  13.9 s  esperadas ~   8  medium=13.7  large=13.0
+  voz   14.0-  15.5 s  esperadas ~   4  medium= 3.9  large= 4.5
+== end_comm5.wav
+== end_comm6.wav
+  voz    0.0-   5.3 s  esperadas ~  13  medium=15.0  large=15.1
+  voz    5.5-   7.4 s  esperadas ~   5  medium= 4.2  large= 4.2
+== end_comm7.wav
+  voz    0.4-   1.4 s  esperadas ~   2  medium= 1.2  large= 1.3
+  voz    5.1-   6.3 s  esperadas ~   3  medium= 1.2  large= 0.9
+== end_comm8.wav
+  voz    0.0-   7.9 s  esperadas ~  20  medium=22.1  large=23.4
+== end_comm9.wav
+  voz    0.0-   1.9 s  esperadas ~   5  medium= 6.7  large= 6.8
+  voz    2.1-   7.2 s  esperadas ~  13  medium=14.7  large=14.5
+== happyfamily.wav
+  voz    0.0-   1.5 s  esperadas ~   4  medium= 2.0  large= 2.3
+  voz    2.2-   3.7 s  esperadas ~   4  medium= 1.1  large= 0.6  <-- FALTA TEXTO
+== heardyourcall.wav
+  voz    0.0-   1.6 s  esperadas ~   4  medium= 3.3  large= 3.3
+== home2.wav
+  voz    0.0-   2.3 s  esperadas ~   6  medium= 4.0  large= 4.0
+== introrecording04e.mp3
+  voz    0.0-   3.2 s  esperadas ~   8  medium= 3.3  large= 3.6
+  voz    5.1-   6.2 s  esperadas ~   3  medium= 1.1  large= 1.2
+  voz    6.2-   7.8 s  esperadas ~   4  medium= 1.7  large= 1.9
+  voz   12.3-  13.9 s  esperadas ~   4  medium= 2.2  large= 1.9
+  voz   14.3-  15.4 s  esperadas ~   3  medium= 2.0  large= 1.2
+  voz   17.3-  18.7 s  esperadas ~   3  medium= 2.6  large= 1.6
+  voz   20.0-  21.3 s  esperadas ~   3  medium= 1.9  large= 1.5
+  voz   25.7-  27.5 s  esperadas ~   4  medium= 1.8  large= 2.9
+  voz   28.8-  31.4 s  esperadas ~   7  medium= 5.0  large= 5.5
+  voz   31.5-  33.3 s  esperadas ~   4  medium= 4.0  large= 3.1
+  voz   34.2-  35.5 s  esperadas ~   3  medium= 2.5  large= 1.0
+  voz   35.5-  37.3 s  esperadas ~   4  medium= 3.1  large= 1.3
+  voz   38.8-  40.1 s  esperadas ~   3  medium= 2.4  large= 1.0
+  voz   40.8-  41.8 s  esperadas ~   2  medium= 1.0  large= 0.8
+  voz   55.9-  58.0 s  esperadas ~   5  medium= 0.8  large= 1.0  <-- FALTA TEXTO
+  voz   58.6-  59.7 s  esperadas ~   3  medium= 0.4  large= 0.4  <-- FALTA TEXTO
+  voz   71.3-  73.9 s  esperadas ~   6  medium= 1.1  large= 0.9  <-- FALTA TEXTO
+  voz   74.7-  75.8 s  esperadas ~   3  medium= 0.3  large= 0.4  <-- FALTA TEXTO
+  voz  101.0- 102.1 s  esperadas ~   3  medium= 0.2  large= 0.4  <-- FALTA TEXTO
+== jointheparty.wav
+  voz    0.0-   2.6 s  esperadas ~   7  medium= 5.7  large= 5.9
+  voz    3.8-   5.7 s  esperadas ~   5  medium= 3.9  large= 3.6
+== knockknock2.wav
+  voz    0.2-   1.3 s  esperadas ~   3  medium= 1.1  large= 1.1  <-- FALTA TEXTO
+  voz    1.7-   3.0 s  esperadas ~   3  medium= 1.3  large= 1.3  <-- FALTA TEXTO
+== laugh3.wav
+  voz    0.0-   1.5 s  esperadas ~   4  medium= 0.8  large= 3.0
+== notexpected.wav
+  voz    0.0-   2.7 s  esperadas ~   7  medium= 7.0  large= 7.0
+== offguard.wav
+  voz    0.0-   2.4 s  esperadas ~   6  medium= 6.0  large= 6.0
+== prompt1.wav
+  voz    0.3-   3.5 s  esperadas ~   8  medium= 9.0  large= 9.0
+  voz    4.5-   6.4 s  esperadas ~   5  medium= 3.5  large= 3.6
+  voz    8.6-  11.8 s  esperadas ~   8  medium= 5.9  large= 6.1
+  voz   12.5-  14.8 s  esperadas ~   6  medium= 3.0  large= 2.4
+  voz   20.4-  21.3 s  esperadas ~   2  medium= 1.2  large= 1.2
+  voz   21.8-  22.9 s  esperadas ~   3  medium= 0.7  large= 0.9  <-- FALTA TEXTO
+== prompt2.wav
+  voz    1.7-   4.5 s  esperadas ~   7  medium= 4.9  large= 4.6
+  voz    5.2-   6.4 s  esperadas ~   3  medium= 0.9  large= 1.2
+  voz    7.0-   8.4 s  esperadas ~   4  medium= 0.0  large= 0.0  <-- FALTA TEXTO
+  voz   16.9-  18.6 s  esperadas ~   4  medium= 1.4  large= 2.0
+== prompt3.wav
+  voz    1.6-   6.4 s  esperadas ~  12  medium= 1.9  large= 2.1  <-- FALTA TEXTO
+  voz   14.5-  16.6 s  esperadas ~   5  medium= 0.8  large= 0.9  <-- FALTA TEXTO
+  voz   19.2-  20.9 s  esperadas ~   4  medium= 1.7  large= 0.8  <-- FALTA TEXTO
+== prompt4.wav
+  voz    1.5-   6.1 s  esperadas ~  12  medium= 7.0  large= 7.0
+  voz    7.9-   9.3 s  esperadas ~   4  medium= 0.0  large= 0.0  <-- FALTA TEXTO
+  voz   10.0-  11.0 s  esperadas ~   2  medium= 0.0  large= 0.1  <-- FALTA TEXTO
+  voz   12.7-  14.6 s  esperadas ~   5  medium= 2.0  large= 0.8
+== prompt5.wav
+  voz    0.8-   3.5 s  esperadas ~   7  medium= 0.6  large= 4.6
+  voz    4.2-   5.5 s  esperadas ~   3  medium= 0.3  large= 1.2  <-- FALTA TEXTO
+  voz   37.3-  38.8 s  esperadas ~   4  medium= 0.3  large= 2.0
+== returnlater.wav
+  voz    0.0-   3.9 s  esperadas ~  10  medium=13.0  large=13.0
+== shouldhaveknown1.wav
+  voz    0.0-   2.7 s  esperadas ~   7  medium= 7.0  large= 7.0
+== story1.wav
+  voz    0.0-  42.2 s  esperadas ~ 105  medium=142.0  large=142.0
+== story2b.wav
+  voz    0.0-  44.0 s  esperadas ~ 110  medium=143.0  large=143.0
+== story3b.wav
+  voz    0.0-  41.6 s  esperadas ~ 104  medium=147.0  large=146.0
+== surprise2.wav
+  voz    0.9-   3.0 s  esperadas ~   5  medium= 3.0  large= 2.0
+== tell.wav
+  voz    0.0-   2.5 s  esperadas ~   6  medium= 9.0  large= 9.0
+== togetheragain.wav
+  voz    0.0-   2.4 s  esperadas ~   6  medium= 2.0  large= 2.0  <-- FALTA TEXTO
+== tutorial01.wav
+  voz    0.0-  17.7 s  esperadas ~  44  medium=44.1  large=45.0
+  voz   17.8-  23.8 s  esperadas ~  15  medium=18.8  large=17.8
+  voz   24.1-  37.8 s  esperadas ~  34  medium=37.1  large=37.8
+  voz   37.8-  47.4 s  esperadas ~  24  medium=28.9  large=28.0
+== tutorial02.wav
+  voz    0.1-  11.3 s  esperadas ~  28  medium=32.8  large=32.0
+  voz   11.4-  23.3 s  esperadas ~  30  medium=38.7  large=39.0
+  voz   23.3-  56.7 s  esperadas ~  84  medium=110.9  large=110.0
+  voz   56.7-  64.2 s  esperadas ~  19  medium=23.3  large=24.4
+  voz   64.2-  70.4 s  esperadas ~  15  medium=15.7  large=16.2
+  voz   70.4-  79.9 s  esperadas ~  24  medium=24.1  large=22.6
+  voz   79.9-  92.7 s  esperadas ~  32  medium=38.2  large=39.7
+== tutorial03.wav
+  voz    0.0-  19.1 s  esperadas ~  48  medium=59.0  large=59.0
+== tutorial04.wav
+  voz    0.0-   4.1 s  esperadas ~  10  medium=12.0  large=12.0
+== twoone3.mp3
+  voz    0.0-   0.9 s  esperadas ~   2  medium= 1.0  large= 0.9
+  voz    1.0-   2.0 s  esperadas ~   3  medium= 1.0  large= 1.0  <-- FALTA TEXTO
+== whereareyou2.wav
+  voz    0.0-   1.5 s  esperadas ~   4  medium= 3.0  large= 3.0

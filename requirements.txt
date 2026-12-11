@@ -1,0 +1,7 @@
+# Para usar el programa de subtítulos
+numpy>=2.0
+scipy>=1.13
+soundcard>=0.4.6
+
+# Solo para rehacer la transcripción (scripts/transcribir.py); requiere ffmpeg en el PATH
+# faster-whisper>=1.2

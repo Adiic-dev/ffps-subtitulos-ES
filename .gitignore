@@ -1,0 +1,19 @@
+# Archivos del juego: nunca se distribuyen
+audio-original/
+para-escuchar/
+
+# Herramientas y entorno locales (cada quien instala los suyos)
+.venv/
+herramientas/
+__pycache__/
+*.pyc
+
+# Ejecutable (se publica en Releases, no en el repositorio)
+build/
+dist/
+*.spec
+
+# Registros de trabajo
+transcripcion-registro*.txt
+transcripcion/prueba-real-registro.txt
+transcripcion/prueba-real-solo.md
