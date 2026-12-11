@@ -56,9 +56,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: ffps-subtitulos-es-v${{ steps.version.outputs.valor }}
-          path: |
-            dist/*.zip
-            dist/*.sha256
+          # Solo el .zip: su huella va en las notas de la versión (un .sha256 aparte confundía).
+          path: dist/*.zip
 
   publicar:
     if: github.ref_type == 'tag'
