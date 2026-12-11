@@ -6,14 +6,25 @@ Un programa aparte escucha el audio del juego, reconoce qué línea está sonand
 
 ![El comercial del inicio del juego con los subtítulos en español](docs/demo.gif)
 
-- 115 líneas de voz traducidas (286 subtítulos).
-- Funciona con la versión de Steam (y debería funcionar con cualquier otra, porque se basa en el sonido).
-- Se ve sobre el juego en pantalla completa, sin cambiar nada de su configuración.
-- No reacciona a la música, a los efectos ni a otras voces (un video, el chat de voz).
+| Característica | Detalle |
+|---|---|
+| **Contenido** | 115 líneas de voz traducidas (286 subtítulos) |
+| **Juego** | Versión de Steam (debería funcionar con cualquier otra, porque se basa en el sonido) |
+| **Pantalla** | Se ve sobre el juego en pantalla completa, sin cambiar su configuración |
+| **Fiabilidad** | No reacciona a la música, a los efectos ni a otras voces (un video, el chat de voz) |
+
+## Contenido
+
+- [Instalación](#instalación)
+- [Uso](#uso)
+- [Problemas frecuentes](#problemas-frecuentes)
+- [Reportar un error o dar una idea](#reportar-un-error-o-dar-una-idea)
+- [Para desarrolladores](#para-desarrolladores)
+- [Licencia y aviso legal](#licencia-y-aviso-legal)
 
 ---
 
-## Instalación (para jugar)
+## Instalación
 
 > [!WARNING]
 > **Descargue el programa solo desde la sección [Releases](https://github.com/Adiic-dev/ffps-subtitulos-ES/releases) de este repositorio.**
@@ -26,14 +37,12 @@ Un programa aparte escucha el audio del juego, reconoce qué línea está sonand
 ### Pasos
 1. Entre a la sección **[Releases](https://github.com/Adiic-dev/ffps-subtitulos-ES/releases)** de este repositorio.
 2. Descargue el archivo `ffps-subtitulos-es-vX.Y.zip` de la versión más reciente.
-3. Haga clic derecho sobre el `.zip` → **Extraer todo…** y elija una carpeta (por ejemplo, `Documentos\Subtitulos FFPS`).
-   No lo ejecute desde dentro del `.zip` sin extraer.
+3. Haga clic derecho sobre el `.zip` → **Extraer todo…** y elija una carpeta (por ejemplo, `Documentos\Subtitulos FFPS`). No lo ejecute desde dentro del `.zip` sin extraer.
 4. Abra la carpeta extraída y haga doble clic en **`Subtitulos FFPS.exe`**.
-   - La primera vez Windows puede mostrar *«Windows protegió su PC»*, porque el programa no está firmado. Haga clic en **Más información → Ejecutar de todas formas**.
-   - Se abre una ventana negra con las instrucciones: **déjela abierta** mientras juega (puede minimizarla). Cerrarla cierra los subtítulos.
+   La primera vez Windows puede mostrar *«Windows protegió su PC»*, porque el programa no está firmado. Haga clic en **Más información → Ejecutar de todas formas**.
 5. Abra el juego y juegue normalmente. Los subtítulos aparecen solos en la parte baja de la pantalla cuando suena una voz.
 
-No hay que copiar nada dentro de la carpeta del juego.
+No hay que copiar nada dentro de la carpeta del juego. Para desinstalarlo, basta con borrar la carpeta.
 
 ### Comprobar la descarga
 Opcional. Abra PowerShell en la carpeta donde está el `.zip` y ejecute:
@@ -41,6 +50,13 @@ Opcional. Abra PowerShell en la carpeta donde está el `.zip` y ejecute:
 Get-FileHash .\ffps-subtitulos-es-v1.0.zip
 ```
 El código que aparece en `Hash` debe ser igual al que figura en las notas de esa versión en [Releases](https://github.com/Adiic-dev/ffps-subtitulos-ES/releases). Si es distinto, el archivo no es el original: no lo use.
+
+---
+
+## Uso
+
+> [!IMPORTANT]
+> Al abrir el programa aparece una ventana negra. **Déjela abierta mientras juega** (puede minimizarla): si la cierra, los subtítulos dejan de mostrarse.
 
 ### Atajos de teclado
 Funcionan aunque el juego esté en primer plano:
@@ -51,30 +67,50 @@ Funcionan aunque el juego esté en primer plano:
 | `Ctrl` + `Alt` + `Q` | Cerrar el programa |
 
 ### Qué esperar
-- El subtítulo aparece **entre 1 y 2 segundos después** de que empieza la voz: es lo que tarda en reconocerla con seguridad.
-- Si la música del juego está mucho más fuerte que las voces, algunas líneas cortas pueden no mostrarse. El programa prefiere no mostrar nada antes que mostrar un subtítulo equivocado.
+- El subtítulo aparece **alrededor de 1 segundo después** de que empieza la voz (hasta 3 segundos en las cintas distorsionadas de Henry y en los cuentos de Candy Cadet, que empiezan con la misma grabación): es lo que tarda en reconocerla con seguridad.
+- Funciona con cualquier volumen del sistema, mientras el sonido no esté silenciado.
+- Si la música del juego está mucho más fuerte que las voces, algunas líneas cortas pueden no mostrarse.
+
+> [!NOTE]
+> El programa prefiere no mostrar nada antes que mostrar un subtítulo equivocado.
 
 ---
 
 ## Problemas frecuentes
 
-**No veo los subtítulos.**
+<details>
+<summary><b>No veo los subtítulos</b></summary>
+
 - Revise que la ventana negra del programa siga abierta y diga *«Subtítulos activos»*.
 - Pruebe con `Ctrl` + `Alt` + `S`: puede que los haya ocultado.
+</details>
 
-**Se ven los subtítulos, pero no aparecen cuando habla un personaje.**
+<details>
+<summary><b>Se ven los subtítulos, pero no aparecen cuando habla un personaje</b></summary>
+
 - El programa escucha el **dispositivo de salida predeterminado** de Windows (los audífonos o parlantes que tenga seleccionados). Si el juego suena por otro dispositivo, cámbielo en *Configuración → Sistema → Sonido → Salida*.
-- Suba el volumen del juego: con el sonido muy bajo o silenciado no hay nada que reconocer.
+- Si cambia de dispositivo mientras juega (por ejemplo, conecta audífonos), el programa lo detecta solo en unos segundos.
+- Revise que el juego no esté silenciado: el volumen puede ser bajo, pero sin sonido no hay nada que reconocer.
 - Si usa un ecualizador o "sonido espacial" que altera mucho el audio, pruebe desactivarlo.
+</details>
 
-**Los atajos no funcionan.**
+<details>
+<summary><b>Los atajos no funcionan</b></summary>
+
 Otro programa ya usa esas combinaciones. Cierre los subtítulos cerrando la ventana negra.
+</details>
 
-**El antivirus lo bloquea.**
-Es un falso positivo habitual en programas hechos con PyInstaller que no están firmados. El código completo está en este repositorio; si lo prefiere, ejecútelo desde el código (ver abajo).
+<details>
+<summary><b>El antivirus lo bloquea</b></summary>
 
-**Quiero cambiar una traducción.**
+Es un falso positivo habitual en programas hechos con PyInstaller que no están firmados. El código completo está en este repositorio; si lo prefiere, [ejecútelo desde el código](#ejecutar-desde-el-código).
+</details>
+
+<details>
+<summary><b>Quiero cambiar una traducción</b></summary>
+
 Copie `final-es.json` (de la carpeta `transcripcion` de este repositorio) junto a `Subtitulos FFPS.exe` y edítelo con el Bloc de notas: el programa usa ese archivo en vez del incluido. Respete la estructura: cada subtítulo es un `"texto"`.
+</details>
 
 ---
 
@@ -83,12 +119,14 @@ Copie `final-es.json` (de la carpeta `transcripcion` de este repositorio) junto 
 - **Error de traducción o del programa:** abra un reporte en **[Issues → New issue](https://github.com/Adiic-dev/ffps-subtitulos-ES/issues/new/choose)** y elija el formulario que corresponda. Pide solo los datos necesarios para encontrar el problema.
 - **Preguntas, sugerencias o conversación:** use **[Discussions](https://github.com/Adiic-dev/ffps-subtitulos-ES/discussions)**.
 
-Antes de reportar, revise si alguien ya informó lo mismo.
+> [!TIP]
+> Antes de reportar, revise si alguien ya informó lo mismo en [Issues](https://github.com/Adiic-dev/ffps-subtitulos-ES/issues).
 
 ---
 
-## Ejecutar desde el código (opcional)
+## Para desarrolladores
 
+### Ejecutar desde el código
 Para quien prefiera no usar el `.exe` o quiera modificar el programa.
 
 1. Instale [Python 3.11 o superior](https://www.python.org/downloads/) (marque *«Add python.exe to PATH»* durante la instalación).
@@ -104,27 +142,23 @@ Para quien prefiera no usar el `.exe` o quiera modificar el programa.
    ```
 4. Ejecute **`Subtitulos FFPS.bat`** (doble clic). Muestra en la consola qué línea va reconociendo, útil para reportar problemas.
 
----
-
-## Cómo funciona
-
-1. **Reconocimiento por huella acústica.** El programa tiene la "huella" de cada línea de voz del juego (`programa/indice.npz`): pares de picos del espectro de sonido, el mismo método que usan las aplicaciones que reconocen canciones. Cada medio segundo analiza los últimos 2 segundos de lo que suena en el equipo y busca qué línea coincide y en qué segundo va.
-2. **Confirmación.** Una línea se acepta solo si dos análisis seguidos coinciden en el audio y en el avance del tiempo. La música y otras voces no logran eso por casualidad.
+### Cómo funciona
+1. **Reconocimiento por huella acústica.** El programa tiene la "huella" de cada línea de voz del juego (`programa/indice.npz`): pares de picos del espectro de sonido, el mismo método que usan las aplicaciones que reconocen canciones. Cada cuarto de segundo analiza los últimos 2 segundos de lo que suena en el equipo (llevados a un mismo nivel, para que el volumen no importe) y busca qué línea coincide y en qué segundo va.
+2. **Confirmación.** Una coincidencia muy clara se muestra de inmediato; una débil se acepta solo si otro análisis, medio segundo después, coincide en el audio y en el avance del tiempo. La música sola nunca pasó de la mitad del umbral de una coincidencia clara. Cuando dos líneas empiezan con la misma grabación (los cuentos de Candy Cadet), el programa espera hasta saber cuál es.
 3. **Franja de subtítulos.** Una ventana transparente, siempre encima y que deja pasar los clics, muestra el texto correspondiente a ese segundo.
 
 El índice contiene solo números (huellas), no audio: no se puede reconstruir el sonido del juego a partir de él. Además se excluyeron las huellas de la música y los efectos, para que el comercial y los tutoriales (que traen música de fondo) se reconozcan solo por la voz.
 
 ### Pruebas
-- `programa/probar_reconocimiento.py`: mezcla cada línea con la música y los efectos del juego a distintos volúmenes. Resultado: **0 subtítulos equivocados** y **0 falsos positivos** en 30 minutos de música sola.
-- `programa/probar_otras_voces.py`: otras voces diciendo las mismas frases del juego no activan subtítulos.
-- `programa/probar_todos.py` (`Probar todos los audios.bat`): reproduce las 115 líneas por los parlantes y verifica el reconocimiento con el audio real del equipo.
+| Prueba | Qué comprueba |
+|---|---|
+| `programa/probar_reconocimiento.py` | Mezcla cada línea con la música y los efectos del juego a distintos volúmenes. Resultado: **0 subtítulos equivocados** y **0 falsos positivos** en 30 minutos de música sola. |
+| `programa/probar_otras_voces.py` | Otras voces diciendo las mismas frases del juego no activan subtítulos. |
+| `programa/probar_todos.py` (`Probar todos los audios.bat`) | Reproduce las 115 líneas por los parlantes y verifica el reconocimiento con el audio real del equipo. |
 
-Las pruebas necesitan los audios originales del juego (ver la sección siguiente).
+Las pruebas necesitan los audios originales del juego (ver el paso 1 de la sección siguiente).
 
----
-
-## Cómo se hizo la traducción
-
+### Cómo se hizo la traducción
 1. **Extracción de los audios** del ejecutable del juego con [CTFAK 2.0](https://github.com/CTFAK/CTFAK2.0). Los audios **no** están en este repositorio: cada quien los extrae de su propia copia.
 2. **Transcripción** con Whisper large-v3 ([faster-whisper](https://github.com/SYSTRAN/faster-whisper)) **sin filtro de detección de voz** (el filtro descartaba la voz distorsionada de Henry y de los animatrónicos), comparada con una segunda pasada y revisada línea por línea (`scripts/`).
 3. **Contraste con la [wiki de FNaF](https://fivenightsatfreddys.fandom.com/)** para las cintas de Henry y los cuentos de Candy Cadet (coincidencia del 96 al 100 %). Las diferencias se resolvieron una por una y están documentadas en `scripts/consolidar.py` y `transcripcion/referencia-wiki.md`.
@@ -144,11 +178,9 @@ Para cambiar la traducción en el repositorio: edite `transcripcion/traduccion-e
 
 ---
 
-## Licencia
+## Licencia y aviso legal
 
 El código de este repositorio está bajo licencia [MIT](LICENSE).
-
-## Aviso legal
 
 Proyecto hecho por fans, sin relación con Scott Cawthon, Steel Wool Studios ni los dueños de *Five Nights at Freddy's*. Para usarlo hace falta tener el juego. Este repositorio no contiene audio, imágenes ni código del juego.
 
