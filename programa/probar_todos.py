@@ -2,7 +2,7 @@
 programa los reconoce escuchando el sonido del equipo, igual que durante el juego.
 
 Uso: python programa/probar_todos.py [--solo NOMBRE] [--desde N] [--pausa S]
-  --solo NOMBRE  prueba un solo audio (p. ej. --solo Part2A.wav)
+  --solo NOMBRE  prueba solo esos audios, separados por coma (p. ej. --solo Part2A.wav,Shh2.mp3)
   --desde N      empieza desde el audio número N (para retomar)
   --pausa S      segundos de silencio entre audios (por defecto 3)
 
@@ -39,16 +39,17 @@ def main():
     ap.add_argument("--solo")
     ap.add_argument("--desde", type=int, default=1)
     ap.add_argument("--pausa", type=float, default=3.0)
+    ap.add_argument("--diagnostico", action="store_true")
     args = ap.parse_args()
 
     subs = json.loads((RAIZ / "transcripcion" / "final-es.json").read_text(encoding="utf-8"))
     indice = Indice.cargar(RAIZ / "programa" / "indice.npz")
     seguidor = Seguidor(subs, dict(zip(indice.nombres, indice.duraciones.tolist())))
-    nombres = [args.solo] if args.solo else sorted(subs)[args.desde - 1:]
+    nombres = args.solo.split(",") if args.solo else sorted(subs)[args.desde - 1:]
 
     captura = Captura()
     captura.start()
-    reconocedor = Reconocedor(captura, indice, seguidor, diagnostico=False)
+    reconocedor = Reconocedor(captura, indice, seguidor, diagnostico=args.diagnostico)
     reconocedor.start()
     franja = Franja(reconocedor.texto)
     detener = threading.Event()

@@ -20,10 +20,11 @@ import numpy as np
 
 from huellas import Indice, a_fs
 from seguidor import MANTENER, Seguidor
+from subtitulos import NIVEL_ANALISIS, SILENCIO_RMS
 
 RAIZ = Path(__file__).resolve().parent.parent
 FS_C = 44100
-VENTANA, PASO, PREVIO, DESPUES, MAX_VOZ = 2.0, 0.5, 2.0, 3.0, 10.0
+VENTANA, PASO, PREVIO, DESPUES, MAX_VOZ = 2.0, 0.25, 2.0, 3.0, 10.0
 random.seed(11)
 np.random.seed(11)
 
@@ -70,8 +71,10 @@ def correr(senal):
     t = VENTANA
     while t <= len(senal) / FS_C + 1e-9:
         v = senal[int((t - VENTANA) * FS_C):int(t * FS_C)]
-        c = indice.buscar(a_fs(v, FS_C))
-        seg.actualizar(c, t, silencio=rms(v) < 0.003)
+        nivel = rms(v)
+        silencio = nivel < SILENCIO_RMS
+        c = None if silencio else indice.buscar(a_fs(v * (NIVEL_ANALISIS / nivel), FS_C))
+        seg.actualizar(c, t, silencio=silencio)
         salida.append((t, seg.texto(t)))
         t += PASO
     return salida

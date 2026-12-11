@@ -33,8 +33,9 @@ from seguidor import Seguidor
 BASE = Path(sys.executable).parent if getattr(sys, "frozen", False) else Path(__file__).resolve().parent
 FS_CAPTURA = 48000
 VENTANA = 2.0
-PASO = 0.5
-SILENCIO_RMS = 0.003
+PASO = 0.25
+SILENCIO_RMS = 0.00003   # unos -90 dB: solo el silencio digital (nada sonando)
+NIVEL_ANALISIS = 0.1     # nivel al que se lleva la señal antes de analizarla
 
 # Apariencia
 FUENTE = ("Segoe UI", 26, "bold")
@@ -102,6 +103,7 @@ class Reconocedor(threading.Thread):
         super().__init__(daemon=True)
         self.captura, self.indice, self.seguidor = captura, indice, seguidor
         self.diagnostico = diagnostico
+        self.ultimo_audio: str | None = None
         self.lock = threading.Lock()
 
     def run(self):
@@ -113,8 +115,11 @@ class Reconocedor(threading.Thread):
             if v is None:
                 continue
             t = time.monotonic()
-            silencio = float(np.sqrt(np.mean(v ** 2))) < SILENCIO_RMS
-            c = None if silencio else self.indice.buscar(a_fs(v, FS_CAPTURA))
+            nivel = float(np.sqrt(np.mean(v ** 2)))
+            silencio = nivel < SILENCIO_RMS
+            # la captura llega con el volumen de Windows aplicado: con el volumen bajo la
+            # señal es débil, así que se lleva a un nivel fijo antes de buscar la huella
+            c = None if silencio else self.indice.buscar(a_fs(v * (NIVEL_ANALISIS / nivel), FS_CAPTURA))
             with self.lock:
                 self.seguidor.actualizar(c, t, silencio)
                 actual = self.seguidor.actual
@@ -122,6 +127,12 @@ class Reconocedor(threading.Thread):
                 estado = f"-> {actual.audio}" if actual else ""
                 print(f"{time.strftime('%H:%M:%S')} {c.audio} @ {c.posicion:6.1f} s  "
                       f"votos {c.votos:3d} (2.º {c.segundo:3d})  {estado}", flush=True)
+            elif not self.diagnostico:
+                # una línea por audio reconocido: sirve para reportar un problema
+                audio = actual.audio if actual else None
+                if audio and audio != self.ultimo_audio:
+                    print(f"{time.strftime('%H:%M:%S')}  reconocido: {audio}", flush=True)
+                self.ultimo_audio = audio
 
     def texto(self) -> str | None:
         with self.lock:
@@ -241,7 +252,21 @@ def main():
         franja = Franja(reconocedor.texto)
 
     Atajos(franja.alternar, franja.cerrar).start()
-    print("Subtítulos activos. Ctrl+Alt+S: ocultar/mostrar. Ctrl+Alt+Q: salir.", flush=True)
+    print("Subtítulos en español para FNaF: Freddy Fazbear's Pizzeria Simulator\n"
+          "\n"
+          "  ==============================================================\n"
+          "   NO CIERRE ESTA VENTANA MIENTRAS JUEGA.\n"
+          "   Si la cierra, los subtítulos dejan de mostrarse.\n"
+          "   Puede minimizarla.\n"
+          "  ==============================================================\n"
+          "\n"
+          "  - Abra el juego: los subtítulos aparecen solos cuando suena una voz.\n"
+          "  - Ctrl+Alt+S: ocultar o mostrar los subtítulos.\n"
+          "  - Ctrl+Alt+Q: cerrar el programa al terminar de jugar.\n"
+          "\n"
+          "Subtítulos activos.", flush=True)
+    if args.diagnostico:
+        print("Modo diagnóstico: abajo aparece lo que se va reconociendo.\n", flush=True)
     try:
         franja.raiz.mainloop()
     except KeyboardInterrupt:
