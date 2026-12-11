@@ -15,6 +15,10 @@ Un programa aparte escucha el audio del juego, reconoce qué línea está sonand
 
 ## Instalación (para jugar)
 
+> [!WARNING]
+> **Descargue el programa solo desde la sección [Releases](https://github.com/Adiic-dev/ffps-subtitulos-ES/releases) de este repositorio.**
+> Las copias publicadas en otros sitios pueden estar modificadas. Cada versión indica la huella SHA-256 de su archivo `.zip` para que pueda comprobar que su descarga es la original (ver [Comprobar la descarga](#comprobar-la-descarga)).
+
 ### Requisitos
 - Windows 10 u 11.
 - El juego *Freddy Fazbear's Pizzeria Simulator* (gratis en Steam).
@@ -30,6 +34,13 @@ Un programa aparte escucha el audio del juego, reconoce qué línea está sonand
 5. Abra el juego y juegue normalmente. Los subtítulos aparecen solos en la parte baja de la pantalla cuando suena una voz.
 
 No hay que copiar nada dentro de la carpeta del juego.
+
+### Comprobar la descarga
+Opcional. Abra PowerShell en la carpeta donde está el `.zip` y ejecute:
+```
+Get-FileHash .\ffps-subtitulos-es-v1.0.zip
+```
+El código que aparece en `Hash` debe ser igual al que figura en las notas de esa versión en [Releases](https://github.com/Adiic-dev/ffps-subtitulos-ES/releases). Si es distinto, el archivo no es el original: no lo use.
 
 ### Atajos de teclado
 Funcionan aunque el juego esté en primer plano:
