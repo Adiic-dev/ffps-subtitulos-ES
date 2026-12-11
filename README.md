@@ -209,6 +209,12 @@ Para cambiar la traducción en el repositorio: edite `transcripcion/traduccion-e
 
 ---
 
+## Por qué existe
+
+Este proyecto nació porque traducirle el juego en voz alta a mi pareja cada vez que hablaba un personaje se volvió agotador.
+
+---
+
 ## Licencia y aviso legal
 
 El código de este repositorio está bajo licencia [MIT](LICENSE).
