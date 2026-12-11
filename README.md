@@ -74,6 +74,12 @@ Funcionan aunque el juego esté en primer plano:
 > [!NOTE]
 > El programa prefiere no mostrar nada antes que mostrar un subtítulo equivocado.
 
+### Traducción de la interfaz (en evaluación)
+Por ahora el mod traduce **solo las voces**. Los textos del juego (menús, botones, el catálogo, las tareas de la noche) siguen en inglés. Se está evaluando traducirlos también.
+
+> [!TIP]
+> Si le interesa, reaccione o comente en [esta conversación](https://github.com/Adiic-dev/ffps-subtitulos-ES/discussions/1): ayuda a decidir si se hace y por dónde empezar.
+
 ---
 
 ## Problemas frecuentes
