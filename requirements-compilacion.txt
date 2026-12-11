@@ -1,0 +1,14 @@
+# Versiones exactas con las que se compila el ejecutable (scripts/compilar.ps1 y GitHub Actions).
+# Fijarlas hace que dos compilaciones del mismo código den el mismo programa.
+numpy==2.5.5
+scipy==1.18.1
+SoundCard==0.4.6
+cffi==2.1.1
+pycparser==3.12
+pyinstaller==6.22.3
+pyinstaller-hooks-contrib==2026.11
+altgraph==0.17.5
+pefile==2024.8.26
+pywin32-ctypes==0.2.3
+packaging==26.4
+setuptools==84.2.1

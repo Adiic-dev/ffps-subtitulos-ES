@@ -1,0 +1,9 @@
+Subtitulos en espanol para FNaF: Freddy Fazbear's Pizzeria Simulator
+
+1. Abra 'Subtitulos FFPS.exe' y deje abierta la ventana negra mientras juega.
+2. Abra el juego. Los subtitulos aparecen solos cuando suena una voz.
+
+Ctrl+Alt+S: ocultar o mostrar los subtitulos.
+Ctrl+Alt+Q: cerrar el programa.
+
+Ayuda y reportes: https://github.com/Adiic-dev/ffps-subtitulos-ES

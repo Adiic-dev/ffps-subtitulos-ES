@@ -1,0 +1,86 @@
+name: Compilar el ejecutable
+
+# Compila el programa en una máquina limpia de GitHub a partir del código de este repositorio.
+# - En cada cambio del programa o de la traducción: deja el .zip como artefacto para revisarlo.
+# - Al subir una etiqueta vX.Y: adjunta el .zip y su huella a la versión (Release) de esa etiqueta.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "programa/**"
+      - "transcripcion/final-es.json"
+      - "scripts/compilar.ps1"
+      - "empaquetado/**"
+      - "requirements-compilacion.txt"
+      - ".github/workflows/compilar.yml"
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  compilar:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Instalar dependencias
+        run: python -m pip install -r requirements-compilacion.txt
+        env:
+          PIP_DISABLE_PIP_VERSION_CHECK: "1"
+
+      - name: Definir la versión
+        id: version
+        shell: pwsh
+        run: |
+          if ("${{ github.ref_type }}" -eq "tag") { $v = "${{ github.ref_name }}".TrimStart("v") }
+          else { $v = "dev-" + "${{ github.sha }}".Substring(0, 7) }
+          "valor=$v" >> $env:GITHUB_OUTPUT
+
+      - name: Compilar
+        shell: pwsh
+        run: ./scripts/compilar.ps1 -Version "${{ steps.version.outputs.valor }}"
+
+      - name: Comprobar que el ejecutable arranca
+        shell: pwsh
+        run: |
+          & "dist/Subtitulos FFPS/Subtitulos FFPS.exe" --help
+          if ($LASTEXITCODE -ne 0) { throw "El ejecutable no arrancó" }
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ffps-subtitulos-es-v${{ steps.version.outputs.valor }}
+          path: |
+            dist/*.zip
+            dist/*.sha256
+
+  publicar:
+    if: github.ref_type == 'tag'
+    needs: compilar
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: entrega
+          merge-multiple: true
+
+      - name: Adjuntar a la versión
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ETIQUETA: ${{ github.ref_name }}
+          REPO: ${{ github.repository }}
+        run: |
+          if gh release view "$ETIQUETA" -R "$REPO" > /dev/null 2>&1; then
+            gh release upload "$ETIQUETA" entrega/* -R "$REPO" --clobber
+          else
+            gh release create "$ETIQUETA" entrega/* -R "$REPO" --title "$ETIQUETA" --draft \
+              --notes "Versión compilada automáticamente. Revise las notas antes de publicarla."
+          fi

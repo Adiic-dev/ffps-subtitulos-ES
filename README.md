@@ -165,6 +165,14 @@ Para quien prefiera no usar el `.exe` o quiera modificar el programa.
    ```
 4. Ejecute **`Subtitulos FFPS.bat`** (doble clic). Muestra en la consola qué línea va reconociendo, útil para reportar problemas.
 
+### Compilar el ejecutable
+El `.exe` de cada versión se compila automáticamente en GitHub Actions ([`compilar.yml`](.github/workflows/compilar.yml)) a partir del código de este repositorio, con las versiones exactas de `requirements-compilacion.txt`. Para compilarlo en su equipo:
+```
+.venv\Scripts\python.exe -m pip install -r requirements-compilacion.txt
+powershell -ExecutionPolicy Bypass -File scripts\compilar.ps1 -Version 1.0 -Python .venv\Scripts\python.exe
+```
+El `.zip` y su huella quedan en la carpeta `dist`.
+
 ### Cómo funciona
 1. **Reconocimiento por huella acústica.** El programa tiene la "huella" de cada línea de voz del juego (`programa/indice.npz`): pares de picos del espectro de sonido, el mismo método que usan las aplicaciones que reconocen canciones. Cada cuarto de segundo analiza los últimos 2 segundos de lo que suena en el equipo (llevados a un mismo nivel, para que el volumen no importe) y busca qué línea coincide y en qué segundo va.
 2. **Confirmación.** Una coincidencia muy clara se muestra de inmediato; una débil se acepta solo si otro análisis, medio segundo después, coincide en el audio y en el avance del tiempo. La música sola nunca pasó de la mitad del umbral de una coincidencia clara. Cuando dos líneas empiezan con la misma grabación (los cuentos de Candy Cadet), el programa espera hasta saber cuál es.
