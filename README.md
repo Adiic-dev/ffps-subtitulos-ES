@@ -1,5 +1,9 @@
 # Subtítulos en español para FNaF: Freddy Fazbear's Pizzeria Simulator
 
+[![Compilación](https://github.com/Adiic-dev/ffps-subtitulos-ES/actions/workflows/compilar.yml/badge.svg)](https://github.com/Adiic-dev/ffps-subtitulos-ES/actions/workflows/compilar.yml)
+[![Última versión](https://img.shields.io/github/v/release/Adiic-dev/ffps-subtitulos-ES?label=versi%C3%B3n)](https://github.com/Adiic-dev/ffps-subtitulos-ES/releases/latest)
+[![Licencia](https://img.shields.io/github/license/Adiic-dev/ffps-subtitulos-ES?label=licencia)](LICENSE)
+
 Subtítulos en español para todas las líneas de voz de *Freddy Fazbear's Pizzeria Simulator*: el comercial del inicio, los tutoriales, las cintas de Henry, los cuentos de Candy Cadet, los animatrónicos, los certificados y los cuatro finales.
 
 Un programa aparte escucha el audio del juego, reconoce qué línea está sonando y muestra el subtítulo en una franja transparente sobre la pantalla. **No modifica el juego ni incluye ninguno de sus archivos.**
