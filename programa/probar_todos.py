@@ -23,7 +23,11 @@ import soundcard as sc
 
 from huellas import Indice
 from seguidor import MANTENER, Seguidor
+import subtitulos
 from subtitulos import FS_CAPTURA, Atajos, Captura, Franja, Reconocedor
+
+subtitulos.cargar_librerias()   # el programa las carga durante su ventana de carga
+subtitulos.cargar_soundcard()
 
 RAIZ = Path(__file__).resolve().parent.parent
 

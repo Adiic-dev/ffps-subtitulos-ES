@@ -24,11 +24,11 @@ import tkinter as tk
 from collections import deque
 from pathlib import Path
 
-import numpy as np
-import soundcard as sc
+from carga import con_ventana_de_carga
 
-from huellas import Indice, a_fs
-from seguidor import Seguidor
+# numpy, scipy (vía huellas) y soundcard tardan unos segundos en cargar: se importan en
+# cargar_librerias(), mientras se muestra la ventana de carga.
+np = sc = Indice = a_fs = Seguidor = None
 
 BASE = Path(sys.executable).parent if getattr(sys, "frozen", False) else Path(__file__).resolve().parent
 FS_CAPTURA = 48000
@@ -226,14 +226,21 @@ class Franja:
         self.salir = True
 
 
-def cerrar_ventana_carga():
-    """Cierra la ventana de carga del ejecutable (empaquetado/carga.png).
-    Desde el código fuente no hay ventana de carga y no hace nada."""
-    try:
-        import pyi_splash
-        pyi_splash.close()
-    except Exception:
-        pass
+def cargar_librerias():
+    """Importa lo pesado (numpy y scipy). Corre en segundo plano, durante la ventana de carga."""
+    global np, Indice, a_fs, Seguidor
+    import numpy
+    from huellas import Indice as _Indice, a_fs as _a_fs
+    from seguidor import Seguidor as _Seguidor
+    np, Indice, a_fs, Seguidor = numpy, _Indice, _a_fs, _Seguidor
+
+
+def cargar_soundcard():
+    """soundcard prepara el audio de Windows (COM) en el hilo que lo importa:
+    se importa en el hilo principal, como siempre."""
+    global sc
+    import soundcard
+    sc = soundcard
 
 
 def main():
@@ -247,9 +254,14 @@ def main():
     except Exception:
         pass
 
-    subs = json.loads(buscar_archivo("final-es.json").read_text(encoding="utf-8"))
-    indice = Indice.cargar(buscar_archivo("indice.npz"))
-    seguidor = Seguidor(subs, dict(zip(indice.nombres, indice.duraciones.tolist())))
+    def preparar():
+        cargar_librerias()
+        subs = json.loads(buscar_archivo("final-es.json").read_text(encoding="utf-8"))
+        indice = Indice.cargar(buscar_archivo("indice.npz"))
+        return indice, Seguidor(subs, dict(zip(indice.nombres, indice.duraciones.tolist())))
+
+    indice, seguidor = con_ventana_de_carga(preparar)
+    cargar_soundcard()
 
     if args.prueba:
         franja = Franja(lambda: "Felicitaciones por completar su primer día. Sin embargo, "
@@ -262,7 +274,6 @@ def main():
         franja = Franja(reconocedor.texto)
 
     Atajos(franja.alternar, franja.cerrar).start()
-    cerrar_ventana_carga()
     print("Subtítulos en español para FNaF: Freddy Fazbear's Pizzeria Simulator\n"
           "\n"
           "  ==============================================================\n"

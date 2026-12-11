@@ -14,16 +14,18 @@ $salida = Join-Path $raiz "dist"
 $trabajo = Join-Path $raiz "build"
 $nombre = "Subtitulos FFPS"
 
-foreach ($f in "programa\indice.npz", "transcripcion\final-es.json", "LICENSE", "empaquetado\LEEME.txt", "empaquetado\carga.png") {
+foreach ($f in "programa\indice.npz", "transcripcion\final-es.json", "LICENSE", "empaquetado\LEEME.txt", "empaquetado\carga.json", "empaquetado\carga-fondo.png", "empaquetado\carga-baile.png") {
     if (-not (Test-Path (Join-Path $raiz $f))) { throw "Falta $f" }
 }
 Remove-Item $salida, $trabajo -Recurse -Force -ErrorAction SilentlyContinue
 
 & $Python -m PyInstaller --noconfirm --clean --onedir --console --name $nombre `
     --paths (Join-Path $raiz "programa") `
-    --splash (Join-Path $raiz "empaquetado\carga.png") `
     --add-data "$(Join-Path $raiz 'programa\indice.npz');." `
     --add-data "$(Join-Path $raiz 'transcripcion\final-es.json');." `
+    --add-data "$(Join-Path $raiz 'empaquetado\carga.json');." `
+    --add-data "$(Join-Path $raiz 'empaquetado\carga-fondo.png');." `
+    --add-data "$(Join-Path $raiz 'empaquetado\carga-baile.png');." `
     --distpath $salida --workpath $trabajo --specpath $trabajo `
     (Join-Path $raiz "programa\subtitulos.py")
 if ($LASTEXITCODE -ne 0) { throw "PyInstaller falló" }
