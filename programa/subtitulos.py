@@ -226,6 +226,16 @@ class Franja:
         self.salir = True
 
 
+def cerrar_ventana_carga():
+    """Cierra la ventana de carga del ejecutable (empaquetado/carga.png).
+    Desde el código fuente no hay ventana de carga y no hace nada."""
+    try:
+        import pyi_splash
+        pyi_splash.close()
+    except Exception:
+        pass
+
+
 def main():
     ap = argparse.ArgumentParser(description="Subtítulos en español para FNaF Pizzeria Simulator")
     ap.add_argument("--diagnostico", action="store_true", help="muestra en la consola lo que reconoce")
@@ -252,6 +262,7 @@ def main():
         franja = Franja(reconocedor.texto)
 
     Atajos(franja.alternar, franja.cerrar).start()
+    cerrar_ventana_carga()
     print("Subtítulos en español para FNaF: Freddy Fazbear's Pizzeria Simulator\n"
           "\n"
           "  ==============================================================\n"

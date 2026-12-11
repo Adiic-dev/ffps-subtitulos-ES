@@ -14,13 +14,14 @@ $salida = Join-Path $raiz "dist"
 $trabajo = Join-Path $raiz "build"
 $nombre = "Subtitulos FFPS"
 
-foreach ($f in "programa\indice.npz", "transcripcion\final-es.json", "LICENSE", "empaquetado\LEEME.txt") {
+foreach ($f in "programa\indice.npz", "transcripcion\final-es.json", "LICENSE", "empaquetado\LEEME.txt", "empaquetado\carga.png") {
     if (-not (Test-Path (Join-Path $raiz $f))) { throw "Falta $f" }
 }
 Remove-Item $salida, $trabajo -Recurse -Force -ErrorAction SilentlyContinue
 
 & $Python -m PyInstaller --noconfirm --clean --onedir --console --name $nombre `
     --paths (Join-Path $raiz "programa") `
+    --splash (Join-Path $raiz "empaquetado\carga.png") `
     --add-data "$(Join-Path $raiz 'programa\indice.npz');." `
     --add-data "$(Join-Path $raiz 'transcripcion\final-es.json');." `
     --distpath $salida --workpath $trabajo --specpath $trabajo `

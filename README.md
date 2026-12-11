@@ -209,6 +209,7 @@ Las pruebas necesitan los audios originales del juego (ver el paso 1 de la secci
 | `transcripcion/revision-traduccion.md` | Inglés y español lado a lado |
 | `programa/subtitulos.py` | El programa de subtítulos |
 | `programa/indice.npz` | Huellas de las 115 líneas |
+| `empaquetado/carga.png` | Ventana de carga del ejecutable (se genera con `scripts/generar_carga.py`) |
 
 Para cambiar la traducción en el repositorio: edite `transcripcion/traduccion-es.json` y ejecute `python scripts/aplicar_traduccion.py` (verifica que no falte ni sobre ningún subtítulo) y `python scripts/velocidad_lectura.py`.
 
