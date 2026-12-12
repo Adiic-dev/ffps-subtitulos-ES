@@ -1,11 +1,13 @@
 """Subtítulos en español para Freddy Fazbear's Pizzeria Simulator.
 
 Escucha lo que suena en el equipo, reconoce qué línea de voz del juego es y
-muestra su subtítulo en una franja transparente encima de todo. No toca el juego.
+muestra su subtítulo en una franja transparente encima de todo. Una ventana aparte (menu.py)
+permite activar o desactivar los subtítulos y la traducción de los menús del juego.
 
 Uso: python programa/subtitulos.py [--diagnostico] [--prueba]
   --diagnostico  muestra en la consola lo que va reconociendo
   --prueba       muestra un subtítulo de ejemplo para ver tamaño y posición
+  --instalar-interfaz EXE / --quitar-interfaz EXE  los usa el menú cuando Windows pide permisos
 
 Atajos (funcionan aunque el juego tenga el foco):
   Ctrl+Alt+S  ocultar / mostrar los subtítulos
@@ -39,6 +41,8 @@ NIVEL_ANALISIS = 0.1     # nivel al que se lleva la señal antes de analizarla
 
 # Apariencia
 FUENTE = ("Segoe UI", 26, "bold")
+TAMANOS = {"pequeno": 20, "mediano": 26, "grande": 34}   # tamaño de letra que se elige en el menú
+EJEMPLO = "Felicitaciones por completar su primer día. Sin embargo, su trabajo aún no ha terminado."
 COLOR_TEXTO = "#ffffff"
 COLOR_BORDE = "#000000"
 GROSOR_BORDE = 2
@@ -105,18 +109,24 @@ class Reconocedor(threading.Thread):
         self.diagnostico = diagnostico
         self.ultimo_audio: str | None = None
         self.lock = threading.Lock()
+        self.activo = lambda: True   # con los subtítulos desactivados no se analiza nada
+        self.ultimo_sonido = 0.0     # última vez que se oyó algo (para avisar si no llega audio)
 
     def run(self):
         proximo = time.monotonic()
         while True:
             proximo += PASO
             time.sleep(max(0.0, proximo - time.monotonic()))
+            if not self.activo():
+                continue
             v = self.captura.ventana()
             if v is None:
                 continue
             t = time.monotonic()
             nivel = float(np.sqrt(np.mean(v ** 2)))
             silencio = nivel < SILENCIO_RMS
+            if not silencio:
+                self.ultimo_sonido = t
             # la captura llega con el volumen de Windows aplicado: con el volumen bajo la
             # señal es débil, así que se lleva a un nivel fijo antes de buscar la huella
             c = None if silencio else self.indice.buscar(a_fs(v * (NIVEL_ANALISIS / nivel), FS_CAPTURA))
@@ -137,6 +147,16 @@ class Reconocedor(threading.Thread):
     def texto(self) -> str | None:
         with self.lock:
             return self.seguidor.texto(time.monotonic())
+
+    def estado(self) -> str:
+        """Para el menú: 'error', 'mostrando', 'silencio' (nada suena hace 5 s) o 'escuchando'."""
+        if self.captura.error:
+            return "error"
+        if self.texto():
+            return "mostrando"
+        if time.monotonic() - self.ultimo_sonido > 5:
+            return "silencio"
+        return "escuchando"
 
 
 class Atajos(threading.Thread):
@@ -163,8 +183,11 @@ class Atajos(threading.Thread):
 class Franja:
     """Ventana sin bordes, transparente, siempre encima y que deja pasar los clics."""
 
-    def __init__(self, obtener_texto):
+    def __init__(self, obtener_texto, tamano: str = "mediano"):
         self.obtener_texto = obtener_texto
+        self.fuente = FUENTE
+        self.poner_tamano(tamano)
+        self.ejemplo_hasta = 0.0
         self.visible = True
         self.salir = False
         self.texto_actual: str | None = "∅"
@@ -193,6 +216,13 @@ class Franja:
         user32.SetWindowLongW(hwnd, GWL_EXSTYLE, estilo | WS_EX_LAYERED | WS_EX_TRANSPARENT
                               | WS_EX_TOOLWINDOW | WS_EX_NOACTIVATE)
 
+    def poner_tamano(self, tamano: str):
+        self.fuente = (FUENTE[0], TAMANOS.get(tamano, FUENTE[1]), FUENTE[2])
+        self.texto_actual = "∅"   # obliga a redibujar
+
+    def mostrar_ejemplo(self, segundos: float = 5):
+        self.ejemplo_hasta = time.monotonic() + segundos
+
     def dibujar(self, texto: str | None):
         self.lienzo.delete("all")
         if not texto:
@@ -202,16 +232,19 @@ class Franja:
         for dx in range(-g, g + 1):
             for dy in range(-g, g + 1):
                 if dx or dy:
-                    self.lienzo.create_text(self.x + dx, self.y + dy, text=texto, font=FUENTE, fill=COLOR_BORDE,
+                    self.lienzo.create_text(self.x + dx, self.y + dy, text=texto, font=self.fuente, fill=COLOR_BORDE,
                                             width=self.ancho_texto, justify="center", anchor="s")
-        self.lienzo.create_text(self.x, self.y, text=texto, font=FUENTE, fill=COLOR_TEXTO,
+        self.lienzo.create_text(self.x, self.y, text=texto, font=self.fuente, fill=COLOR_TEXTO,
                                 width=self.ancho_texto, justify="center", anchor="s")
 
     def _tick(self):
         if self.salir:
             self.raiz.destroy()
             return
-        texto = self.obtener_texto() if self.visible else None
+        if time.monotonic() < self.ejemplo_hasta:
+            texto = EJEMPLO
+        else:
+            texto = self.obtener_texto() if self.visible else None
         if texto != self.texto_actual:
             self.dibujar(texto)
             self.texto_actual = texto
@@ -247,6 +280,10 @@ def main():
     ap = argparse.ArgumentParser(description="Subtítulos en español para FNaF Pizzeria Simulator")
     ap.add_argument("--diagnostico", action="store_true", help="muestra en la consola lo que reconoce")
     ap.add_argument("--prueba", action="store_true", help="muestra un subtítulo de ejemplo")
+    ap.add_argument("--instalar-interfaz", nargs="?", const="", metavar="EXE",
+                    help="traduce los menús y textos del juego")
+    ap.add_argument("--quitar-interfaz", nargs="?", const="", metavar="EXE",
+                    help="devuelve el juego original")
     args = ap.parse_args()
 
     try:
@@ -254,25 +291,43 @@ def main():
     except Exception:
         pass
 
+    import instalador
+    if args.instalar_interfaz is not None:
+        instalador.instalar_a_pedido(args.instalar_interfaz or str(instalador.buscar_juego()))
+        return
+    if args.quitar_interfaz is not None:
+        instalador.quitar_a_pedido(args.quitar_interfaz or str(instalador.buscar_juego()))
+        return
+
     def preparar():
         cargar_librerias()
         subs = json.loads(buscar_archivo("final-es.json").read_text(encoding="utf-8"))
         indice = Indice.cargar(buscar_archivo("indice.npz"))
-        return indice, Seguidor(subs, dict(zip(indice.nombres, indice.duraciones.tolist())))
+        juego = instalador.buscar_juego()
+        try:
+            estado_juego = instalador.estado(juego)
+        except Exception:
+            estado_juego = "no_encontrado"
+        return indice, Seguidor(subs, dict(zip(indice.nombres, indice.duraciones.tolist()))), juego, estado_juego
 
-    indice, seguidor = con_ventana_de_carga(preparar)
+    indice, seguidor, juego, estado_juego = con_ventana_de_carga(preparar)
     cargar_soundcard()
 
+    tamano = instalador._config().get("tamano", "mediano")
     if args.prueba:
-        franja = Franja(lambda: "Felicitaciones por completar su primer día. Sin embargo, "
-                                "su trabajo aún no ha terminado.")
+        franja = Franja(lambda: EJEMPLO, tamano)
+        estado_subs = lambda: "mostrando"  # noqa: E731
     else:
         captura = Captura()
         captura.start()
         reconocedor = Reconocedor(captura, indice, seguidor, args.diagnostico)
         reconocedor.start()
-        franja = Franja(reconocedor.texto)
+        franja = Franja(reconocedor.texto, tamano)
+        reconocedor.activo = lambda: franja.visible
+        estado_subs = reconocedor.estado
 
+    from menu import Menu
+    Menu(franja.raiz, franja, juego, estado_juego, estado_subs, tamano)
     Atajos(franja.alternar, franja.cerrar).start()
     print("Subtítulos en español para FNaF: Freddy Fazbear's Pizzeria Simulator\n"
           "\n"

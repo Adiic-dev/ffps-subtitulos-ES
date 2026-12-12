@@ -14,13 +14,15 @@ $salida = Join-Path $raiz "dist"
 $trabajo = Join-Path $raiz "build"
 $nombre = "Subtitulos FFPS"
 
-foreach ($f in "programa\indice.npz", "transcripcion\final-es.json", "LICENSE", "empaquetado\LEEME.txt", "empaquetado\carga.json", "empaquetado\carga-fondo.png", "empaquetado\carga-baile.png") {
+foreach ($f in "programa\indice.npz", "programa\interfaz\interfaz-imagenes.npz", "transcripcion\final-es.json", "LICENSE", "empaquetado\LEEME.txt", "empaquetado\carga.json", "empaquetado\carga-fondo.png", "empaquetado\carga-baile.png") {
     if (-not (Test-Path (Join-Path $raiz $f))) { throw "Falta $f" }
 }
 Remove-Item $salida, $trabajo -Recurse -Force -ErrorAction SilentlyContinue
 
-& $Python -m PyInstaller --noconfirm --clean --onedir --console --name $nombre `
+& $Python -m PyInstaller --noconfirm --clean --onedir --windowed --name $nombre `
     --paths (Join-Path $raiz "programa") `
+    --paths (Join-Path $raiz "programa\interfaz") `
+    --add-data "$(Join-Path $raiz 'programa\interfaz\interfaz-imagenes.npz');." `
     --add-data "$(Join-Path $raiz 'programa\indice.npz');." `
     --add-data "$(Join-Path $raiz 'transcripcion\final-es.json');." `
     --add-data "$(Join-Path $raiz 'empaquetado\carga.json');." `

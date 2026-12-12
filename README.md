@@ -4,12 +4,12 @@
 [![Última versión](https://img.shields.io/github/v/release/Adiic-dev/ffps-subtitulos-ES?label=versi%C3%B3n)](https://github.com/Adiic-dev/ffps-subtitulos-ES/releases/latest)
 [![Licencia](https://img.shields.io/github/license/Adiic-dev/ffps-subtitulos-ES?label=licencia)](LICENSE)
 
-Traducción al español de *Freddy Fazbear's Pizzeria Simulator*, en dos partes:
+Traducción al español de *Freddy Fazbear's Pizzeria Simulator*. Una sola descarga trae las dos partes:
 
 | Parte | Estado | Qué hace |
 |---|---|---|
 | **[Subtítulos de las voces](#subtítulos-de-las-voces)** | Disponible ([descargar](https://github.com/Adiic-dev/ffps-subtitulos-ES/releases/latest)) | Muestra en español todo lo que dicen los personajes: el comercial del inicio, los tutoriales, las cintas de Henry, los cuentos de Candy Cadet, los animatrónicos, los certificados y los cuatro finales. |
-| **[Traducción de la interfaz](#traducción-de-la-interfaz)** | En desarrollo (aprox. 65 %) | Traduce los textos que aparecen en pantalla: menús, catálogo, tareas de la noche, minijuegos, certificados y finales. |
+| **[Traducción de la interfaz](#traducción-de-la-interfaz)** | Disponible (en la misma descarga) | Traduce los textos que aparecen en pantalla: menús, catálogo, tareas de la noche, minijuegos, certificados y finales. |
 
 ## Contenido
 
@@ -26,7 +26,7 @@ Traducción al español de *Freddy Fazbear's Pizzeria Simulator*, en dos partes:
 
 ## Subtítulos de las voces
 
-Un programa aparte escucha el audio del juego, reconoce qué línea está sonando y muestra el subtítulo en una franja transparente sobre la pantalla. **No modifica el juego ni incluye ninguno de sus archivos.**
+Un programa aparte escucha el audio del juego, reconoce qué línea está sonando y muestra el subtítulo en una franja transparente sobre la pantalla. Los subtítulos **no modifican el juego ni incluyen ninguno de sus archivos**.
 
 ![El comercial del inicio del juego con los subtítulos en español](docs/demo.gif)
 
@@ -54,21 +54,30 @@ Un programa aparte escucha el audio del juego, reconoce qué línea está sonand
 3. Haga clic derecho sobre el `.zip` → **Extraer todo…** y elija una carpeta (por ejemplo, `Documentos\Subtitulos FFPS`). No lo ejecute desde dentro del `.zip` sin extraer.
 4. Abra la carpeta extraída y haga doble clic en **`Subtitulos FFPS.exe`**.
    La primera vez Windows puede mostrar *«Windows protegió su PC»*, porque el programa no está firmado. Haga clic en **Más información → Ejecutar de todas formas**.
-5. Abra el juego y juegue normalmente. Los subtítulos aparecen solos en la parte baja de la pantalla cuando suena una voz.
+5. Se abre el menú del programa. Active **Juego en español** para traducir los menús (tarda unos 2 minutos, solo la primera vez) y deje **Subtítulos de las voces** activado.
+6. Abra el juego y juegue normalmente. Los subtítulos aparecen solos en la parte baja de la pantalla cuando suena una voz.
 
-No hay que copiar nada dentro de la carpeta del juego. Para desinstalarlo, basta con borrar la carpeta.
+Para desinstalar: desactive **Juego en español** en el menú y luego borre la carpeta.
 
 #### Comprobar la descarga
 Opcional. Abra PowerShell en la carpeta donde está el `.zip` y ejecute:
 ```
-Get-FileHash .\ffps-subtitulos-es-v1.1.zip
+Get-FileHash .\ffps-subtitulos-es-v2.0.zip
 ```
 El código que aparece en `Hash` debe ser igual al que figura en las notas de esa versión en [Releases](https://github.com/Adiic-dev/ffps-subtitulos-ES/releases). Si es distinto, el archivo no es el original: no lo use.
 
 ### Uso
 
 > [!IMPORTANT]
-> Al abrir el programa aparece unos segundos una ventana de carga y luego una ventana negra. **Deje la ventana negra abierta mientras juega** (puede minimizarla): si la cierra, los subtítulos dejan de mostrarse.
+> Al abrir el programa aparece unos segundos una ventana de carga y luego el menú. **Deje el menú abierto mientras juega** (puede minimizarlo): si lo cierra, los subtítulos dejan de mostrarse. Por eso, al cerrarlo, pide confirmación.
+
+#### El menú
+| Opción | Qué hace |
+|---|---|
+| **Juego en español** | Activado: menús, carteles y pantallas del juego en español. Desactivado: el juego vuelve a estar en inglés. |
+| **Subtítulos de las voces** | Activado: muestra lo que dicen los personajes. Debajo indica si está escuchando o mostrando un subtítulo. |
+| **Tamaño de letra** | Pequeño, mediano o grande. Se recuerda para la próxima vez. |
+| **Ver ejemplo** | Muestra un subtítulo de muestra unos segundos, para comprobar cómo se ve antes de jugar. |
 
 #### Atajos de teclado
 Funcionan aunque el juego esté en primer plano:
@@ -91,8 +100,8 @@ Funcionan aunque el juego esté en primer plano:
 <details>
 <summary><b>No veo los subtítulos</b></summary>
 
-- Revise que la ventana negra del programa siga abierta y diga *«Subtítulos activos»*.
-- Pruebe con `Ctrl` + `Alt` + `S`: puede que los haya ocultado.
+- Revise que el menú del programa siga abierto y que **Subtítulos de las voces** esté activado.
+- Pulse **Ver ejemplo**: si el subtítulo de muestra se ve, el problema es el sonido (ver el punto siguiente).
 </details>
 
 <details>
@@ -107,7 +116,7 @@ Funcionan aunque el juego esté en primer plano:
 <details>
 <summary><b>Los atajos no funcionan</b></summary>
 
-Otro programa ya usa esas combinaciones. Cierre los subtítulos cerrando la ventana negra.
+Otro programa ya usa esas combinaciones. Use los interruptores del menú, que funcionan igual.
 </details>
 
 <details>
@@ -126,10 +135,7 @@ Copie `final-es.json` (de la carpeta `transcripcion` de este repositorio) junto 
 
 ## Traducción de la interfaz
 
-> [!NOTE]
-> **En desarrollo, aprox. 65 %.** Todavía no se puede descargar.
-
-Además de las voces, se están traduciendo los textos que aparecen en pantalla. Avance a diciembre de 2026:
+Traduce los textos que aparecen en pantalla. Viene dentro del mismo programa de los subtítulos: se activa y desactiva con el interruptor **Juego en español** del menú.
 
 | Parte | Estado |
 |---|---|
@@ -137,14 +143,25 @@ Además de las voces, se están traduciendo los textos que aparecen en pantalla.
 | Catálogo (nombres, descripciones, botones y precios) | Traducido |
 | Tareas de la noche y mensajes del computador | Traducido |
 | Resumen del día, bonos y rescate de animatrónicos | Traducido |
-| Tutoriales y minijuegos | Traducido |
-| Pantalla del día (pestaña del catálogo, ofertas de patrocinio) | Pendiente |
-| Textos con letra pixelada de los minijuegos retro | Pendiente |
-| Certificados, documentos legales, planos y pantallas de los finales | Pendiente |
+| Tutoriales y minijuegos (también los retro, con letra pixelada) | Traducido |
+| Pantalla del día y ofertas de patrocinio | Traducido |
+| Certificados, documentos legales, planos y pantallas de los finales | Traducido |
 
 Los nombres propios (animatrónicos, marcas y el nombre de la pizzería) se mantienen en inglés, como en el juego.
 
-A diferencia de los subtítulos, esta parte sí cambia los textos del juego. Se publicará cuando esté completa y probada, como un parche aparte que **no incluirá archivos del juego**: solo los cambios, que se aplican sobre la copia de cada quien. Se podrá usar junto con los subtítulos o por separado.
+#### Cómo se instala
+- El programa busca el juego en Steam y, antes de cambiar nada, guarda el original junto a él como `Pizzeria Simulator.exe.original`.
+- Solo funciona con la versión actual de Steam: si el juego es otra versión o ya fue modificado, no toca nada y lo avisa.
+- No incluye archivos del juego: trae los textos traducidos y, de cada imagen, solo los píxeles que cambian. Se aplican sobre la copia de cada quien.
+- La partida guardada no se toca.
+
+- Si el juego no está instalado con Steam en este equipo, el menú ofrece **Buscar el juego…** para elegir el archivo `Pizzeria Simulator.exe`.
+- Para traducir o volver al inglés, el juego debe estar cerrado.
+
+> [!NOTE]
+> Si Steam actualiza el juego o usa *«Verificar integridad de los archivos»*, los menús vuelven al inglés. Abra el programa y active **Juego en español** otra vez.
+
+Si encuentra un texto en inglés, cortado o mal ubicado, repórtelo (ver [Reportar un error](#reportar-un-error-o-dar-una-idea)).
 
 > [!TIP]
 > Si tiene comentarios sobre esta parte, déjelos en [esta conversación](https://github.com/Adiic-dev/ffps-subtitulos-ES/discussions/1).
@@ -156,7 +173,7 @@ A diferencia de los subtítulos, esta parte sí cambia los textos del juego. Se 
 > [!NOTE]
 > Esto es lo que se está **evaluando**, no un compromiso con fecha.
 
-- Un instalador sencillo para la traducción de la interfaz, que deje una copia de seguridad y permita volver al juego original.
+- Por ahora no hay nada planificado: la traducción está completa.
 
 ### Sus ideas
 Si tiene otra propuesta, déjela en [Discussions → Ideas](https://github.com/Adiic-dev/ffps-subtitulos-ES/discussions/categories/ideas).
@@ -195,7 +212,7 @@ Para quien prefiera no usar el `.exe` o quiera modificar el programa.
 El `.exe` de cada versión se compila automáticamente en GitHub Actions ([`compilar.yml`](.github/workflows/compilar.yml)) a partir del código de este repositorio, con las versiones exactas de `requirements-compilacion.txt`. Para compilarlo en su equipo:
 ```
 .venv\Scripts\python.exe -m pip install -r requirements-compilacion.txt
-powershell -ExecutionPolicy Bypass -File scripts\compilar.ps1 -Version 1.1 -Python .venv\Scripts\python.exe
+powershell -ExecutionPolicy Bypass -File scripts\compilar.ps1 -Version 2.0 -Python .venv\Scripts\python.exe
 ```
 El `.zip` y su huella quedan en la carpeta `dist`.
 
@@ -232,6 +249,11 @@ Las pruebas necesitan los audios originales del juego (ver el paso 1 de la secci
 | `programa/indice.npz` | Huellas de las 115 líneas |
 | `programa/carga.py` | Ventana de carga animada, mientras el programa carga sus librerías |
 | `empaquetado/carga-*` | Imágenes de esa ventana (se generan con `scripts/generar_carga.py` a partir del video del meme) |
+| `programa/menu.py` | El menú: interruptores, estado de los subtítulos, tamaño de letra y confirmación al cerrar |
+| `programa/instalador.py` | Activa y desactiva la traducción de la interfaz (guarda y devuelve el original) |
+| `programa/interfaz/aplicar.py` | Aplica el parche al ejecutable y comprueba el resultado con su huella SHA-256 |
+| `programa/interfaz/traducciones_texto.py` | Textos de la interfaz traducidos |
+| `programa/interfaz/interfaz-imagenes.npz` | Píxeles cambiados de cada imagen traducida |
 
 Para cambiar la traducción en el repositorio: edite `transcripcion/traduccion-es.json` y ejecute `python scripts/aplicar_traduccion.py` (verifica que no falte ni sobre ningún subtítulo) y `python scripts/velocidad_lectura.py`.
 
@@ -247,6 +269,6 @@ Este proyecto nació porque traducirle el juego en voz alta a mi pareja cada vez
 
 El código de este repositorio está bajo licencia [MIT](LICENSE).
 
-Proyecto hecho por fans, sin relación con Scott Cawthon, Steel Wool Studios ni los dueños de *Five Nights at Freddy's*. Para usarlo hace falta tener el juego. Este repositorio no contiene audio, imágenes ni código del juego.
+Proyecto hecho por fans, sin relación con Scott Cawthon, Steel Wool Studios ni los dueños de *Five Nights at Freddy's*. Para usarlo hace falta tener el juego. Este repositorio no contiene audio, imágenes completas ni código del juego: de las imágenes solo guarda los píxeles que cambió la traducción.
 
 Las transcripciones de la wiki de FNaF que se usaron como referencia están bajo licencia [CC BY-SA](https://creativecommons.org/licenses/by-sa/3.0/).

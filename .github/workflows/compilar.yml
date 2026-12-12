@@ -50,8 +50,9 @@ jobs:
       - name: Comprobar que el ejecutable arranca
         shell: pwsh
         run: |
-          & "dist/Subtitulos FFPS/Subtitulos FFPS.exe" --help
-          if ($LASTEXITCODE -ne 0) { throw "El ejecutable no arrancó" }
+          # sin consola, PowerShell no espera al programa: se espera explícitamente
+          $p = Start-Process "dist/Subtitulos FFPS/Subtitulos FFPS.exe" -ArgumentList "--help" -Wait -PassThru
+          if ($p.ExitCode -ne 0) { throw "El ejecutable no arrancó" }
 
       - uses: actions/upload-artifact@v4
         with:
