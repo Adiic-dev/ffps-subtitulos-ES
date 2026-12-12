@@ -188,7 +188,7 @@ Los nombres propios (animatrónicos, marcas y el nombre de la pizzería) se mant
 Si encuentra un texto en inglés, cortado o mal ubicado, repórtelo (ver [Reportar un error](#reportar-un-error-o-dar-una-idea)).
 
 > [!TIP]
-> Si tiene comentarios sobre esta parte, déjelos en [esta conversación](https://github.com/Adiic-dev/ffps-subtitulos-ES/discussions/1).
+> Si encuentra algo que mejorar en la traducción del juego, coméntelo en [esta conversación](https://github.com/Adiic-dev/ffps-subtitulos-ES/discussions/1).
 
 ---
 
@@ -255,26 +255,36 @@ powershell -ExecutionPolicy Bypass -File scripts\compilar.ps1 -Version 2.0 -Pyth
 El `.zip` y su huella quedan en la carpeta `dist`.
 
 ### Cómo funciona
+
+#### Subtítulos
 1. **Reconocimiento por huella acústica.** El programa tiene la "huella" de cada línea de voz del juego (`programa/indice.npz`): pares de picos del espectro de sonido, el mismo método que usan las aplicaciones que reconocen canciones. Cada cuarto de segundo analiza los últimos 2 segundos de lo que suena en el equipo (llevados a un mismo nivel, para que el volumen no importe) y busca qué línea coincide y en qué segundo va.
 2. **Confirmación.** Una coincidencia muy clara se muestra de inmediato; una débil se acepta solo si otro análisis, medio segundo después, coincide en el audio y en el avance del tiempo. La música sola nunca pasó de la mitad del umbral de una coincidencia clara. Cuando dos líneas empiezan con la misma grabación (los cuentos de Candy Cadet), el programa espera hasta saber cuál es.
 3. **Franja de subtítulos.** Una ventana transparente, siempre encima y que deja pasar los clics, muestra el texto correspondiente a ese segundo.
 
 El índice contiene solo números (huellas), no audio: no se puede reconstruir el sonido del juego a partir de él. Además se excluyeron las huellas de la música y los efectos, para que el comercial y los tutoriales (que traen música de fondo) se reconozcan solo por la voz.
 
+#### Juego en español
+1. **Comprobación.** El programa calcula la huella SHA-256 del ejecutable del juego. Si no es la de la versión de Steam para la que se hizo la traducción, no lo toca.
+2. **Parche.** Sobre una copia en memoria del ejecutable aplica los textos traducidos (`programa/interfaz/traducciones_texto.py`) y, en cada imagen traducida, los píxeles que cambian (`programa/interfaz/interfaz-imagenes.npz`). El resto de cada imagen se toma del ejecutable de cada persona.
+3. **Verificación.** Compara la huella del resultado con la del ejecutable que se probó. Solo si coincide guarda el original como `Pizzeria Simulator.exe.original` y reemplaza el archivo del juego.
+
 ### Pruebas
 | Prueba | Qué comprueba |
 |---|---|
 | `programa/probar_reconocimiento.py` | Mezcla cada línea con la música y los efectos del juego a distintos volúmenes. Resultado: **0 subtítulos equivocados** y **0 falsos positivos** en 30 minutos de música sola. |
 | `programa/probar_otras_voces.py` | Otras voces diciendo las mismas frases del juego no activan subtítulos. |
+| `programa/interfaz/aplicar.py` | Aplica la traducción sobre una copia del ejecutable original y comprueba que el resultado sea idéntico al probado: `python programa\interfaz\aplicar.py <exe original> programa\interfaz\interfaz-imagenes.npz <exe de salida>`. |
 | `programa/probar_todos.py` (`Probar todos los audios.bat`) | Reproduce las 115 líneas por los parlantes y verifica el reconocimiento con el audio real del equipo. Resultado: **115 de 115 correctas**, con un retraso mediano de 1 segundo. |
 
-Las pruebas necesitan los audios originales del juego (ver el paso 1 de la sección siguiente).
+Las pruebas de los subtítulos necesitan los audios originales del juego (ver el paso 1 de la sección siguiente); la del juego en español, el ejecutable original de Steam.
 
 ### Cómo se hizo la traducción
 1. **Extracción de los audios** del ejecutable del juego con [CTFAK 2.0](https://github.com/CTFAK/CTFAK2.0). Los audios **no** están en este repositorio: cada quien los extrae de su propia copia.
 2. **Transcripción** con Whisper large-v3 ([faster-whisper](https://github.com/SYSTRAN/faster-whisper)) **sin filtro de detección de voz** (el filtro descartaba la voz distorsionada de Henry y de los animatrónicos), comparada con una segunda pasada y revisada línea por línea (`scripts/`).
 3. **Contraste con la [wiki de FNaF](https://fivenightsatfreddys.fandom.com/)** para las cintas de Henry y los cuentos de Candy Cadet (coincidencia del 96 al 100 %). Las diferencias se resolvieron una por una y están documentadas en `scripts/consolidar.py` y `transcripcion/referencia-wiki.md`.
 4. **Traducción** al español neutro, con criterios documentados en `transcripcion/criterios-traduccion.md` (trato de usted o tú según el personaje, glosario, frases que requieren interpretación) y ajustada para que cada subtítulo se alcance a leer (máximo 20 caracteres por segundo).
+
+La traducción del juego se hizo aparte: los textos se tradujeron con los mismos criterios y las imágenes con texto se redibujaron en español, imitando la letra original. Las herramientas con que se armó el parche no están en este repositorio; aquí está el resultado y el código que lo aplica.
 
 ### Archivos principales
 | Archivo | Contenido |
