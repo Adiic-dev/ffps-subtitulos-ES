@@ -1,10 +1,30 @@
-# Subtítulos en español para FNaF: Freddy Fazbear's Pizzeria Simulator
+# FNaF: Freddy Fazbear's Pizzeria Simulator en español
 
 [![Compilación](https://github.com/Adiic-dev/ffps-subtitulos-ES/actions/workflows/compilar.yml/badge.svg)](https://github.com/Adiic-dev/ffps-subtitulos-ES/actions/workflows/compilar.yml)
 [![Última versión](https://img.shields.io/github/v/release/Adiic-dev/ffps-subtitulos-ES?label=versi%C3%B3n)](https://github.com/Adiic-dev/ffps-subtitulos-ES/releases/latest)
 [![Licencia](https://img.shields.io/github/license/Adiic-dev/ffps-subtitulos-ES?label=licencia)](LICENSE)
 
-Subtítulos en español para todas las líneas de voz de *Freddy Fazbear's Pizzeria Simulator*: el comercial del inicio, los tutoriales, las cintas de Henry, los cuentos de Candy Cadet, los animatrónicos, los certificados y los cuatro finales.
+Traducción al español de *Freddy Fazbear's Pizzeria Simulator*, en dos partes:
+
+| Parte | Estado | Qué hace |
+|---|---|---|
+| **[Subtítulos de las voces](#subtítulos-de-las-voces)** | Disponible ([descargar](https://github.com/Adiic-dev/ffps-subtitulos-ES/releases/latest)) | Muestra en español todo lo que dicen los personajes: el comercial del inicio, los tutoriales, las cintas de Henry, los cuentos de Candy Cadet, los animatrónicos, los certificados y los cuatro finales. |
+| **[Traducción de la interfaz](#traducción-de-la-interfaz)** | En desarrollo (aprox. 65 %) | Traduce los textos que aparecen en pantalla: menús, catálogo, tareas de la noche, minijuegos, certificados y finales. |
+
+## Contenido
+
+- [Subtítulos de las voces](#subtítulos-de-las-voces)
+  - [Instalación](#instalación)
+  - [Uso](#uso)
+  - [Problemas frecuentes](#problemas-frecuentes)
+- [Traducción de la interfaz](#traducción-de-la-interfaz)
+- [Próximos pasos](#próximos-pasos)
+- [Reportar un error o dar una idea](#reportar-un-error-o-dar-una-idea)
+- [Para desarrolladores](#para-desarrolladores)
+- [Por qué existe](#por-qué-existe)
+- [Licencia y aviso legal](#licencia-y-aviso-legal)
+
+## Subtítulos de las voces
 
 Un programa aparte escucha el audio del juego, reconoce qué línea está sonando y muestra el subtítulo en una franja transparente sobre la pantalla. **No modifica el juego ni incluye ninguno de sus archivos.**
 
@@ -18,30 +38,17 @@ Un programa aparte escucha el audio del juego, reconoce qué línea está sonand
 | **Fiabilidad** | No reacciona a la música, a los efectos ni a otras voces (un video, el chat de voz) |
 | **Pruebas** | Probado jugando el juego de verdad para comprobar que todo funcionara bien. Mi corazón se llevó la peor parte. ¡Que lo disfruten! |
 
-## Contenido
-
-- [Instalación](#instalación)
-- [Uso](#uso)
-- [Problemas frecuentes](#problemas-frecuentes)
-- [Próximos pasos](#próximos-pasos)
-- [Reportar un error o dar una idea](#reportar-un-error-o-dar-una-idea)
-- [Para desarrolladores](#para-desarrolladores)
-- [Por qué existe](#por-qué-existe)
-- [Licencia y aviso legal](#licencia-y-aviso-legal)
-
----
-
-## Instalación
+### Instalación
 
 > [!WARNING]
 > **Descargue el programa solo desde la sección [Releases](https://github.com/Adiic-dev/ffps-subtitulos-ES/releases) de este repositorio.**
 > Las copias publicadas en otros sitios pueden estar modificadas. Cada versión indica la huella SHA-256 de su archivo `.zip` para que pueda comprobar que su descarga es la original (ver [Comprobar la descarga](#comprobar-la-descarga)).
 
-### Requisitos
+#### Requisitos
 - Windows 10 u 11.
 - El juego *Freddy Fazbear's Pizzeria Simulator* (gratis en Steam).
 
-### Pasos
+#### Pasos
 1. Entre a la sección **[Releases](https://github.com/Adiic-dev/ffps-subtitulos-ES/releases)** de este repositorio.
 2. Descargue el archivo `ffps-subtitulos-es-vX.Y.zip` de la versión más reciente.
 3. Haga clic derecho sobre el `.zip` → **Extraer todo…** y elija una carpeta (por ejemplo, `Documentos\Subtitulos FFPS`). No lo ejecute desde dentro del `.zip` sin extraer.
@@ -51,21 +58,19 @@ Un programa aparte escucha el audio del juego, reconoce qué línea está sonand
 
 No hay que copiar nada dentro de la carpeta del juego. Para desinstalarlo, basta con borrar la carpeta.
 
-### Comprobar la descarga
+#### Comprobar la descarga
 Opcional. Abra PowerShell en la carpeta donde está el `.zip` y ejecute:
 ```
 Get-FileHash .\ffps-subtitulos-es-v1.1.zip
 ```
 El código que aparece en `Hash` debe ser igual al que figura en las notas de esa versión en [Releases](https://github.com/Adiic-dev/ffps-subtitulos-ES/releases). Si es distinto, el archivo no es el original: no lo use.
 
----
-
-## Uso
+### Uso
 
 > [!IMPORTANT]
 > Al abrir el programa aparece unos segundos una ventana de carga y luego una ventana negra. **Deje la ventana negra abierta mientras juega** (puede minimizarla): si la cierra, los subtítulos dejan de mostrarse.
 
-### Atajos de teclado
+#### Atajos de teclado
 Funcionan aunque el juego esté en primer plano:
 
 | Atajo | Acción |
@@ -73,7 +78,7 @@ Funcionan aunque el juego esté en primer plano:
 | `Ctrl` + `Alt` + `S` | Ocultar / mostrar los subtítulos |
 | `Ctrl` + `Alt` + `Q` | Cerrar el programa |
 
-### Qué esperar
+#### Qué esperar
 - El subtítulo aparece **alrededor de 1 segundo después** de que empieza la voz (hasta 3 segundos en las cintas distorsionadas de Henry y en los cuentos de Candy Cadet, que empiezan con la misma grabación): es lo que tarda en reconocerla con seguridad.
 - Funciona con cualquier volumen del sistema, mientras el sonido no esté silenciado.
 - Si la música del juego está mucho más fuerte que las voces, algunas líneas cortas pueden no mostrarse.
@@ -81,9 +86,7 @@ Funcionan aunque el juego esté en primer plano:
 > [!NOTE]
 > El programa prefiere no mostrar nada antes que mostrar un subtítulo equivocado.
 
----
-
-## Problemas frecuentes
+### Problemas frecuentes
 
 <details>
 <summary><b>No veo los subtítulos</b></summary>
@@ -121,12 +124,11 @@ Copie `final-es.json` (de la carpeta `transcripcion` de este repositorio) junto 
 
 ---
 
-## Próximos pasos
+## Traducción de la interfaz
 
 > [!NOTE]
-> Esto es lo que se está **evaluando**, no un compromiso con fecha. Lo que se haga depende del interés y de que se pueda lograr sin modificar el juego.
+> **En desarrollo, aprox. 65 %.** Todavía no se puede descargar.
 
-### Traducción de la interfaz: en curso (aprox. 65 %)
 Además de las voces, se están traduciendo los textos que aparecen en pantalla. Avance a diciembre de 2026:
 
 | Parte | Estado |
@@ -142,10 +144,19 @@ Además de las voces, se están traduciendo los textos que aparecen en pantalla.
 
 Los nombres propios (animatrónicos, marcas y el nombre de la pizzería) se mantienen en inglés, como en el juego.
 
-Se publicará cuando esté completa y probada, como un parche aparte que **no incluirá archivos del juego**: solo los cambios, que se aplican sobre la copia de cada quien.
+A diferencia de los subtítulos, esta parte sí cambia los textos del juego. Se publicará cuando esté completa y probada, como un parche aparte que **no incluirá archivos del juego**: solo los cambios, que se aplican sobre la copia de cada quien. Se podrá usar junto con los subtítulos o por separado.
 
 > [!TIP]
 > Si tiene comentarios sobre esta parte, déjelos en [esta conversación](https://github.com/Adiic-dev/ffps-subtitulos-ES/discussions/1).
+
+---
+
+## Próximos pasos
+
+> [!NOTE]
+> Esto es lo que se está **evaluando**, no un compromiso con fecha.
+
+- Un instalador sencillo para la traducción de la interfaz, que deje una copia de seguridad y permita volver al juego original.
 
 ### Sus ideas
 Si tiene otra propuesta, déjela en [Discussions → Ideas](https://github.com/Adiic-dev/ffps-subtitulos-ES/discussions/categories/ideas).
