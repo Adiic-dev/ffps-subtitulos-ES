@@ -3,11 +3,14 @@ FNaF: Freddy Fazbear's Pizzeria Simulator en espanol
 1. Abra 'Subtitulos FFPS.exe'.
    Si Windows muestra "Windows protegio su PC", haga clic en
    "Mas informacion" y luego en "Ejecutar de todas formas".
-2. En la ventana que aparece:
+2. En la ventana que aparece, con el juego cerrado:
    - "Juego en espanol": activelo para traducir los menus del juego
      (tarda unos 2 minutos, solo la primera vez).
+     Si no encuentra el juego, use "Buscar el juego..." y elija
+     el archivo 'Pizzeria Simulator.exe'.
    - "Subtitulos de las voces": activado, muestra lo que dicen los
-     personajes.
+     personajes. Puede elegir el tamano de letra y pulsar
+     "Ver ejemplo" para ver como se ven.
 3. Abra el juego. NO CIERRE la ventana mientras juega: puede minimizarla.
 
 Ctrl+Alt+S: ocultar o mostrar los subtitulos.
@@ -16,5 +19,10 @@ Ctrl+Alt+Q: cerrar el programa.
 Para volver al juego en ingles, desactive "Juego en espanol".
 Si Steam actualiza el juego, los menus vuelven al ingles: abra el
 programa y activelo otra vez.
+
+Para desinstalar: desactive "Juego en espanol" y borre esta carpeta.
+
+Descargue nuevas versiones solo desde:
+https://github.com/Adiic-dev/ffps-subtitulos-ES/releases
 
 Ayuda y reportes: https://github.com/Adiic-dev/ffps-subtitulos-ES
