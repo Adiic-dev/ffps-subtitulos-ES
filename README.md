@@ -126,17 +126,26 @@ Copie `final-es.json` (de la carpeta `transcripcion` de este repositorio) junto 
 > [!NOTE]
 > Esto es lo que se está **evaluando**, no un compromiso con fecha. Lo que se haga depende del interés y de que se pueda lograr sin modificar el juego.
 
-### Traducción de la interfaz
-Hoy el mod traduce **solo las voces**. Los textos que aparecen en pantalla siguen en inglés:
-- los menús y botones;
-- el catálogo de animatrónicos y atracciones (nombres y descripciones);
-- las tareas de la noche y los mensajes del computador;
-- los certificados y las pantallas de los finales.
+### Traducción de la interfaz: en curso (aprox. 65 %)
+Además de las voces, se están traduciendo los textos que aparecen en pantalla. Avance a diciembre de 2026:
 
-Se está evaluando traducirlos también.
+| Parte | Estado |
+|---|---|
+| Advertencia inicial, menú principal y pantalla de título | Traducido |
+| Catálogo (nombres, descripciones, botones y precios) | Traducido |
+| Tareas de la noche y mensajes del computador | Traducido |
+| Resumen del día, bonos y rescate de animatrónicos | Traducido |
+| Tutoriales y minijuegos | Traducido |
+| Pantalla del día (pestaña del catálogo, ofertas de patrocinio) | Pendiente |
+| Textos con letra pixelada de los minijuegos retro | Pendiente |
+| Certificados, documentos legales, planos y pantallas de los finales | Pendiente |
+
+Los nombres propios (animatrónicos, marcas y el nombre de la pizzería) se mantienen en inglés, como en el juego.
+
+Se publicará cuando esté completa y probada, como un parche aparte que **no incluirá archivos del juego**: solo los cambios, que se aplican sobre la copia de cada quien.
 
 > [!TIP]
-> Si le interesa, reaccione o comente en [esta conversación](https://github.com/Adiic-dev/ffps-subtitulos-ES/discussions/1): ayuda a decidir si se hace y por dónde empezar.
+> Si tiene comentarios sobre esta parte, déjelos en [esta conversación](https://github.com/Adiic-dev/ffps-subtitulos-ES/discussions/1).
 
 ### Sus ideas
 Si tiene otra propuesta, déjela en [Discussions → Ideas](https://github.com/Adiic-dev/ffps-subtitulos-ES/discussions/categories/ideas).
