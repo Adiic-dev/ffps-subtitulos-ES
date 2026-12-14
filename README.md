@@ -47,14 +47,14 @@ Traducción al español de *Freddy Fazbear's Pizzeria Simulator*. Una sola desca
 5. Se abre el menú del programa. Con el juego cerrado, active **Juego en español** (tarda unos 2 minutos, solo la primera vez) y deje **Subtítulos de las voces** activado.
 6. Abra el juego y juegue normalmente. Los subtítulos aparecen solos en la parte baja de la pantalla cuando suena una voz.
 
-Si ya tenía una versión anterior, puede borrar esa carpeta y usar la nueva.
+Si ya tenía una versión anterior, puede borrar esa carpeta y usar la nueva. Si el juego ya estaba en español con la versión anterior, el menú lo indica: cierre el juego y pulse **Actualizar la traducción**.
 
 **Para desinstalar:** desactive **Juego en español** en el menú (el juego vuelve a quedar como estaba) y luego borre la carpeta.
 
 ### Comprobar la descarga
 Opcional. Abra PowerShell en la carpeta donde está el `.zip` y ejecute:
 ```
-Get-FileHash .\ffps-subtitulos-es-v2.0.zip
+Get-FileHash .\ffps-subtitulos-es-v2.0.1.zip
 ```
 El código que aparece en `Hash` debe ser igual al que figura en las notas de esa versión en [Releases](https://github.com/Adiic-dev/ffps-subtitulos-ES/releases). Si es distinto, el archivo no es el original: no lo use.
 

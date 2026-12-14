@@ -196,7 +196,7 @@ _cache_estado: dict = {}
 
 
 def estado(juego: Path | None) -> str:
-    """'activado', 'desactivado', 'incompatible' o 'no_encontrado'. Solo vuelve a calcular la huella
+    """'activado', 'desactivado', 'anterior' (traducido por una versión anterior), 'incompatible' o 'no_encontrado'. Solo vuelve a calcular la huella
     si el archivo cambió (tamaño o fecha), así se puede consultar seguido."""
     import aplicar
     if juego is None or not juego.exists():
@@ -206,7 +206,8 @@ def estado(juego: Path | None) -> str:
     if clave not in _cache_estado:
         h = _huella(juego)
         _cache_estado[clave] = ("activado" if h == aplicar.HUELLA_TRADUCIDO else
-                                "desactivado" if h == aplicar.HUELLA_ORIGINAL else "incompatible")
+                                "desactivado" if h == aplicar.HUELLA_ORIGINAL else
+                                "anterior" if h in aplicar.HUELLAS_ANTERIORES else "incompatible")
     return _cache_estado[clave]
 
 
@@ -223,12 +224,14 @@ def traducir_juego(juego: Path, avance=lambda x: None) -> None:
     if _juego_abierto():
         raise JuegoAbierto()
     original = juego.read_bytes()
+    respaldo = juego.with_name(RESPALDO)
+    if aplicar.huella(original) in aplicar.HUELLAS_ANTERIORES and respaldo.exists():
+        original = respaldo.read_bytes()  # actualizar una traducción anterior: se parte del original guardado
     if aplicar.huella(original) != aplicar.HUELLA_ORIGINAL:
         raise RuntimeError("no es el juego original de Steam")
     traducido = aplicar.traducir(original, _datos_parche(), avance)
     if aplicar.huella(traducido) != aplicar.HUELLA_TRADUCIDO:
         raise RuntimeError("el resultado no coincide con el probado")
-    respaldo = juego.with_name(RESPALDO)
     if not respaldo.exists():
         respaldo.write_bytes(original)
     temporal = juego.with_name(EXE + ".nuevo")

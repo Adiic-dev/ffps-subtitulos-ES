@@ -23,7 +23,9 @@ import traducciones_texto as tt  # noqa: E402
 
 # Versión de Steam para la que se hizo la traducción (build 2362257) y el resultado probado.
 HUELLA_ORIGINAL = "da47f0fe356d4a3f15cab9641d17beb80d490f26c7741c1ecc3ccc46e9efbf75"
-HUELLA_TRADUCIDO = "647ff5d2eced9c0bead3193bcbef084e9ae87c07e1ab674e12919fb8352c83b3"
+HUELLA_TRADUCIDO = "148cc40594a90b36b7895f562d0a994e3e3414c7104a84f48a5f13d403cc47e3"
+# Traducciones de versiones anteriores del programa: se reconocen para poder actualizarlas.
+HUELLAS_ANTERIORES = ("647ff5d2eced9c0bead3193bcbef084e9ae87c07e1ab674e12919fb8352c83b3",)  # v2.0
 
 # Pantalla 0 (advertencia): separación del secreto "mucha diversión"
 NUMEROS_PANTALLA0 = [(2612, "<h", 74, 150), (2888, "<h", -654, -888), (2858, "<i", 8, 5)]

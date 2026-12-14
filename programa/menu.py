@@ -110,6 +110,10 @@ class Menu:
         self.boton_buscar = tk.Button(self.zona_estado, text="Buscar el juego…", command=self.buscar,
                                       font=("Segoe UI", 9), bg="#2a2a31", fg=TEXTO, activebackground=APAGADO,
                                       activeforeground=TEXTO, relief="flat", padx=12, pady=3, cursor="hand2")
+        self.boton_actualizar = tk.Button(self.zona_estado, text="Actualizar la traducción",
+                                          command=lambda: self.cambiar_juego(True), font=("Segoe UI Semibold", 9),
+                                          bg=ACENTO, fg=FONDO, activebackground=ACENTO, activeforeground=FONDO,
+                                          relief="flat", padx=12, pady=3, cursor="hand2")
         estilo = ttk.Style(v)
         estilo.theme_use("clam")
         estilo.configure("A.Horizontal.TProgressbar", troughcolor="#2a2a31", background=ACENTO,
@@ -170,8 +174,8 @@ class Menu:
     def actualizar(self):
         e = self.estado_juego
         en_curso = self.trabajo is not None
-        self.fila_juego.interruptor.poner(e == "activado" or (en_curso and self.trabajo["tipo"] == "traducir"),
-                                          habilitado=e in ("activado", "desactivado") and not en_curso)
+        self.fila_juego.interruptor.poner(e in ("activado", "anterior") or (en_curso and self.trabajo["tipo"] == "traducir"),
+                                          habilitado=e in ("activado", "desactivado", "anterior") and not en_curso)
         self.fila_subs.interruptor.poner(self.franja.visible)
         if self.franja.visible:
             texto_s, color_s = ESTADOS_SUBS.get(self.estado_subs(), ("", SUAVE))
@@ -182,7 +186,7 @@ class Menu:
             elegido = clave == self.tamano
             b.configure(bg=ACENTO if elegido else "#2a2a31", fg=FONDO if elegido else TEXTO)
 
-        for w in (self.linea, self.boton_buscar, self.barra):
+        for w in (self.linea, self.boton_buscar, self.boton_actualizar, self.barra):
             w.pack_forget()
         texto, color = self.mensaje
         if en_curso:
@@ -191,6 +195,8 @@ class Menu:
             self.barra.pack(fill="x", pady=(0, 4))
         elif e == "no_encontrado":
             texto, color = "No se encontró el juego. Si está instalado en otra carpeta, búsquelo aquí:", ROJO
+        elif e == "anterior":
+            texto, color = "Hay una traducción más nueva. Con el juego cerrado, actualícela aquí:", ACENTO
         elif e == "incompatible":
             texto, color = ("Esta versión del juego no es compatible. Si lo modificó, use «Verificar "
                             "integridad de los archivos» en Steam."), ROJO
@@ -199,6 +205,8 @@ class Menu:
             self.linea.pack(fill="x")
         if e == "no_encontrado" and not en_curso:
             self.boton_buscar.pack(anchor="w", pady=(4, 0))
+        if e == "anterior" and not en_curso:
+            self.boton_actualizar.pack(anchor="w", pady=(4, 0))
 
     def _vigilar(self):
         """Refleja cambios hechos desde afuera: el atajo Ctrl+Alt+S, Steam, o la copia con permisos."""
