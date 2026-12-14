@@ -35,7 +35,8 @@ def saltar_pack(b, pos):
     """Recorre el 'pack data' (wwww...) y devuelve la posición de PAMU/PAME."""
     assert b[pos:pos + 4] == b"wwww", b[pos:pos + 8]
     i = b.find(b"PAMU", pos)
-    j = b.find(b"PAME", pos)
+    # "PAME" solo importa si aparece antes: así no se recorre el resto del archivo (unos 100 MB)
+    j = b.find(b"PAME", pos, i if i >= 0 else len(b))
     cands = [x for x in (i, j) if x >= 0]
     return min(cands)
 

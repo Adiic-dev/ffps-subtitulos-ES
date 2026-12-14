@@ -55,6 +55,9 @@ def _tabla(clave):
     return buf
 
 
+_FLUJOS = {}   # clave -> secuencia ya calculada (cada pantalla crea su propio Cifrado con la misma clave)
+
+
 class Cifrado:
     def __init__(self, nombre, copyright, editor, build):
         if build > 284:
@@ -67,16 +70,27 @@ class Cifrado:
         self.tabla = _tabla(_make_key(datos))
         self.build = build
 
+    def _flujo(self, n):
+        """Los primeros n bytes de la secuencia con que se cifra. Es siempre la misma (solo depende de la
+        clave), así que se calcula una vez y se reutiliza: calcularla byte a byte en Python es lento."""
+        hecho = _FLUJOS.get(bytes(self.tabla))
+        if hecho is None or len(hecho[0]) < n:
+            t = list(self.tabla)
+            i = i2 = 0
+            out = bytearray(max(n, 1 << 16, 2 * len(hecho[0]) if hecho else 0))
+            for j in range(len(out)):
+                i = (i + 1) & 0xFF
+                i2 = (i2 + t[i]) & 0xFF
+                t[i], t[i2] = t[i2], t[i]
+                out[j] = t[(t[i] + t[i2]) & 0xFF]
+            _FLUJOS[bytes(self.tabla)] = hecho = (bytes(out),)
+        return hecho[0]
+
     def _xor(self, data):
-        t = list(self.tabla)
-        i = i2 = 0
-        out = bytearray(data)
-        for j in range(len(out)):
-            i = (i + 1) & 0xFF
-            i2 = (i2 + t[i]) & 0xFF
-            t[i], t[i2] = t[i2], t[i]
-            out[j] ^= t[(t[i] + t[i2]) & 0xFF]
-        return out
+        import numpy as np
+        n = len(data)
+        flujo = np.frombuffer(self._flujo(n), np.uint8, n)
+        return bytearray((np.frombuffer(bytes(data), np.uint8) ^ flujo).tobytes())
 
     def descifrar_modo3(self, raw, cid):
         dsz = struct.unpack_from("<I", raw, 0)[0]

@@ -145,13 +145,22 @@ def aviso(titulo: str, texto: str = ""):
 def _con_avance(titulo: str, trabajo) -> object:
     """Ejecuta trabajo(avance) en segundo plano con una barra de avance."""
     v = Ventana(titulo)
-    v.texto.configure(text="Tarda unos 2 minutos. No cierre esta ventana.")
+    import girador
+    v.texto.configure(text="No cierre esta ventana ni abra el juego mientras tanto.")
     estilo = ttk.Style(v.raiz)
     estilo.theme_use("clam")
     estilo.configure("A.Horizontal.TProgressbar", troughcolor="#2a2a31", background=ACENTO,
                      bordercolor=FONDO, lightcolor=ACENTO, darkcolor=ACENTO)
+    fila = tk.Frame(v.botones, bg=FONDO)
+    fila.pack(fill="x", pady=(0, 6))
+    giro = girador.Girador(fila, FONDO, ACENTO)
+    giro.pack(side="left", padx=(0, 8))
+    etiqueta = tk.Label(fila, bg=FONDO, fg=TEXTO, font=("Segoe UI", 10), anchor="w")
+    etiqueta.pack(side="left", fill="x", expand=True)
     barra = ttk.Progressbar(v.botones, style="A.Horizontal.TProgressbar", length=380, maximum=1.0)
     barra.pack(fill="x")
+    suave = girador.BarraSuave(barra)
+    giro.iniciar()
     v.raiz.protocol("WM_DELETE_WINDOW", lambda: None)
     estado = {"avance": 0.0}
 
@@ -169,9 +178,10 @@ def _con_avance(titulo: str, trabajo) -> object:
     hilo.start()
 
     def mirar():
-        barra["value"] = estado["avance"]
+        suave.poner(estado["avance"])
+        etiqueta.configure(text=f"{girador.etapa(estado['avance'])}…  {suave.mostrado:.0%}")
         if hilo.is_alive():
-            v.raiz.after(100, mirar)
+            v.raiz.after(50, mirar)
         else:
             v.raiz.destroy()
 
@@ -204,7 +214,16 @@ def estado(juego: Path | None) -> str:
     st = juego.stat()
     clave = (str(juego), st.st_size, st.st_mtime_ns)
     if clave not in _cache_estado:
-        h = _huella(juego)
+        # la huella de la vez anterior se guarda: calcularla lee el ejecutable entero (unos 100 MB)
+        guardada = _config().get("huella_juego") or {}
+        if [guardada.get("ruta"), guardada.get("tamano"), guardada.get("fecha")] == list(clave):
+            h = guardada.get("huella")
+        else:
+            h = _huella(juego)
+            try:
+                _guardar_config(huella_juego={"ruta": clave[0], "tamano": clave[1], "fecha": clave[2], "huella": h})
+            except OSError:
+                pass
         _cache_estado[clave] = ("activado" if h == aplicar.HUELLA_TRADUCIDO else
                                 "desactivado" if h == aplicar.HUELLA_ORIGINAL else
                                 "anterior" if h in aplicar.HUELLAS_ANTERIORES else "incompatible")
@@ -232,12 +251,14 @@ def traducir_juego(juego: Path, avance=lambda x: None) -> None:
     traducido = aplicar.traducir(original, _datos_parche(), avance)
     if aplicar.huella(traducido) != aplicar.HUELLA_TRADUCIDO:
         raise RuntimeError("el resultado no coincide con el probado")
+    avance(0.98)
     if not respaldo.exists():
         respaldo.write_bytes(original)
     temporal = juego.with_name(EXE + ".nuevo")
     temporal.write_bytes(traducido)
     os.replace(temporal, juego)
     _guardar_config(juego=str(juego))
+    avance(1.0)
 
 
 def restaurar_juego(juego: Path) -> None:

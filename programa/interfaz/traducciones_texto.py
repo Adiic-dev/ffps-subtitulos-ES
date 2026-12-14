@@ -77,7 +77,7 @@ EVENTOS = {
     "WARNING: Purchasing a bulky item in this condition comes with a significant risk of something undesirable hiding inside.":
         "ADVERTENCIA: Comprar un artículo voluminoso en este estado conlleva un riesgo considerable de que algo indeseable se esconda dentro.",
     "(Down from $": "(Antes $",
-    "Upgrade this room to a larger floorplan?": "¿Ampliar esta sala a una planta más grande?",
+    "Upgrade this room to a larger floorplan?": "¿Ampliar esta sala a una planta mayor?",
     "LAP ": "VUELTA ",
     "LAP 1": "VUELTA 1",
     "Come on, you know you can't be here. Don't make this more difficult than it has to be.":

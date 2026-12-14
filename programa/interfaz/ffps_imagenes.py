@@ -117,8 +117,23 @@ def cargar(b, h, pos):
     return Imagen(h, zlib.decompress(b[pos + 12:pos + 12 + csz]))
 
 
-def reescribir(b, reemplazos):
-    """reemplazos: {handle: Imagen}. Devuelve el ejecutable nuevo."""
+def _comprimir_todas(reemplazos, avance):
+    """Comprime las imágenes nuevas en paralelo (zlib libera el procesador entre hilos): el resultado es
+    el mismo que de a una, pero usa todos los núcleos. Es lo que más tarda al traducir el juego."""
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+    import os
+    hechas = {}
+    with ThreadPoolExecutor(max_workers=max(1, (os.cpu_count() or 2))) as ex:
+        tareas = {ex.submit(zlib.compress, img.cuerpo, 9): h for h, img in reemplazos.items()}
+        for k, t in enumerate(as_completed(tareas)):
+            hechas[tareas[t]] = t.result()
+            avance((k + 1) / len(tareas))
+    return hechas
+
+
+def reescribir(b, reemplazos, avance=lambda x: None):
+    """reemplazos: {handle: Imagen}. Devuelve el ejecutable nuevo. avance(x) recibe de 0 a 1."""
+    comprimidas = _comprimir_todas(reemplazos, avance)
     bl, lista = leer(b)
     flag, ph, pd, tam = bl[0x6666]
     partes = [struct.pack("<i", len(lista))]
@@ -127,7 +142,7 @@ def reescribir(b, reemplazos):
     for h, pos, largo in lista:
         if h in reemplazos:
             cuerpo = reemplazos[h].cuerpo
-            comp = zlib.compress(cuerpo, 9)
+            comp = comprimidas[h]
             bloque = struct.pack("<iii", h, len(cuerpo), len(comp)) + comp
         else:
             bloque = b[pos:pos + largo]

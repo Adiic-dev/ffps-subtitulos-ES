@@ -13,8 +13,10 @@ from dataclasses import dataclass
 from pathlib import Path
 
 import numpy as np
-from scipy.ndimage import maximum_filter
-from scipy.signal import resample_poly
+from numpy.lib.stride_tricks import sliding_window_view
+
+# scipy tarda varios segundos en cargar y solo se usaban dos funciones: se calculan con numpy.
+# Dan el mismo resultado que scipy.ndimage.maximum_filter y scipy.signal.resample_poly (comprobado).
 
 FS = 8000            # frecuencia de trabajo (la voz cabe de sobra)
 NFFT = 512
@@ -35,12 +37,40 @@ def leer_archivo(ruta: Path) -> np.ndarray:
     return np.frombuffer(datos, np.int16).astype(np.float32) / 32768.0
 
 
+def _filtro_fir(paso: int) -> np.ndarray:
+    """El mismo filtro que arma resample_poly para bajar 'paso' veces: firwin con ventana de Kaiser (5,0)."""
+    medio = 10 * paso
+    m = np.arange(2 * medio + 1) - medio
+    h = np.sinc(m / paso) / paso * np.kaiser(2 * medio + 1, 5.0)
+    return h / h.sum()
+
+
+_FILTROS: dict[int, np.ndarray] = {}
+
+
+def maximo_local(x: np.ndarray, tam: tuple[int, int]) -> np.ndarray:
+    """Igual que scipy.ndimage.maximum_filter(x, size=tam) (bordes en modo 'reflect')."""
+    for eje, t in enumerate(tam):
+        pad = [(0, 0), (0, 0)]
+        pad[eje] = (t // 2, (t - 1) // 2)
+        x = sliding_window_view(np.pad(x, pad, mode="symmetric"), t, axis=eje).max(axis=-1)
+    return x
+
+
 def a_fs(senal: np.ndarray, fs_origen: int) -> np.ndarray:
     """Convierte la captura (por ejemplo 48 kHz) a FS."""
+    fs_origen = int(fs_origen)
     if fs_origen == FS:
         return senal.astype(np.float32)
-    g = np.gcd(int(fs_origen), FS)
-    return resample_poly(senal, FS // g, int(fs_origen) // g).astype(np.float32)
+    if fs_origen % FS == 0:   # el caso de siempre (48 kHz): filtrar y quedarse con una de cada 'paso' muestras
+        paso = fs_origen // FS
+        h = _FILTROS.setdefault(paso, _filtro_fir(paso))
+        n = -(-len(senal) // paso)
+        y = np.convolve(senal.astype(np.float64), h)[10 * paso::paso][:n]
+        return np.pad(y, (0, n - len(y))).astype(np.float32)
+    from scipy.signal import resample_poly   # otras frecuencias: poco común
+    g = np.gcd(fs_origen, FS)
+    return resample_poly(senal, FS // g, fs_origen // g).astype(np.float32)
 
 
 def picos(senal: np.ndarray) -> np.ndarray:
@@ -52,7 +82,7 @@ def picos(senal: np.ndarray) -> np.ndarray:
     marcos = senal[idx] * np.hanning(NFFT).astype(np.float32)
     espec = np.log(np.abs(np.fft.rfft(marcos, axis=1)) + 1e-6).T   # (bins, cuadros)
     espec[:4] = espec.min()                                         # sin zumbido grave
-    es_max = maximum_filter(espec, size=VECINDAD) == espec
+    es_max = maximo_local(espec, VECINDAD) == espec
     umbral = np.median(espec) + 1.5                                 # descarta el piso de ruido
     f, t = np.nonzero(es_max & (espec > umbral) & (espec > np.log(1e-3)))
     orden = np.argsort(t, kind="stable")

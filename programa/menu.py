@@ -11,65 +11,81 @@ import tkinter as tk
 from pathlib import Path
 from tkinter import filedialog, ttk
 
+import actualizar as act
+import girador
 import instalador as ins
 
-FONDO, PANEL, TEXTO, SUAVE, ACENTO = "#141418", "#1d1d23", "#f2f2f2", "#a8a8b3", "#e0a32e"
-APAGADO, ROJO, VERDE = "#3a3a44", "#ff8a80", "#7fd99a"
-AVISO_FONDO = "#3a2c10"
-ANCHO = 500
-TAMANOS = (("pequeno", "Pequeño"), ("mediano", "Mediano"), ("grande", "Grande"))
+# Estilo de la terminal de la oficina: fondo negro, letra de máquina en verde, ámbar solo para lo que pide atención.
+FONDO, VERDE, MEDIO, TENUE, LINEA = "#050806", "#7dff9a", "#5fb878", "#3a8050", "#173520"
+AMBAR, ROJO, VISTA = "#ffc14d", "#ff7a6b", "#0d0f14"
+SUAVE, ACENTO, TEXTO = MEDIO, AMBAR, VERDE   # nombres que usan los mensajes
+ANCHO = 560
+MARGEN = 28
+COLUMNA = 120                                # ancho de la columna de etiquetas
+CONTENIDO = ANCHO - 2 * MARGEN - COLUMNA     # ancho de la columna de contenido
+F, FB, FE, FP = ("Consolas", 11), ("Consolas", 11, "bold"), ("Consolas", 9, "bold"), ("Consolas", 9)
+TAMANOS = (("pequeno", "pequeño"), ("mediano", "mediano"), ("grande", "grande"))
+LETRA_VISTA = {"pequeno": 9, "mediano": 11, "grande": 14}   # la vista previa, a escala de la ventana
+EJEMPLO = "Felicitaciones por completar su primer día."
 ESTADOS_SUBS = {
     "mostrando": ("Mostrando un subtítulo.", VERDE),
-    "escuchando": ("Escuchando: los subtítulos aparecen cuando habla un personaje.", SUAVE),
-    "silencio": ("No se oye ningún sonido en el equipo. Abra el juego o revise el volumen.", SUAVE),
+    "escuchando": ("Escuchando: aparecen cuando habla un personaje.", MEDIO),
+    "silencio": ("No se oye ningún sonido. Abra el juego o revise el volumen.", MEDIO),
     "error": ("No se pudo usar el sonido del equipo. Revise la salida de audio de Windows.", ROJO),
 }
 
 
-class Interruptor(tk.Frame):
-    """Texto "Activado / Desactivado" y un interruptor dibujado. Todo es clicable."""
-
-    def __init__(self, padre, al_cambiar):
-        super().__init__(padre, bg=PANEL, cursor="hand2")
-        self.al_cambiar = al_cambiar
-        self.etiqueta = tk.Label(self, bg=PANEL, font=("Segoe UI Semibold", 10), width=11, anchor="e")
-        self.etiqueta.pack(side="left", padx=(0, 10))
-        self.lienzo = tk.Canvas(self, width=50, height=26, bg=PANEL, highlightthickness=0)
-        self.lienzo.pack(side="left")
-        self.encendido = False
-        self.habilitado = True
-        for w in (self, self.etiqueta, self.lienzo):
-            w.bind("<Button-1>", lambda e: self.habilitado and self.al_cambiar(not self.encendido))
-        self.poner(False)
-
-    def poner(self, encendido: bool, habilitado: bool = True):
-        self.encendido, self.habilitado = encendido, habilitado
-        c = self.lienzo
-        c.delete("all")
-        color = (ACENTO if encendido else APAGADO) if habilitado else "#2a2a31"
-        c.create_oval(1, 1, 25, 25, fill=color, outline=color)
-        c.create_oval(25, 1, 49, 25, fill=color, outline=color)
-        c.create_rectangle(13, 1, 37, 25, fill=color, outline=color)
-        x = 37 if encendido else 13
-        c.create_oval(x - 10, 3, x + 10, 23, fill="#ffffff" if habilitado else "#6a6a74", outline="")
-        self.etiqueta.configure(text="Activado" if encendido else "Desactivado",
-                                fg=(ACENTO if encendido else SUAVE) if habilitado else "#6a6a74")
-        cursor = "hand2" if habilitado else "arrow"
-        for w in (self, self.etiqueta, self.lienzo):
-            w.configure(cursor=cursor)
+_hilos = 0
 
 
-class Fila(tk.Frame):
-    def __init__(self, padre, titulo, detalle, al_cambiar):
-        super().__init__(padre, bg=PANEL, padx=18, pady=14)
-        izquierda = tk.Frame(self, bg=PANEL)
-        izquierda.pack(side="left", fill="x", expand=True)
-        tk.Label(izquierda, text=titulo, bg=PANEL, fg=TEXTO, font=("Segoe UI Semibold", 12),
-                 anchor="w").pack(fill="x")
-        tk.Label(izquierda, text=detalle, bg=PANEL, fg=SUAVE, font=("Segoe UI", 9),
-                 anchor="w").pack(fill="x")
-        self.interruptor = Interruptor(self, al_cambiar)
-        self.interruptor.pack(side="right")
+def _pausar_gc():
+    """Tk no tolera que otro hilo libere sus objetos: el recolector de ciclos se pausa mientras haya hilos."""
+    global _hilos
+    if _hilos == 0:
+        gc.collect()
+        gc.disable()
+    _hilos += 1
+
+
+def _reanudar_gc():
+    global _hilos
+    _hilos -= 1
+    if _hilos == 0:
+        gc.enable()
+
+
+class Boton(tk.Label):
+    """Botón de terminal: texto con borde; se rellena al pasar el mouse. Con relleno=True, siempre lleno."""
+
+    def __init__(self, padre, texto, accion, color=VERDE, relleno=False, ancho=None):
+        super().__init__(padre, text=texto, font=FB, padx=10, pady=1, highlightthickness=1, bd=0,
+                         width=ancho or 0)
+        self.accion, self.color, self.relleno = accion, color, relleno
+        self.habilitado, self.encima = True, False
+        self.bind("<Button-1>", lambda e: self.habilitado and self.accion())
+        self.bind("<Enter>", lambda e: self._mouse(True))
+        self.bind("<Leave>", lambda e: self._mouse(False))
+        self._pintar()
+
+    def _mouse(self, encima):
+        self.encima = encima
+        self._pintar()
+
+    def poner(self, texto=None, color=None, relleno=None, habilitado=True):
+        if texto is not None and texto != self.cget("text"):
+            self.configure(text=texto)
+        if color is not None:
+            self.color = color
+        if relleno is not None:
+            self.relleno = relleno
+        self.habilitado = habilitado
+        self._pintar()
+
+    def _pintar(self):
+        c = self.color if self.habilitado else LINEA
+        lleno = self.habilitado and (self.relleno or self.encima)
+        self.configure(bg=c if lleno else FONDO, fg=FONDO if lleno else (c if self.habilitado else TENUE),
+                       highlightbackground=c, highlightcolor=c, cursor="hand2" if self.habilitado else "arrow")
 
 
 class Menu:
@@ -81,74 +97,118 @@ class Menu:
         self.estado_juego = estado_juego
         self.trabajo: dict | None = None   # traducción en curso
         self.mensaje = ("", SUAVE)
+        self.cursor = True                 # el "_" que parpadea al final del estado
 
         v = self.ventana = tk.Toplevel(raiz)
         v.withdraw()
         v.title("FFPS en español")
-        v.configure(bg=FONDO, padx=22, pady=20)
+        v.configure(bg=FONDO, padx=MARGEN, pady=22)
         v.resizable(False, False)
         v.protocol("WM_DELETE_WINDOW", self.al_cerrar)
 
-        tk.Label(v, text="FNaF Pizzeria Simulator en español", bg=FONDO, fg=TEXTO,
-                 font=("Segoe UI Semibold", 16), anchor="w").pack(fill="x")
+        tk.Label(v, text="FNaF Pizzeria Simulator en español", bg=FONDO, fg=VERDE, font=("Consolas", 15, "bold"),
+                 anchor="w").pack(fill="x")
+        t = self.tabla = tk.Frame(v, bg=FONDO)
+        t.pack(fill="x")
+        t.columnconfigure(0, minsize=COLUMNA)
+        t.columnconfigure(1, weight=1)
+        self._r = 0
 
-        # advertencia
-        aviso = tk.Frame(v, bg=AVISO_FONDO, padx=14, pady=10, highlightbackground=ACENTO, highlightthickness=1)
-        aviso.pack(fill="x", pady=(12, 14))
-        tk.Label(aviso, text="No cierre esta ventana mientras juega.", bg=AVISO_FONDO, fg=ACENTO,
-                 font=("Segoe UI Semibold", 11), anchor="w").pack(fill="x")
-        tk.Label(aviso, text="Si la cierra, los subtítulos dejan de funcionar. Puede minimizarla.",
-                 bg=AVISO_FONDO, fg=TEXTO, font=("Segoe UI", 10), anchor="w").pack(fill="x")
-
-        # juego en español
-        self.fila_juego = Fila(v, "Juego en español", "Menús, carteles y pantallas del juego", self.cambiar_juego)
-        self.fila_juego.pack(fill="x")
-        self.zona_estado = tk.Frame(v, bg=PANEL, padx=18)
-        self.zona_estado.pack(fill="x")
-        self.linea = tk.Label(self.zona_estado, bg=PANEL, font=("Segoe UI", 9), anchor="w", justify="left",
-                              wraplength=ANCHO - 40)
-        self.boton_buscar = tk.Button(self.zona_estado, text="Buscar el juego…", command=self.buscar,
-                                      font=("Segoe UI", 9), bg="#2a2a31", fg=TEXTO, activebackground=APAGADO,
-                                      activeforeground=TEXTO, relief="flat", padx=12, pady=3, cursor="hand2")
-        self.boton_actualizar = tk.Button(self.zona_estado, text="Actualizar la traducción",
-                                          command=lambda: self.cambiar_juego(True), font=("Segoe UI Semibold", 9),
-                                          bg=ACENTO, fg=FONDO, activebackground=ACENTO, activeforeground=FONDO,
-                                          relief="flat", padx=12, pady=3, cursor="hand2")
         estilo = ttk.Style(v)
         estilo.theme_use("clam")
-        estilo.configure("A.Horizontal.TProgressbar", troughcolor="#2a2a31", background=ACENTO,
-                         bordercolor=PANEL, lightcolor=ACENTO, darkcolor=ACENTO)
-        self.barra = ttk.Progressbar(self.zona_estado, style="A.Horizontal.TProgressbar", maximum=1.0)
-        tk.Frame(v, bg=PANEL, height=12).pack(fill="x")
+        estilo.configure("T.Horizontal.TProgressbar", troughcolor="#0f1a12", background=VERDE,
+                         bordercolor=FONDO, lightcolor=VERDE, darkcolor=VERDE, thickness=8)
 
-        tk.Frame(v, bg=FONDO, height=10).pack(fill="x")
+        # estado general
+        self._separador()
+        self._etiqueta("ESTADO")
+        caja = tk.Frame(t, bg=FONDO)
+        caja.grid(row=self._r, column=1, columnspan=2, sticky="ew")
+        self.linea_estado = tk.Label(caja, bg=FONDO, font=FB, anchor="w", justify="left", wraplength=CONTENIDO)
+        self.linea_estado.pack(fill="x")
+        self.linea_aviso = tk.Label(caja, text="No cierre esta ventana mientras juega.",
+                                    bg=FONDO, fg=AMBAR, font=F, anchor="w", justify="left", wraplength=CONTENIDO)
+        self._r += 1
+        self._separador()
+
+        # juego en español
+        self._etiqueta("JUEGO")
+        self._texto("Traduce menús y carteles.")
+        self.boton_juego = Boton(t, "ACTIVADO", lambda: self.cambiar_juego(not self.boton_juego.encendido), ancho=11)
+        self.boton_juego.encendido = False
+        self.boton_juego.grid(row=self._r, column=2, sticky="ne")
+        self._r += 1
+        self.zona_estado = tk.Frame(t, bg=FONDO)
+        self.zona_estado.grid(row=self._r, column=1, columnspan=2, sticky="ew", pady=(6, 0))
+        self._r += 1
+        self.linea = tk.Label(self.zona_estado, bg=FONDO, font=F, anchor="w", justify="left", wraplength=CONTENIDO)
+        self.boton_buscar = Boton(self.zona_estado, "BUSCAR EL JUEGO", self.buscar)
+        self.boton_actualizar = Boton(self.zona_estado, "ACTUALIZAR LA TRADUCCIÓN",
+                                      lambda: self.cambiar_juego(True), color=AMBAR, relleno=True)
+        self.fila_avance = tk.Frame(self.zona_estado, bg=FONDO)
+        self.girador = girador.Girador(self.fila_avance, FONDO, VERDE)
+        self.girador.pack(side="left", padx=(0, 8))
+        self.texto_avance = tk.Label(self.fila_avance, bg=FONDO, fg=VERDE, font=F, anchor="w")
+        self.texto_avance.pack(side="left", fill="x", expand=True)
+        self.barra = ttk.Progressbar(self.zona_estado, style="T.Horizontal.TProgressbar", maximum=1.0)
+        self.barra_suave = girador.BarraSuave(self.barra)
+        self._espacio(12)
 
         # subtítulos
-        self.fila_subs = Fila(v, "Subtítulos de las voces", "Muestra en español lo que dicen los personajes",
-                              self.cambiar_subtitulos)
-        self.fila_subs.pack(fill="x")
-        zona_subs = tk.Frame(v, bg=PANEL, padx=18)
-        zona_subs.pack(fill="x")
-        self.linea_subs = tk.Label(zona_subs, bg=PANEL, font=("Segoe UI", 9), anchor="w", justify="left",
-                                   wraplength=ANCHO - 40)
-        self.linea_subs.pack(fill="x")
-        opciones = tk.Frame(zona_subs, bg=PANEL)
-        opciones.pack(fill="x", pady=(10, 0))
-        tk.Label(opciones, text="Tamaño de letra", bg=PANEL, fg=SUAVE, font=("Segoe UI", 9)).pack(side="left")
+        self._etiqueta("SUBTÍTULOS")
+        self._texto("Muestra lo que dicen las voces.")
+        self.boton_subs = Boton(t, "ACTIVADO", lambda: self.cambiar_subtitulos(not self.franja.visible), ancho=11)
+        self.boton_subs.grid(row=self._r, column=2, sticky="ne")
+        self._r += 1
+        self.linea_subs = tk.Label(t, bg=FONDO, font=F, anchor="w", justify="left", wraplength=CONTENIDO)
+        self.linea_subs.grid(row=self._r, column=1, columnspan=2, sticky="ew", pady=(4, 0))
+        self._r += 1
+        self._espacio(12)
+
+        # tamaño de letra, con la vista previa a la vista
+        self._etiqueta("LETRA")
+        opciones = tk.Frame(t, bg=FONDO)
+        opciones.grid(row=self._r, column=1, columnspan=2, sticky="w")
+        self._r += 1
         self.botones_tamano = {}
         for clave, nombre in TAMANOS:
-            b = tk.Label(opciones, text=nombre, font=("Segoe UI", 9), padx=10, pady=3, cursor="hand2")
-            b.pack(side="left", padx=(8 if clave == "pequeno" else 2, 0))
+            b = tk.Label(opciones, text=nombre, font=F, padx=7, pady=1, cursor="hand2")
+            b.pack(side="left", padx=(0, 6))
             b.bind("<Button-1>", lambda e, c=clave: self.cambiar_tamano(c))
             self.botones_tamano[clave] = b
-        tk.Button(opciones, text="Ver ejemplo", command=self.franja.mostrar_ejemplo, font=("Segoe UI", 9),
-                  bg="#2a2a31", fg=TEXTO, activebackground=APAGADO, activeforeground=TEXTO, relief="flat",
-                  padx=12, pady=3, cursor="hand2").pack(side="right")
-        tk.Frame(v, bg=PANEL, height=14).pack(fill="x")
+        self.vista = tk.Canvas(t, width=CONTENIDO, height=84, bg=VISTA, highlightthickness=0)
+        self.vista.grid(row=self._r, column=1, columnspan=2, sticky="w", pady=(10, 0))
+        self._r += 1
+        self._dibujar_vista()
+        self._separador()
 
-        tk.Label(v, text="Atajos mientras juega:  Ctrl+Alt+S mostrar u ocultar subtítulos  ·  "
-                         "Ctrl+Alt+Q cerrar", bg=FONDO, fg=SUAVE, font=("Segoe UI", 9),
-                 anchor="w").pack(fill="x", pady=(12, 0))
+        # versión del programa
+        self._etiqueta("VERSIÓN")
+        self.linea_version = tk.Label(t, bg=FONDO, font=F, anchor="w")
+        self.linea_version.grid(row=self._r, column=1, sticky="w")
+        self.boton_nueva = Boton(t, "ACTUALIZAR", self.actualizar_programa, color=AMBAR, relleno=True)
+        self.boton_nueva.grid(row=self._r, column=2, sticky="e")
+        self._r += 1
+        self.zona_descarga = tk.Frame(t, bg=FONDO)
+        self.zona_descarga.grid(row=self._r, column=1, columnspan=2, sticky="ew", pady=(6, 0))
+        self._r += 1
+        self.texto_nueva = tk.Label(self.zona_descarga, bg=FONDO, font=F, anchor="w", justify="left",
+                                    wraplength=CONTENIDO)
+        self.texto_nueva.pack(fill="x")
+        self.barra_nueva = ttk.Progressbar(self.zona_descarga, style="T.Horizontal.TProgressbar", maximum=1.0)
+        self.version = act.version_instalada()
+        self.remota: dict | None = None
+        self.busqueda = "buscando"   # buscando, lista, error
+        self.descarga: dict | None = None
+        self.puede_solo = False
+        self._buscar_version()
+        self._espacio(10)
+
+        # atajos
+        self._etiqueta("ATAJOS")
+        tk.Label(t, text="Ctrl+Alt+S  ocultar o mostrar subtítulos\nCtrl+Alt+Q  cerrar el programa", bg=FONDO,
+                 fg=MEDIO, font=F, anchor="w", justify="left").grid(row=self._r, column=1, columnspan=2, sticky="w")
+        self._r += 1
 
         self.actualizar()
         v.update_idletasks()
@@ -161,6 +221,31 @@ class Menu:
         v.focus_force()
         v.after(300, self._vigilar)
 
+    # ----------------------------------------------------------------- armado de la tabla
+
+    def _separador(self):
+        tk.Frame(self.tabla, bg=LINEA, height=1).grid(row=self._r, column=0, columnspan=3, sticky="ew", pady=14)
+        self._r += 1
+
+    def _espacio(self, alto):
+        tk.Frame(self.tabla, bg=FONDO, height=alto).grid(row=self._r, column=0)
+        self._r += 1
+
+    def _etiqueta(self, texto):
+        tk.Label(self.tabla, text=texto, bg=FONDO, fg=TENUE, font=FE, anchor="nw").grid(
+            row=self._r, column=0, sticky="nw", pady=(3, 0))
+
+    def _texto(self, texto):
+        tk.Label(self.tabla, text=texto, bg=FONDO, fg=MEDIO, font=F, anchor="w").grid(
+            row=self._r, column=1, sticky="w")
+
+    @staticmethod
+    def _mostrar(widget, visible, **grid):
+        if visible:
+            widget.grid(**grid) if grid else widget.grid()
+        else:
+            widget.grid_remove()
+
     # ----------------------------------------------------------------- aspecto
 
     def _en_barra_de_tareas(self):
@@ -171,42 +256,93 @@ class Menu:
         estilo = user32.GetWindowLongW(hwnd, GWL_EXSTYLE)
         user32.SetWindowLongW(hwnd, GWL_EXSTYLE, (estilo | WS_EX_APPWINDOW) & ~WS_EX_TOOLWINDOW)
 
+    def _dibujar_vista(self):
+        c, w = self.vista, CONTENIDO
+        c.delete("all")
+        c.create_text(8, 6, text="Así se verá en el juego:", font=("Consolas", 8), fill=TENUE, anchor="nw")
+        fuente = ("Segoe UI", LETRA_VISTA.get(self.tamano, 12), "bold")
+        for dx, dy in ((-1, 0), (1, 0), (0, -1), (0, 1)):
+            c.create_text(w / 2 + dx, 76 + dy, text=EJEMPLO, font=fuente, fill="#000000", anchor="s",
+                          width=w - 24, justify="center")
+        c.create_text(w / 2, 76, text=EJEMPLO, font=fuente, fill="#ffffff", anchor="s", width=w - 24,
+                      justify="center")
+
+    def _resumen(self):
+        """La primera línea: si se puede jugar, o qué falta."""
+        e = self.estado_juego
+        if self.trabajo is not None:
+            return "Traduciendo el juego…", VERDE
+        if e == "no_encontrado":
+            return "Falta encontrar el juego.", AMBAR
+        if e == "anterior":
+            return "Hay que actualizar la traducción del juego.", AMBAR
+        if e == "incompatible":
+            return "Esta versión del juego no es compatible.", ROJO
+        juego, subs = e == "activado", self.franja.visible
+        if juego and subs:
+            return "Todo listo. Abra el juego cuando quiera.", VERDE
+        if juego:
+            return "Juego en español. Subtítulos apagados.", VERDE
+        if subs:
+            return "Subtítulos listos. El juego sigue en inglés.", VERDE
+        return "Todo apagado.", MEDIO
+
     def actualizar(self):
         e = self.estado_juego
         en_curso = self.trabajo is not None
-        self.fila_juego.interruptor.poner(e in ("activado", "anterior") or (en_curso and self.trabajo["tipo"] == "traducir"),
-                                          habilitado=e in ("activado", "desactivado", "anterior") and not en_curso)
-        self.fila_subs.interruptor.poner(self.franja.visible)
+        texto_r, color_r = self._resumen()
+        self.linea_estado.configure(text=texto_r + ("_" if self.cursor else " "), fg=color_r)
         if self.franja.visible:
-            texto_s, color_s = ESTADOS_SUBS.get(self.estado_subs(), ("", SUAVE))
+            self.linea_aviso.pack(fill="x")
         else:
-            texto_s, color_s = "Desactivados: no se muestra nada.", SUAVE
+            self.linea_aviso.pack_forget()
+
+        juego_on = e in ("activado", "anterior") or (en_curso and self.trabajo["tipo"] == "traducir")
+        self.boton_juego.encendido = juego_on
+        self.boton_juego.poner("ACTIVADO" if juego_on else "DESACTIVADO", VERDE if juego_on else MEDIO,
+                               habilitado=e in ("activado", "desactivado", "anterior") and not en_curso)
+        subs_on = self.franja.visible
+        self.boton_subs.poner("ACTIVADO" if subs_on else "DESACTIVADO", VERDE if subs_on else MEDIO)
+        if subs_on:
+            texto_s, color_s = ESTADOS_SUBS.get(self.estado_subs(), ("", MEDIO))
+        else:
+            texto_s, color_s = "Apagados: no se muestra nada.", MEDIO
         self.linea_subs.configure(text=texto_s, fg=color_s)
         for clave, b in self.botones_tamano.items():
             elegido = clave == self.tamano
-            b.configure(bg=ACENTO if elegido else "#2a2a31", fg=FONDO if elegido else TEXTO)
+            b.configure(bg=VERDE if elegido else FONDO, fg=FONDO if elegido else MEDIO)
 
-        for w in (self.linea, self.boton_buscar, self.boton_actualizar, self.barra):
+        for w in (self.linea, self.boton_buscar, self.boton_actualizar, self.fila_avance, self.barra):
             w.pack_forget()
         texto, color = self.mensaje
         if en_curso:
-            texto, color = f"Traduciendo… {self.trabajo['avance']:.0%}   (unos 2 minutos)", SUAVE
-            self.barra["value"] = self.trabajo["avance"]
-            self.barra.pack(fill="x", pady=(0, 4))
-        elif e == "no_encontrado":
-            texto, color = "No se encontró el juego. Si está instalado en otra carpeta, búsquelo aquí:", ROJO
-        elif e == "anterior":
-            texto, color = "Hay una traducción más nueva. Con el juego cerrado, actualícela aquí:", ACENTO
-        elif e == "incompatible":
-            texto, color = ("Esta versión del juego no es compatible. Si lo modificó, use «Verificar "
-                            "integridad de los archivos» en Steam."), ROJO
+            av = self.trabajo["avance"]
+            texto = ""
+            self.texto_avance.configure(text=f"{girador.etapa(av)}…  {self.barra_suave.mostrado:.0%}")
+            self.fila_avance.pack(fill="x", pady=(0, 6))
+            self.girador.iniciar()
+            self.barra_suave.poner(av)
+            self.barra.pack(fill="x", pady=(0, 6))
+            self.linea.configure(text="No abra el juego mientras tanto.", fg=MEDIO)
+            self.linea.pack(fill="x")
+        else:
+            self.girador.detener()
+            self.barra_suave.mostrado = 0.0
+            if e == "no_encontrado":
+                texto, color = "Si está en otra carpeta, búsquelo aquí:", AMBAR
+            elif e == "anterior":
+                texto, color = "Con el juego cerrado, actualícela aquí:", AMBAR
+            elif e == "incompatible":
+                texto, color = "Si lo modificó, use «Verificar integridad de los archivos» en Steam.", ROJO
         if texto:
             self.linea.configure(text=texto, fg=color)
             self.linea.pack(fill="x")
         if e == "no_encontrado" and not en_curso:
-            self.boton_buscar.pack(anchor="w", pady=(4, 0))
+            self.boton_buscar.pack(anchor="w", pady=(6, 0))
         if e == "anterior" and not en_curso:
-            self.boton_actualizar.pack(anchor="w", pady=(4, 0))
+            self.boton_actualizar.pack(anchor="w", pady=(6, 0))
+        self._mostrar(self.zona_estado, en_curso or bool(texto))
+        self._mostrar_version()
 
     def _vigilar(self):
         """Refleja cambios hechos desde afuera: el atajo Ctrl+Alt+S, Steam, o la copia con permisos."""
@@ -217,6 +353,7 @@ class Menu:
                 nuevo = self.estado_juego
             if nuevo != self.estado_juego:
                 self.estado_juego, self.mensaje = nuevo, ("", SUAVE)
+        self.cursor = not self.cursor
         self.actualizar()
         self.ventana.after(500 if self.trabajo is None else 150, self._vigilar)
 
@@ -229,7 +366,8 @@ class Menu:
     def cambiar_tamano(self, tamano: str):
         self.tamano = tamano
         self.franja.poner_tamano(tamano)
-        self.franja.mostrar_ejemplo(4)   # para ver enseguida cómo queda
+        self._dibujar_vista()
+        self.franja.mostrar_ejemplo(4)   # y en la pantalla, tal como saldrá en el juego
         ins._guardar_config(tamano=tamano)
         self.actualizar()
 
@@ -266,9 +404,7 @@ class Menu:
             except BaseException as e:
                 self.trabajo["fin"] = e
 
-        # Tk no tolera que otro hilo libere sus objetos: el recolector de ciclos se pausa mientras dura.
-        gc.collect()
-        gc.disable()
+        _pausar_gc()
         threading.Thread(target=correr, daemon=True).start()
         self._esperar()
 
@@ -276,9 +412,9 @@ class Menu:
         t = self.trabajo
         if "fin" not in t:
             self.actualizar()
-            self.ventana.after(150, self._esperar)
+            self.ventana.after(50, self._esperar)
             return
-        gc.enable()
+        _reanudar_gc()
         self.trabajo = None
         fin = t["fin"]
         if fin == "ok":
@@ -298,9 +434,116 @@ class Menu:
         else:
             self.mensaje = ("Windows no permitió modificar la carpeta del juego.", ROJO)
 
+    # ----------------------------------------------------------------- versión del programa
+
+    def _buscar_version(self):
+        resultado = {}
+
+        def correr():
+            try:
+                resultado["info"] = act.buscar()
+            except BaseException as e:
+                resultado["error"] = e
+
+        def mirar():
+            if not resultado:
+                self.ventana.after(200, mirar)
+                return
+            _reanudar_gc()
+            self.remota = resultado.get("info")
+            self.busqueda = "lista" if self.remota else "error"
+            self.puede_solo = bool(self.remota) and act.puede_actualizarse_solo(self.remota)
+            self.actualizar()
+
+        _pausar_gc()
+        threading.Thread(target=correr, daemon=True).start()
+        self.ventana.after(200, mirar)
+
+    def _hay_nueva(self) -> bool:
+        return bool(self.remota) and act.es_mas_nueva(self.remota["version"], self.version)
+
+    def _mostrar_version(self):
+        instalada = f"v{self.version}" if self.version and act._numeros(self.version) else "de desarrollo"
+        nueva = self._hay_nueva()
+        if self.busqueda == "buscando":
+            texto, color = f"{instalada} · buscando novedades…", MEDIO
+        elif self.busqueda == "error":
+            texto, color = f"{instalada} · no se pudo comprobar", MEDIO
+        elif nueva:
+            texto, color = f"{instalada} · nueva: v{self.remota['version']}", AMBAR
+        elif act._numeros(self.version or ""):
+            texto, color = f"{instalada} · es la más reciente", MEDIO
+        else:
+            texto, color = f"{instalada} · la publicada es v{self.remota['version']}", MEDIO
+        self.linea_version.configure(text=texto, fg=color)
+
+        d = self.descarga
+        boton = None
+        detalle, color_d, barra = "", MEDIO, False
+        if nueva and d is None:
+            if self.puede_solo:
+                boton = "ACTUALIZAR"
+            else:
+                boton, detalle = "DESCARGAR", "Descárguela y reemplace esta carpeta por la nueva."
+        elif nueva and "fin" not in d:
+            detalle, barra = f"Descargando… {d['avance']:.0%}", True
+            self.barra_nueva["value"] = d["avance"]
+        elif nueva and isinstance(d["fin"], Path):
+            detalle, color_d = "Listo. El programa se cerrará y volverá a abrirse con la versión nueva.", VERDE
+        elif nueva:
+            boton = "DESCARGAR"
+            detalle, color_d = f"No se pudo actualizar ({d['fin']}). Descárguela desde la página.", ROJO
+        if boton:
+            self.boton_nueva.poner(boton)
+        self._mostrar(self.boton_nueva, bool(boton))
+        self.texto_nueva.configure(text=detalle, fg=color_d)
+        if barra:
+            self.barra_nueva.pack(fill="x", pady=(4, 0))
+        else:
+            self.barra_nueva.pack_forget()
+        self._mostrar(self.zona_descarga, bool(detalle))
+
+    def actualizar_programa(self):
+        import webbrowser
+        if self.descarga is not None and "fin" in self.descarga and not isinstance(self.descarga["fin"], Path) \
+                or not self.puede_solo:
+            webbrowser.open(act.PAGINA)
+            return
+        if self.trabajo is not None:
+            return
+        d = self.descarga = {"avance": 0.0}
+
+        def correr():
+            try:
+                d["fin"] = act.descargar(self.remota, lambda x: d.__setitem__("avance", x))
+            except BaseException as e:
+                d["fin"] = e
+
+        def esperar():
+            if "fin" not in d:
+                self.actualizar()
+                self.ventana.after(150, esperar)
+                return
+            _reanudar_gc()
+            self.actualizar()
+            if isinstance(d["fin"], Path):
+                try:
+                    act.reemplazar_y_reiniciar(d["fin"])
+                except Exception as e:
+                    d["fin"] = e
+                    self.actualizar()
+                    return
+                self.ventana.after(1500, self.franja.cerrar)
+
+        _pausar_gc()
+        threading.Thread(target=correr, daemon=True).start()
+        esperar()
+
     # ----------------------------------------------------------------- cerrar
 
     def al_cerrar(self):
+        if self.descarga is not None and "fin" not in self.descarga:
+            return
         if self.trabajo is not None:
             self.mensaje = ("Espere a que termine la traducción para cerrar.", ROJO)
             self.actualizar()
@@ -318,18 +561,19 @@ class Confirmacion:
         d = self.d = tk.Toplevel(padre)
         d.withdraw()
         d.title("¿Cerrar los subtítulos?")
-        d.configure(bg=FONDO, padx=24, pady=20)
+        d.configure(bg=FONDO, padx=26, pady=22)
         d.resizable(False, False)
         d.transient(padre)
-        tk.Label(d, text="¿Cerrar los subtítulos?", bg=FONDO, fg=TEXTO, font=("Segoe UI Semibold", 14),
+        tk.Label(d, text="¿Cerrar los subtítulos?", bg=FONDO, fg=VERDE, font=("Consolas", 14, "bold"),
                  anchor="w").pack(fill="x")
         tk.Label(d, text="Si cierra esta ventana, los subtítulos dejan de funcionar.\n"
-                         "Para seguir jugando con subtítulos, minimícela.", bg=FONDO, fg=SUAVE,
-                 font=("Segoe UI", 10), justify="left", anchor="w").pack(fill="x", pady=(6, 16))
+                         "Para seguir jugando con subtítulos, minimícela.", bg=FONDO, fg=MEDIO,
+                 font=F, justify="left", anchor="w").pack(fill="x", pady=(8, 18))
         botones = tk.Frame(d, bg=FONDO)
         botones.pack(fill="x")
-        self._boton(botones, "Minimizar", lambda: (d.destroy(), minimizar()), principal=True).pack(side="right")
-        self._boton(botones, "Cerrar de todas formas", lambda: (d.destroy(), cerrar())).pack(side="right", padx=8)
+        Boton(botones, "MINIMIZAR", lambda: (d.destroy(), minimizar()), relleno=True).pack(side="right")
+        Boton(botones, "CERRAR DE TODAS FORMAS", lambda: (d.destroy(), cerrar()), color=MEDIO).pack(
+            side="right", padx=10)
         d.protocol("WM_DELETE_WINDOW", d.destroy)
         d.update_idletasks()
         x = padre.winfo_rootx() + (padre.winfo_width() - d.winfo_reqwidth()) // 2
@@ -338,12 +582,3 @@ class Confirmacion:
         d.deiconify()
         d.grab_set()
         d.focus_force()
-
-    @staticmethod
-    def _boton(padre, texto, accion, principal=False):
-        return tk.Button(padre, text=texto, command=accion,
-                         font=("Segoe UI Semibold" if principal else "Segoe UI", 10),
-                         bg=ACENTO if principal else "#2a2a31", fg=FONDO if principal else TEXTO,
-                         activebackground=ACENTO if principal else APAGADO,
-                         activeforeground=FONDO if principal else TEXTO,
-                         relief="flat", padx=16, pady=6, cursor="hand2")

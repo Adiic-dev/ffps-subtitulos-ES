@@ -44,10 +44,12 @@ Traducción al español de *Freddy Fazbear's Pizzeria Simulator*. Una sola desca
 3. Haga clic derecho sobre el `.zip` → **Extraer todo…** y elija una carpeta (por ejemplo, `Documentos\Subtitulos FFPS`). No lo ejecute desde dentro del `.zip` sin extraer.
 4. Abra la carpeta extraída y haga doble clic en **`Subtitulos FFPS.exe`**.
    La primera vez Windows puede mostrar *«Windows protegió su PC»*, porque el programa no está firmado. Haga clic en **Más información → Ejecutar de todas formas**.
-5. Se abre el menú del programa. Con el juego cerrado, active **Juego en español** (tarda unos 2 minutos, solo la primera vez) y deje **Subtítulos de las voces** activado.
+5. Se abre el menú del programa. Con el juego cerrado, active **Juego en español** (tarda unos 30 segundos, solo la primera vez) y deje **Subtítulos de las voces** activado.
 6. Abra el juego y juegue normalmente. Los subtítulos aparecen solos en la parte baja de la pantalla cuando suena una voz.
 
 Si ya tenía una versión anterior, puede borrar esa carpeta y usar la nueva. Si el juego ya estaba en español con la versión anterior, el menú lo indica: cierre el juego y pulse **Actualizar la traducción**.
+
+**Actualizaciones:** al abrirse, el programa consulta la página del proyecto en GitHub y muestra en el menú la versión instalada y la más reciente. Si hay una nueva, pulse **ACTUALIZAR**: la descarga, comprueba su huella SHA-256 con la publicada, se cierra y vuelve a abrirse actualizado. La consulta es pública y no envía ningún dato.
 
 **Para desinstalar:** desactive **Juego en español** en el menú (el juego vuelve a quedar como estaba) y luego borre la carpeta.
 
@@ -70,8 +72,7 @@ El código que aparece en `Hash` debe ser igual al que figura en las notas de es
 |---|---|
 | **Juego en español** | Activado: menús, carteles y pantallas del juego en español. Desactivado: el juego vuelve a estar en inglés. El juego debe estar cerrado para cambiarlo. |
 | **Subtítulos de las voces** | Activado: muestra lo que dicen los personajes. Debajo indica si está escuchando, mostrando un subtítulo o si no se oye sonido en el equipo. |
-| **Tamaño de letra** | Pequeño, mediano o grande. Se recuerda para la próxima vez. |
-| **Ver ejemplo** | Muestra un subtítulo de muestra unos segundos, para comprobar cómo se ve antes de jugar. |
+| **Letra** | Pequeño, mediano o grande. El menú muestra cómo se verá y, al elegir un tamaño, aparece unos segundos un subtítulo de muestra en la pantalla. Se recuerda para la próxima vez. |
 
 ### Atajos de teclado
 Funcionan aunque el juego esté en primer plano:
@@ -108,7 +109,7 @@ La traducción solo se aplica sobre la versión actual de Steam, sin modificar. 
 <details>
 <summary><b>Dice «Cierre el juego primero»</b></summary>
 
-El juego no se puede traducir ni devolver al inglés mientras está abierto. Ciérrelo y vuelva a pulsar el interruptor.
+El juego no se puede traducir ni devolver al inglés mientras está abierto. Ciérrelo y vuelva a pulsar el botón.
 </details>
 
 <details>
@@ -129,7 +130,7 @@ Steam actualizó el juego o se usó *«Verificar integridad de los archivos»*, 
 <summary><b>No veo los subtítulos</b></summary>
 
 - Revise que el menú del programa siga abierto y que **Subtítulos de las voces** esté activado.
-- Pulse **Ver ejemplo**: si el subtítulo de muestra se ve, el problema es el sonido (ver el punto siguiente).
+- Elija un tamaño de letra: si el subtítulo de muestra se ve en la pantalla, el problema es el sonido (ver el punto siguiente).
 </details>
 
 <details>
@@ -144,7 +145,7 @@ Steam actualizó el juego o se usó *«Verificar integridad de los archivos»*, 
 <details>
 <summary><b>Los atajos no funcionan</b></summary>
 
-Otro programa ya usa esas combinaciones. Use los interruptores del menú, que funcionan igual.
+Otro programa ya usa esas combinaciones. Use los botones del menú, que funcionan igual.
 </details>
 
 <details>
@@ -165,7 +166,7 @@ Es un falso positivo habitual en programas hechos con PyInstaller que no están 
 
 ## Juego en español
 
-Traduce los textos que aparecen en pantalla. Se activa y desactiva con el interruptor **Juego en español** del menú.
+Traduce los textos que aparecen en pantalla. Se activa y desactiva con el botón **Juego en español** del menú.
 
 | Parte | Estado |
 |---|---|
@@ -297,7 +298,7 @@ La traducción del juego se hizo aparte: los textos se tradujeron con los mismos
 | `programa/indice.npz` | Huellas de las 115 líneas |
 | `programa/carga.py` | Ventana de carga animada, mientras el programa carga sus librerías |
 | `empaquetado/carga-*` | Imágenes de esa ventana (se generan con `scripts/generar_carga.py` a partir del video del meme) |
-| `programa/menu.py` | El menú: interruptores, estado de los subtítulos, tamaño de letra y confirmación al cerrar |
+| `programa/menu.py` | El menú: estado, botones de juego y subtítulos, tamaño de letra con vista previa, versión y confirmación al cerrar |
 | `programa/instalador.py` | Activa y desactiva la traducción de la interfaz (guarda y devuelve el original) |
 | `programa/interfaz/aplicar.py` | Aplica el parche al ejecutable y comprueba el resultado con su huella SHA-256 |
 | `programa/interfaz/traducciones_texto.py` | Textos de la interfaz traducidos |

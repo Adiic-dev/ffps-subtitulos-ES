@@ -5,12 +5,12 @@ FNaF: Freddy Fazbear's Pizzeria Simulator en espanol
    "Mas informacion" y luego en "Ejecutar de todas formas".
 2. En la ventana que aparece, con el juego cerrado:
    - "Juego en espanol": activelo para traducir los menus del juego
-     (tarda unos 2 minutos, solo la primera vez).
+     (tarda unos 30 segundos, solo la primera vez).
      Si no encuentra el juego, use "Buscar el juego..." y elija
      el archivo 'Pizzeria Simulator.exe'.
    - "Subtitulos de las voces": activado, muestra lo que dicen los
-     personajes. Puede elegir el tamano de letra y pulsar
-     "Ver ejemplo" para ver como se ven.
+     personajes. Al elegir el tamano de letra aparece un
+     subtitulo de muestra en la pantalla.
 3. Abra el juego. NO CIERRE la ventana mientras juega: puede minimizarla.
 
 Ctrl+Alt+S: ocultar o mostrar los subtitulos.
@@ -21,6 +21,9 @@ Si Steam actualiza el juego, los menus vuelven al ingles: abra el
 programa y activelo otra vez.
 Si el juego ya estaba en espanol con una version anterior, cierre el
 juego y pulse "Actualizar la traduccion".
+
+Si hay una version nueva, el menu lo indica: pulse "ACTUALIZAR" y el
+programa se actualiza solo.
 
 Para desinstalar: desactive "Juego en espanol" y borre esta carpeta.
 
